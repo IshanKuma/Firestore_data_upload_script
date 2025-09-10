@@ -1,0 +1,353 @@
+{
+  "u2d4yjns3QPMfqVAfBy": {
+    "admin_users": [
+      {
+        "email_id": "admin_benin@gmail.com",
+        "zone": [
+          "benin"
+        ]
+      },
+      {
+        "email_id": "admin_togo@gmail.com",
+        "zone": [
+          "togo"
+        ]
+      },
+      {
+        "email_id": "admin_gabon@gmail.com",
+        "zone": [
+          "gabon"
+        ]
+      },
+      {
+        "zone": [
+          "roc"
+        ],
+        "email_id": "admin_roc@gmail.com"
+      },
+      {
+        "zone": [
+          "rwanda"
+        ],
+        "email_id": "admin_rwanda@gmail.com"
+      },
+      {
+        "zone": [
+          "gabon",
+          "rwanda",
+          "togo",
+          "benin",
+          "roc",
+          "chad",
+          "drc",
+          "ivorycoast",
+          "kenya",
+          "tanzania",
+          "nigeria",
+          "malawi",
+          "cameroon",
+          "sierra"
+        ],
+        "email_id": "super_admin@gmail.com"
+      },
+      {
+        "zone": [
+          "benin",
+          "togo",
+          "gabon",
+          "rwanda",
+          "kenya",
+          "ivorycoast",
+          "tanzania",
+          "chad",
+          "drc",
+          "roc",
+          "nigeria",
+          "malawi",
+          "cameroon",
+          "sierra"
+        ],
+        "email_id": "vinod.jha@arisenet.com"
+      },
+      {
+        "zone": [
+          "togo"
+        ],
+        "email_id": "adjo.ndanou@arisenet.com"
+      },
+      {
+        "email_id": "herbert.moutangou@arisenet.com",
+        "zone": [
+          "benin"
+        ]
+      },
+      {
+        "email_id": "judith.fotso@arisenet.com",
+        "zone": [
+          "gabon"
+        ]
+      },
+      {
+        "email_id": "jessica.bouka@arisenet.com",
+        "zone": [
+          "roc"
+        ]
+      },
+      {
+        "zone": [
+          "rwanda"
+        ],
+        "email_id": "pushpendra.kumar@arisenet.com"
+      },
+      {
+        "zone": [
+          ""
+        ],
+        "email_id": "arise@arisenet.com"
+      },
+      {
+        "zone": [
+          ""
+        ],
+        "email_id": "amit.agrawal@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "arnab.bose@arisenet.com"
+      },
+      {
+        "email_id": "arvind.arora@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "becky.huang@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "gaurav.aggarwal@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "jasveer.singh@arisenet.com"
+      },
+      {
+        "email_id": "letondji.beheton@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "liu.youting@arisenet.com"
+      },
+      {
+        "email_id": "manish.maharaj@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "mohit.a@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "munish.gupta@arisenet.com"
+      },
+      {
+        "email_id": "nikhil.gandhi@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": [
+          "tanzania"
+        ],
+        "email_id": "nivedh.shetty@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "pawan.jain@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "rahul.mittal@arisenet.com"
+      },
+      {
+        "email_id": "romain.deniel@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "Shailesh.barot@arisenet.com"
+      },
+      {
+        "email_id": "suren.abeywickrema@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "sweta.singh@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "tushar.khairnar@arisenet.com"
+      },
+      {
+        "email_id": "venkat.pisipaty@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "george.olaka@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "bhavin.vyas@arisenet.com"
+      },
+      {
+        "email_id": "laetitia.yuinang@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "deepa.panjwani@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "deshna.jain@arisenet.com"
+      },
+      {
+        "email_id": "mk.vaidh@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "patrick.lawson@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email": "audrey.mebaley@arisenet.com"
+      },
+      {
+        "email_id": "ebrima.sawaneh@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "JR@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "atreyee.mitra@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "kumar.mohan@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "s.a@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "rajagururaja@atmsnet.com"
+      },
+      {
+        "email_id": "r.jana@atmsnet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "sanjay.goyal@atmsnet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "sanjay.k@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "sandeep.badhani@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "dharmendra.chintada@arisenet.com"
+      },
+      {
+        "email_id": "samir.bhal@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "shreya.jain@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "neha.sikri@arisenet.com"
+      },
+      {
+        "email_id": "anika.ali@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "r.chidhambaram@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "bani.tripathy@arisenet.com",
+        "zone": ""
+      },
+      {
+        "email_id": "bertin.abiassi@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "ketan.p@arisenet.com"
+      },
+      {
+        "email_id": "stephen.adejumo@arisenet.com",
+        "zone": ""
+      },
+      {
+        "zone": "",
+        "email_id": "kamariath.osseni@arisenet.com"
+      },
+      {
+        "zone": "",
+        "email_id": "marius.bamba@arisenet.com"
+      },
+      {
+        "zone": [
+          "nigeria"
+        ],
+        "email_id": "yingjuan.nie@arisenet.com"
+      },
+      {
+        "email_id": "nadine.mutaka@arisenet.com",
+        "zone": [
+          "drc"
+        ]
+      },
+      {
+        "zone": [
+          ""
+        ],
+        "email_id": "deepanjan.sil@arisenet.com"
+      },
+      {
+        "zone": [
+          ""
+        ],
+        "email-id": "sabyasachi.m@arisenet.com"
+      },
+      {
+        "email_id": "hemanand.t@mindsprint.com",
+        "zone": [
+          ""
+        ]
+      },
+      {
+        "email_id": "ramesh.dilip@mindsprint.com",
+        "zone": [
+          ""
+        ]
+      }
+    ]
+  }
+}

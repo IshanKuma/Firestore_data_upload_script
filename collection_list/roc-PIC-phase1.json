@@ -1,0 +1,5840 @@
+{
+  "1071482676": {
+    "id": "04082A9BA0370C9FD178",
+    "name": "PORT & JETTY",
+    "coordinates": [
+      {
+        "lng": 11.79883132475439,
+        "lat": -4.696300764451751
+      },
+      {
+        "lng": 11.79772856387899,
+        "lat": -4.697244685841827
+      },
+      {
+        "lng": 11.79957750959165,
+        "lat": -4.69885596614726
+      },
+      {
+        "lng": 11.80068280368136,
+        "lat": -4.697956196390371
+      },
+      {
+        "lng": 11.79966711089634,
+        "lat": -4.697018638703005
+      },
+      {
+        "lng": 11.79953507101685,
+        "lat": -4.697124597467869
+      },
+      {
+        "lng": 11.79939699588311,
+        "lat": -4.697220930252892
+      },
+      {
+        "lng": 11.79923175516952,
+        "lat": -4.697255037434709
+      },
+      {
+        "lng": 11.79907142264783,
+        "lat": -4.697208332212131
+      },
+      {
+        "lng": 11.79899354927946,
+        "lat": -4.697114221128742
+      },
+      {
+        "lng": 11.79893263721495,
+        "lat": -4.696988813881494
+      },
+      {
+        "lng": 11.79894685517018,
+        "lat": -4.696828856739447
+      },
+      {
+        "lng": 11.79901790085288,
+        "lat": -4.696680029539669
+      },
+      {
+        "lng": 11.79912142453381,
+        "lat": -4.69658928335771
+      },
+      {
+        "lng": 11.79883132475439,
+        "lat": -4.696300764451751
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_15A4954CA737116DCE7F",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#424242"
+      }
+    },
+    "area": "69070.92",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "69070.92",
+      "areaInHa": "6.907092",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1113563020": {
+    "id": "0CE94C0D16370C8CF78B",
+    "name": "G3",
+    "coordinates": [
+      {
+        "lng": 11.81217444723069,
+        "lat": -4.692862407266254
+      },
+      {
+        "lng": 11.81232399209778,
+        "lat": -4.692745486545978
+      },
+      {
+        "lng": 11.81147171338809,
+        "lat": -4.691707468407923
+      },
+      {
+        "lng": 11.81147934461704,
+        "lat": -4.691897185584187
+      },
+      {
+        "lng": 11.81147673873223,
+        "lat": -4.692024869579621
+      },
+      {
+        "lng": 11.81217444723069,
+        "lat": -4.692862407266254
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3D21D28CD137116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00DE02"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1116723256": {
+    "id": "0D71DCF9EA370B97C26A",
+    "name": "IND-30",
+    "coordinates": [
+      {
+        "lng": 11.80752874947116,
+        "lat": -4.685326200761422
+      },
+      {
+        "lng": 11.80826838526589,
+        "lat": -4.684740600844869
+      },
+      {
+        "lng": 11.80708105070916,
+        "lat": -4.683143313400944
+      },
+      {
+        "lng": 11.80631250660971,
+        "lat": -4.683727327067775
+      },
+      {
+        "lng": 11.80752874947116,
+        "lat": -4.685326200761422
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1224783744": {
+    "id": "0B18E56CC0370BCB1570",
+    "name": "G1",
+    "coordinates": [
+      {
+        "lng": 11.81696985283971,
+        "lat": -4.687667231775133
+      },
+      {
+        "lng": 11.81708443064687,
+        "lat": -4.687708523193789
+      },
+      {
+        "lng": 11.81715556357322,
+        "lat": -4.687770125849103
+      },
+      {
+        "lng": 11.81866919987736,
+        "lat": -4.686461874114441
+      },
+      {
+        "lng": 11.81858345693387,
+        "lat": -4.686324627400723
+      },
+      {
+        "lng": 11.81696985283971,
+        "lat": -4.687667231775133
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3D21D28CD137116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00DE02"
+      }
+    },
+    "area": "2400.21",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2400.21",
+      "areaInHa": "0.240021",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1238856673": {
+    "id": "031C8D7B0B370B7BD2EB",
+    "name": "IND-32",
+    "coordinates": [
+      {
+        "lng": 11.81245676693162,
+        "lat": -4.682242902221536
+      },
+      {
+        "lng": 11.81332437041596,
+        "lat": -4.683403524416684
+      },
+      {
+        "lng": 11.81561956443956,
+        "lat": -4.681728262159199
+      },
+      {
+        "lng": 11.81479690736611,
+        "lat": -4.680457871233985
+      },
+      {
+        "lng": 11.81245676693162,
+        "lat": -4.682242902221536
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "51634.77",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "51634.77",
+      "areaInHa": "5.163476999999999",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1255399457": {
+    "id": "06E25E5247370BBDA94E",
+    "name": "ZSS 2",
+    "coordinates": [
+      {
+        "lng": 11.81309363245492,
+        "lat": -4.684664475237971
+      },
+      {
+        "lng": 11.81352415013225,
+        "lat": -4.684305112179993
+      },
+      {
+        "lng": 11.81324965288781,
+        "lat": -4.683936054408002
+      },
+      {
+        "lng": 11.81280554477837,
+        "lat": -4.684296244806507
+      },
+      {
+        "lng": 11.81309363245492,
+        "lat": -4.684664475237971
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "2500",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2500",
+      "areaInHa": "0.25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1363518443": {
+    "id": "07388E2117370C0956DD",
+    "name": "IND 15",
+    "coordinates": [
+      {
+        "lng": 11.80832595422925,
+        "lat": -4.691902460554978
+      },
+      {
+        "lng": 11.80905697124309,
+        "lat": -4.692555347243017
+      },
+      {
+        "lng": 11.81064943514907,
+        "lat": -4.691338134288463
+      },
+      {
+        "lng": 11.81008128698959,
+        "lat": -4.690593315148489
+      },
+      {
+        "lng": 11.80832595422925,
+        "lat": -4.691902460554978
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "33379.66",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "33379.66",
+      "areaInHa": "3.337966",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1388019588": {
+    "id": "015083E773370C8AF48C",
+    "name": "G5",
+    "coordinates": [
+      {
+        "lng": 11.79419059439621,
+        "lat": -4.682770198545913
+      },
+      {
+        "lng": 11.79441924861553,
+        "lat": -4.682603482402547
+      },
+      {
+        "lng": 11.7926993143829,
+        "lat": -4.68043998618651
+      },
+      {
+        "lng": 11.79249211326589,
+        "lat": -4.680598754029645
+      },
+      {
+        "lng": 11.79419059439621,
+        "lat": -4.682770198545913
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3D21D28CD137116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00DE02"
+      }
+    },
+    "area": "6307.46",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "6307.46",
+      "areaInHa": "0.630746",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1452520481": {
+    "id": "0863D4424D370C74D2B0",
+    "name": "IND 77",
+    "coordinates": [
+      {
+        "lng": 11.79576882201057,
+        "lat": -4.681571152781756
+      },
+      {
+        "lng": 11.79703568125282,
+        "lat": -4.680606494643364
+      },
+      {
+        "lng": 11.79537649891336,
+        "lat": -4.678601206517553
+      },
+      {
+        "lng": 11.79408734080833,
+        "lat": -4.679503033220108
+      },
+      {
+        "lng": 11.79576882201057,
+        "lat": -4.681571152781756
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "50704.61",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "50704.61",
+      "areaInHa": "5.070461",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1523568489": {
+    "id": "097E53DFC4370C602BA6",
+    "name": "STP 02",
+    "coordinates": [
+      {
+        "lng": 11.79607712666385,
+        "lat": -4.681933554364046
+      },
+      {
+        "lng": 11.79529502777001,
+        "lat": -4.682546941638869
+      },
+      {
+        "lng": 11.7955911315055,
+        "lat": -4.682944331019841
+      },
+      {
+        "lng": 11.79591785571449,
+        "lat": -4.683026344932947
+      },
+      {
+        "lng": 11.79652844721095,
+        "lat": -4.682502400613943
+      },
+      {
+        "lng": 11.79607712666385,
+        "lat": -4.681933554364046
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "9329.48",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "9329.48",
+      "areaInHa": "0.932948",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1576226150": {
+    "id": "03E4FBC6D5370C07F19C",
+    "name": "IND 16",
+    "coordinates": [
+      {
+        "lng": 11.80832571167127,
+        "lat": -4.691903784963247
+      },
+      {
+        "lng": 11.81009184752789,
+        "lat": -4.690597390900364
+      },
+      {
+        "lng": 11.80946499057831,
+        "lat": -4.68980192128109
+      },
+      {
+        "lng": 11.80934194969167,
+        "lat": -4.689740687233523
+      },
+      {
+        "lng": 11.80920837293021,
+        "lat": -4.689715159790174
+      },
+      {
+        "lng": 11.80909427162595,
+        "lat": -4.689747765038281
+      },
+      {
+        "lng": 11.80738534993921,
+        "lat": -4.691071404636411
+      },
+      {
+        "lng": 11.80832571167127,
+        "lat": -4.691903784963247
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "35892.58",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "35892.58",
+      "areaInHa": "3.589258",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1586631337": {
+    "id": "042EEACF78370C7B190D",
+    "name": "IND-73",
+    "coordinates": [
+      {
+        "lng": 11.79967591001979,
+        "lat": -4.67589527444784
+      },
+      {
+        "lng": 11.80100231343925,
+        "lat": -4.677546333444832
+      },
+      {
+        "lng": 11.80186675878512,
+        "lat": -4.676852985218883
+      },
+      {
+        "lng": 11.8006347366854,
+        "lat": -4.675291662127841
+      },
+      {
+        "lng": 11.79967591001979,
+        "lat": -4.67589527444784
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "28681.49",
+    "photos": null,
+    "details": {
+      "name": "IND-73",
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "28681.49",
+      "areaInHa": "2.8681490000000003",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": {
+      "logo": "",
+      "images": []
+    }
+  },
+  "1592857099": {
+    "id": "0F13A60DB7370B878C15",
+    "name": "IND 88",
+    "coordinates": [
+      {
+        "lng": 11.80632676854806,
+        "lat": -4.681792543599785
+      },
+      {
+        "lng": 11.80706986161774,
+        "lat": -4.682722295560405
+      },
+      {
+        "lng": 11.81033851854003,
+        "lat": -4.68010207730424
+      },
+      {
+        "lng": 11.80966277990334,
+        "lat": -4.679191735663001
+      },
+      {
+        "lng": 11.80632676854806,
+        "lat": -4.681792543599785
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "60000",
+    "details": {
+      "companyName": "AFRICA ALLOYS",
+      "activity": "",
+      "areaInSqm": "60000",
+      "areaInHa": "6",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1674495269": {
+    "id": "0B78242EE2370C893135",
+    "name": "G7",
+    "coordinates": [
+      {
+        "lng": 11.7891956970181,
+        "lat": -4.683094197648425
+      },
+      {
+        "lng": 11.78909417034616,
+        "lat": -4.682970225434016
+      },
+      {
+        "lng": 11.78793404352325,
+        "lat": -4.683765806655985
+      },
+      {
+        "lng": 11.78803797239592,
+        "lat": -4.6838957580914
+      },
+      {
+        "lng": 11.7891956970181,
+        "lat": -4.683094197648425
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3D21D28CD137116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00DE02"
+      }
+    },
+    "area": "458.23",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "458.23",
+      "areaInHa": "0.045823",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1715341975": {
+    "id": "07AF93DCC3370C6BB434",
+    "name": "RESIDENTIAL 01",
+    "coordinates": [
+      {
+        "lng": 11.78966405870868,
+        "lat": -4.685893310095228
+      },
+      {
+        "lng": 11.78985856023974,
+        "lat": -4.685729424758923
+      },
+      {
+        "lng": 11.78994685098301,
+        "lat": -4.685710783367326
+      },
+      {
+        "lng": 11.79001686166922,
+        "lat": -4.68572576499276
+      },
+      {
+        "lng": 11.79011311228064,
+        "lat": -4.685784877086613
+      },
+      {
+        "lng": 11.79019972202632,
+        "lat": -4.685809219350858
+      },
+      {
+        "lng": 11.79093012120995,
+        "lat": -4.685251798810897
+      },
+      {
+        "lng": 11.78919613586658,
+        "lat": -4.68309131244158
+      },
+      {
+        "lng": 11.78803472623843,
+        "lat": -4.683894711467082
+      },
+      {
+        "lng": 11.78966405870868,
+        "lat": -4.685893310095228
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_64D16F1E7137116DCE7D",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#ffee58"
+      }
+    },
+    "area": "17610.09",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "17610.09",
+      "areaInHa": "1.761009",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1913994154": {
+    "id": "0479C6DEA0370C29AA5D",
+    "name": "IND 16B",
+    "coordinates": [
+      {
+        "lng": 11.8070237880053,
+        "lat": -4.691363598900108
+      },
+      {
+        "lng": 11.80530133639943,
+        "lat": -4.692721817503782
+      },
+      {
+        "lng": 11.8082194818979,
+        "lat": -4.695341655723252
+      },
+      {
+        "lng": 11.80998928742472,
+        "lat": -4.694020600952771
+      },
+      {
+        "lng": 11.8070237880053,
+        "lat": -4.691363598900108
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "87899.2",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "87899.2",
+      "areaInHa": "8.78992",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "1919228785": {
+    "id": "0A4690C7CA370B76A5C6",
+    "name": "IND-34",
+    "coordinates": [
+      {
+        "lng": 11.81289285420004,
+        "lat": -4.677527805581889
+      },
+      {
+        "lng": 11.81035211863658,
+        "lat": -4.679533429817447
+      },
+      {
+        "lng": 11.81157389843923,
+        "lat": -4.681055577633238
+      },
+      {
+        "lng": 11.81401734064022,
+        "lat": -4.679204105556227
+      },
+      {
+        "lng": 11.81289285420004,
+        "lat": -4.677527805581889
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "70801.81",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "70801.81",
+      "areaInHa": "7.080181",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2004286837": {
+    "id": "0CA8815EE8370B8FE5FE",
+    "name": "IND 24",
+    "coordinates": [
+      {
+        "lng": 11.80936122576087,
+        "lat": -4.683867121110381
+      },
+      {
+        "lng": 11.80993223615156,
+        "lat": -4.684667240933166
+      },
+      {
+        "lng": 11.81230393081516,
+        "lat": -4.682663541019445
+      },
+      {
+        "lng": 11.81171679280681,
+        "lat": -4.681881604878138
+      },
+      {
+        "lng": 11.80936122576087,
+        "lat": -4.683867121110381
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "40775",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "40775",
+      "areaInHa": "4.0775",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2044496079": {
+    "id": "0922CA89C0370B899FA1",
+    "name": "F2",
+    "coordinates": [
+      {
+        "lng": 11.80652949898219,
+        "lat": -4.673729975142619
+      },
+      {
+        "lng": 11.80609971317015,
+        "lat": -4.674067730375678
+      },
+      {
+        "lng": 11.80603611672839,
+        "lat": -4.674216582675125
+      },
+      {
+        "lng": 11.80606101858291,
+        "lat": -4.674316795524684
+      },
+      {
+        "lng": 11.80664036042205,
+        "lat": -4.675021809692714
+      },
+      {
+        "lng": 11.80718817266934,
+        "lat": -4.674580302782045
+      },
+      {
+        "lng": 11.80652949898219,
+        "lat": -4.673729975142619
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "4719.23",
+    "details": {
+      "companyName": "Batching Plant",
+      "activity": "",
+      "areaInSqm": "4719.23",
+      "areaInHa": "0.471923",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2078286673": {
+    "id": "05E21919F1370B66BC76",
+    "name": "IND 85",
+    "coordinates": [
+      {
+        "lng": 11.79604992426438,
+        "lat": -4.681948160562508
+      },
+      {
+        "lng": 11.79825446362147,
+        "lat": -4.684772696090558
+      },
+      {
+        "lng": 11.80117540785683,
+        "lat": -4.687636309630343
+      },
+      {
+        "lng": 11.80523147445932,
+        "lat": -4.684535527802788
+      },
+      {
+        "lng": 11.80291323275295,
+        "lat": -4.681600894852357
+      },
+      {
+        "lng": 11.80187088728718,
+        "lat": -4.680299178644889
+      },
+      {
+        "lng": 11.80118338532901,
+        "lat": -4.680856121151947
+      },
+      {
+        "lng": 11.80064747817808,
+        "lat": -4.680261716807297
+      },
+      {
+        "lng": 11.80136624744604,
+        "lat": -4.679641469896404
+      },
+      {
+        "lng": 11.80044724593026,
+        "lat": -4.678509860657011
+      },
+      {
+        "lng": 11.79604992426438,
+        "lat": -4.681948160562508
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "850000",
+    "photos": null,
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "IND 85",
+      "companyName": "PT DELTA DUNIA TEKSTIL",
+      "activity": "ind type",
+      "areaInSqm": "850000",
+      "areaInHa": "85",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "category": "Commercial",
+      "subCategory": "Vacant",
+      "shedSizeInSqm": ""
+    }
+  },
+  "2142503835": {
+    "id": "0B48974173370C52448D",
+    "name": "LOGISTIC ZONE (Warehouse & ICD)",
+    "coordinates": [
+      {
+        "lng": 11.79880990962482,
+        "lat": -4.696307240155066
+      },
+      {
+        "lng": 11.79970867714539,
+        "lat": -4.695562126942447
+      },
+      {
+        "lng": 11.80020174916688,
+        "lat": -4.69595503925165
+      },
+      {
+        "lng": 11.80330670900902,
+        "lat": -4.693603067866524
+      },
+      {
+        "lng": 11.8017818322667,
+        "lat": -4.6921841944581
+      },
+      {
+        "lng": 11.80122700127911,
+        "lat": -4.692552655842798
+      },
+      {
+        "lng": 11.8003719795583,
+        "lat": -4.691694989073128
+      },
+      {
+        "lng": 11.79670383728811,
+        "lat": -4.694378938296142
+      },
+      {
+        "lng": 11.79880990962482,
+        "lat": -4.696307240155066
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_39F9FF652137116DCE7D",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#C9795F"
+      }
+    },
+    "area": "168427.64",
+    "photos": null,
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "LOGISTIC ZONE (Warehouse & ICD)",
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "168427.64",
+      "areaInHa": "16.842764000000003",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "category": "Commercial",
+      "subCategory": "Weighbridge",
+      "shedSizeInSqm": ""
+    }
+  },
+  "2289917243": {
+    "id": "01FC92AD84370B77A189",
+    "name": "SWC",
+    "coordinates": [
+      {
+        "lng": 11.81430739726376,
+        "lat": -4.684677131448413
+      },
+      {
+        "lng": 11.81441782476978,
+        "lat": -4.684781113740375
+      },
+      {
+        "lng": 11.8145353127055,
+        "lat": -4.684829987338849
+      },
+      {
+        "lng": 11.81466599821693,
+        "lat": -4.684824035786606
+      },
+      {
+        "lng": 11.81486920525359,
+        "lat": -4.684700908052369
+      },
+      {
+        "lng": 11.8150248239008,
+        "lat": -4.684541375888729
+      },
+      {
+        "lng": 11.81523233915196,
+        "lat": -4.684420722643092
+      },
+      {
+        "lng": 11.81539693106,
+        "lat": -4.684269037646952
+      },
+      {
+        "lng": 11.81495173538674,
+        "lat": -4.683685678385043
+      },
+      {
+        "lng": 11.81405849831099,
+        "lat": -4.684357775103766
+      },
+      {
+        "lng": 11.81430739726376,
+        "lat": -4.684677131448413
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "8216.26",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "8216.26",
+      "areaInHa": "0.821626",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2426745508": {
+    "id": "00D8B21C46370BC27529",
+    "name": "IND 10",
+    "coordinates": [
+      {
+        "lng": 11.81128022056521,
+        "lat": -4.691476387669863
+      },
+      {
+        "lng": 11.81271550071902,
+        "lat": -4.693226074995735
+      },
+      {
+        "lng": 11.81387795822993,
+        "lat": -4.692338727425795
+      },
+      {
+        "lng": 11.81251358036352,
+        "lat": -4.690532519210647
+      },
+      {
+        "lng": 11.81128022056521,
+        "lat": -4.691476387669863
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "54148.94",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "54148.94",
+      "areaInHa": "5.414894",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2431824369": {
+    "id": "00537C6523370BB3F845",
+    "name": "IND-46",
+    "coordinates": [
+      {
+        "lng": 11.80945043593681,
+        "lat": -4.687674998884318
+      },
+      {
+        "lng": 11.80998506468495,
+        "lat": -4.688388913249875
+      },
+      {
+        "lng": 11.81034494338697,
+        "lat": -4.688099356521257
+      },
+      {
+        "lng": 11.80979563563836,
+        "lat": -4.687391686387014
+      },
+      {
+        "lng": 11.80945043593681,
+        "lat": -4.687674998884318
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2540135713": {
+    "id": "094BE53F40370B868293",
+    "name": "IND 85",
+    "coordinates": [
+      {
+        "lng": 11.80508023158168,
+        "lat": -4.683594156575451
+      },
+      {
+        "lng": 11.80546306816359,
+        "lat": -4.683292382785052
+      },
+      {
+        "lng": 11.80582408970909,
+        "lat": -4.683730097078541
+      },
+      {
+        "lng": 11.80648978156347,
+        "lat": -4.683187226664788
+      },
+      {
+        "lng": 11.80573065602472,
+        "lat": -4.682255728637335
+      },
+      {
+        "lng": 11.80966591871951,
+        "lat": -4.679195215694882
+      },
+      {
+        "lng": 11.80714524467386,
+        "lat": -4.676084288774979
+      },
+      {
+        "lng": 11.80223026576428,
+        "lat": -4.680043021986987
+      },
+      {
+        "lng": 11.80508023158168,
+        "lat": -4.683594156575451
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "850000",
+    "details": {
+      "companyName": "PT DELTA DUNIA TEKSTIL",
+      "activity": "",
+      "areaInSqm": "850000",
+      "areaInHa": "85",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2688641929": {
+    "id": "005789CD1B370BC7CB08",
+    "name": "FIRE STATION",
+    "coordinates": [
+      {
+        "lng": 11.81364476324437,
+        "lat": -4.686951121032923
+      },
+      {
+        "lng": 11.8141842689718,
+        "lat": -4.686533559261693
+      },
+      {
+        "lng": 11.81384321041606,
+        "lat": -4.68605566784963
+      },
+      {
+        "lng": 11.81332338023694,
+        "lat": -4.686481833997175
+      },
+      {
+        "lng": 11.81364476324437,
+        "lat": -4.686951121032923
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "4900",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "4900",
+      "areaInHa": "0.49",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2795353688": {
+    "id": "0EB501EED2370C2250B7",
+    "name": "MRSS",
+    "coordinates": [
+      {
+        "lng": 11.80465566069935,
+        "lat": -4.688599902399405
+      },
+      {
+        "lng": 11.80563217094133,
+        "lat": -4.689472922823825
+      },
+      {
+        "lng": 11.80785550668792,
+        "lat": -4.687741484941174
+      },
+      {
+        "lng": 11.80709876022269,
+        "lat": -4.686706240749299
+      },
+      {
+        "lng": 11.80465566069935,
+        "lat": -4.688599902399405
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "50284.86",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "50284.86",
+      "areaInHa": "5.028486",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2797860314": {
+    "id": "00E19E8DE4370B9CDDD6",
+    "name": "IND 35/36",
+    "coordinates": [
+      {
+        "lng": 11.81267333349506,
+        "lat": -4.685014247141062
+      },
+      {
+        "lng": 11.81332186258739,
+        "lat": -4.68581727671317
+      },
+      {
+        "lng": 11.81403753064903,
+        "lat": -4.685277787061914
+      },
+      {
+        "lng": 11.81408275785505,
+        "lat": -4.68520968049523
+      },
+      {
+        "lng": 11.81408747142528,
+        "lat": -4.685126471603726
+      },
+      {
+        "lng": 11.81406628826925,
+        "lat": -4.685060162698026
+      },
+      {
+        "lng": 11.81401603357958,
+        "lat": -4.684983677237284
+      },
+      {
+        "lng": 11.81352489640086,
+        "lat": -4.684305086383016
+      },
+      {
+        "lng": 11.81267333349506,
+        "lat": -4.685014247141062
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "9518.71",
+    "details": {
+      "companyName": "FHC MEDICA",
+      "activity": "",
+      "areaInSqm": "9518.71",
+      "areaInHa": "0.9518709999999999",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2836620525": {
+    "id": "0647E1D7CD370C71D7E8",
+    "name": "IND 77B",
+    "coordinates": [
+      {
+        "lng": 11.78925329441712,
+        "lat": -4.682846190942728
+      },
+      {
+        "lng": 11.79075197546324,
+        "lat": -4.684705716747545
+      },
+      {
+        "lng": 11.79142126936076,
+        "lat": -4.68419072663198
+      },
+      {
+        "lng": 11.79175060686435,
+        "lat": -4.684628922699609
+      },
+      {
+        "lng": 11.7941935762665,
+        "lat": -4.682772945335203
+      },
+      {
+        "lng": 11.79249035601605,
+        "lat": -4.680604019794663
+      },
+      {
+        "lng": 11.78925329441712,
+        "lat": -4.682846190942728
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "121676.59",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "121676.59",
+      "areaInHa": "12.167659",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2899193057": {
+    "id": "023654DF24370C80A9E4",
+    "name": "IND-69",
+    "coordinates": [
+      {
+        "lng": 11.80433009545678,
+        "lat": -4.674915553764156
+      },
+      {
+        "lng": 11.80513640648563,
+        "lat": -4.674247316380121
+      },
+      {
+        "lng": 11.80419137266067,
+        "lat": -4.673051975484296
+      },
+      {
+        "lng": 11.80332592958481,
+        "lat": -4.673597373936277
+      },
+      {
+        "lng": 11.80433009545678,
+        "lat": -4.674915553764156
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "17830.04",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "17830.04",
+      "areaInHa": "1.783004",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2961719752": {
+    "id": "032C459FE4370C2185C0",
+    "name": "IND 17",
+    "coordinates": [
+      {
+        "lng": 11.80861687862656,
+        "lat": -4.688742508654125
+      },
+      {
+        "lng": 11.80785820432911,
+        "lat": -4.687734936656165
+      },
+      {
+        "lng": 11.80563091478939,
+        "lat": -4.689472239418867
+      },
+      {
+        "lng": 11.80658749672218,
+        "lat": -4.690350078270692
+      },
+      {
+        "lng": 11.80861687862656,
+        "lat": -4.688742508654125
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "46587.24",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "46587.24",
+      "areaInHa": "4.658723999999999",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3114982068": {
+    "id": "04536A713D370BB80712",
+    "name": "IND-39",
+    "coordinates": [
+      {
+        "lng": 11.81231992152472,
+        "lat": -4.68655022086641
+      },
+      {
+        "lng": 11.81266408207338,
+        "lat": -4.686303751727163
+      },
+      {
+        "lng": 11.8120539910756,
+        "lat": -4.685522869337492
+      },
+      {
+        "lng": 11.81173640474582,
+        "lat": -4.6857806434682
+      },
+      {
+        "lng": 11.81231992152472,
+        "lat": -4.68655022086641
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3169214375": {
+    "id": "02C52EFFB6370B6F9902",
+    "name": "IND 61",
+    "coordinates": [
+      {
+        "lng": 11.80747144864412,
+        "lat": -4.676031962179721
+      },
+      {
+        "lng": 11.80885127270025,
+        "lat": -4.677724422518226
+      },
+      {
+        "lng": 11.81171498327089,
+        "lat": -4.675653037211105
+      },
+      {
+        "lng": 11.81047051118245,
+        "lat": -4.673759595486746
+      },
+      {
+        "lng": 11.80747144864412,
+        "lat": -4.676031962179721
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "100000",
+    "details": {
+      "companyName": "ATMS",
+      "activity": "",
+      "areaInSqm": "100000",
+      "areaInHa": "10",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3188527674": {
+    "id": "034943FA52370B956D30",
+    "name": "IND 25",
+    "coordinates": [
+      {
+        "lng": 11.8102926157996,
+        "lat": -4.681764768265125
+      },
+      {
+        "lng": 11.81049587358321,
+        "lat": -4.681612299735775
+      },
+      {
+        "lng": 11.8110928997942,
+        "lat": -4.682413507791384
+      },
+      {
+        "lng": 11.81171679280681,
+        "lat": -4.681881604878138
+      },
+      {
+        "lng": 11.81069258012144,
+        "lat": -4.68048545205679
+      },
+      {
+        "lng": 11.81061459187482,
+        "lat": -4.680401779966322
+      },
+      {
+        "lng": 11.81053407736141,
+        "lat": -4.680404084317957
+      },
+      {
+        "lng": 11.81046446000541,
+        "lat": -4.680415979632023
+      },
+      {
+        "lng": 11.809767715401,
+        "lat": -4.681014239591067
+      },
+      {
+        "lng": 11.8102926157996,
+        "lat": -4.681764768265125
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "24817.03",
+    "details": {
+      "companyName": "WARE HOUSE 1 & 2",
+      "activity": "",
+      "areaInSqm": "24817.03",
+      "areaInHa": "2.481703",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3316693233": {
+    "id": "0087EA664D370BB36064",
+    "name": "IND-47",
+    "coordinates": [
+      {
+        "lng": 11.80909198039463,
+        "lat": -4.687979170431204
+      },
+      {
+        "lng": 11.8096176102358,
+        "lat": -4.688665616227795
+      },
+      {
+        "lng": 11.80998864193109,
+        "lat": -4.688387682992095
+      },
+      {
+        "lng": 11.80945932595614,
+        "lat": -4.687675903322829
+      },
+      {
+        "lng": 11.80909198039463,
+        "lat": -4.687979170431204
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3374498533": {
+    "id": "04DBCBC4D6370B8145A8",
+    "name": "IND 01",
+    "coordinates": [
+      {
+        "lng": 11.81690142193085,
+        "lat": -4.683804951397639
+      },
+      {
+        "lng": 11.81506439624914,
+        "lat": -4.685215814272603
+      },
+      {
+        "lng": 11.81500479528503,
+        "lat": -4.685322613876881
+      },
+      {
+        "lng": 11.81498885951429,
+        "lat": -4.685443087282466
+      },
+      {
+        "lng": 11.81504768308544,
+        "lat": -4.685596162618179
+      },
+      {
+        "lng": 11.81516365123385,
+        "lat": -4.685736632556823
+      },
+      {
+        "lng": 11.81669536640145,
+        "lat": -4.687665514520861
+      },
+      {
+        "lng": 11.81676696914341,
+        "lat": -4.687654402715966
+      },
+      {
+        "lng": 11.81683515578398,
+        "lat": -4.687650651387364
+      },
+      {
+        "lng": 11.81690639737623,
+        "lat": -4.687657372445588
+      },
+      {
+        "lng": 11.81697041463422,
+        "lat": -4.687667313546869
+      },
+      {
+        "lng": 11.81858414727286,
+        "lat": -4.686325023654155
+      },
+      {
+        "lng": 11.81690142193085,
+        "lat": -4.683804951397639
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "100000",
+    "details": {
+      "companyName": "SPRAY ENGINEERING",
+      "activity": "",
+      "areaInSqm": "100000",
+      "areaInHa": "10",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3498381210": {
+    "id": "0A00FB128A370C67F925",
+    "name": "ZSS 3",
+    "coordinates": [
+      {
+        "lng": 11.80064464925384,
+        "lat": -4.680255594671116
+      },
+      {
+        "lng": 11.80118405526029,
+        "lat": -4.680865280192312
+      },
+      {
+        "lng": 11.80187843328834,
+        "lat": -4.680325348501087
+      },
+      {
+        "lng": 11.80136632183756,
+        "lat": -4.679638057621729
+      },
+      {
+        "lng": 11.80064464925384,
+        "lat": -4.680255594671116
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "2500",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2500",
+      "areaInHa": "0.25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3557884770": {
+    "id": "05E399E564370C589C92",
+    "name": "U3",
+    "coordinates": [
+      {
+        "lng": 11.79912120319376,
+        "lat": -4.696590467225713
+      },
+      {
+        "lng": 11.79918392207125,
+        "lat": -4.696572918848757
+      },
+      {
+        "lng": 11.79924499475309,
+        "lat": -4.696572376022524
+      },
+      {
+        "lng": 11.79930853553442,
+        "lat": -4.696572847630018
+      },
+      {
+        "lng": 11.79936206520334,
+        "lat": -4.696590965669201
+      },
+      {
+        "lng": 11.79943509066879,
+        "lat": -4.696589636978779
+      },
+      {
+        "lng": 11.79948062447887,
+        "lat": -4.696552283741506
+      },
+      {
+        "lng": 11.79987085402837,
+        "lat": -4.696218148009652
+      },
+      {
+        "lng": 11.79961555708261,
+        "lat": -4.69598302749542
+      },
+      {
+        "lng": 11.79901566584408,
+        "lat": -4.696496264739165
+      },
+      {
+        "lng": 11.79912120319376,
+        "lat": -4.696590467225713
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "45551.42",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "45551.42",
+      "areaInHa": "4.555142",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3612249425": {
+    "id": "026D172756370B92F7B7",
+    "name": "IND 19",
+    "coordinates": [
+      {
+        "lng": 11.80935735988499,
+        "lat": -4.683866577037437
+      },
+      {
+        "lng": 11.8068791317811,
+        "lat": -4.685852582719331
+      },
+      {
+        "lng": 11.80750813920293,
+        "lat": -4.686677596064109
+      },
+      {
+        "lng": 11.80993194832815,
+        "lat": -4.684669200642907
+      },
+      {
+        "lng": 11.80935735988499,
+        "lat": -4.683866577037437
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "40775",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "40775",
+      "areaInHa": "4.0775",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3623984504": {
+    "id": "0944D52BC4370B90712A",
+    "name": "IND 23",
+    "coordinates": [
+      {
+        "lng": 11.80992535033191,
+        "lat": -4.684654736816098
+      },
+      {
+        "lng": 11.81053887738589,
+        "lat": -4.685485803251025
+      },
+      {
+        "lng": 11.81291852727453,
+        "lat": -4.683455263405021
+      },
+      {
+        "lng": 11.81229020564316,
+        "lat": -4.682665643192058
+      },
+      {
+        "lng": 11.80992535033191,
+        "lat": -4.684654736816098
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "40775",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "40775",
+      "areaInHa": "4.0775",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3759747844": {
+    "id": "071FA96059370B7B4FC3",
+    "name": "IND-33",
+    "coordinates": [
+      {
+        "lng": 11.8115737648364,
+        "lat": -4.681055956105499
+      },
+      {
+        "lng": 11.81246673461372,
+        "lat": -4.682252106681112
+      },
+      {
+        "lng": 11.81480685385944,
+        "lat": -4.680453343375947
+      },
+      {
+        "lng": 11.81399148055295,
+        "lat": -4.679187159116197
+      },
+      {
+        "lng": 11.8115737648364,
+        "lat": -4.681055956105499
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "53853.59",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "53853.59",
+      "areaInHa": "5.385358999999999",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "3819004716": {
+    "id": "0389255199370BB62987",
+    "name": "IND-44",
+    "coordinates": [
+      {
+        "lng": 11.81067820892331,
+        "lat": -4.687839791626368
+      },
+      {
+        "lng": 11.81100390398457,
+        "lat": -4.687572770423618
+      },
+      {
+        "lng": 11.81045258741202,
+        "lat": -4.686852620543132
+      },
+      {
+        "lng": 11.81012316894901,
+        "lat": -4.687127063116341
+      },
+      {
+        "lng": 11.81067820892331,
+        "lat": -4.687839791626368
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4031609202": {
+    "id": "0A503E2490370C9A7B46",
+    "name": "GREEN BUFFER (50 M) FOR SERVICES",
+    "coordinates": [
+      {
+        "lng": 11.80467154683157,
+        "lat": -4.688603897277241
+      },
+      {
+        "lng": 11.80425668471913,
+        "lat": -4.68890156953808
+      },
+      {
+        "lng": 11.80662884675967,
+        "lat": -4.691020369671111
+      },
+      {
+        "lng": 11.8070248037601,
+        "lat": -4.690742457345184
+      },
+      {
+        "lng": 11.80467154683157,
+        "lat": -4.688603897277241
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_4E89D3AF3037116DCE7E",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#6DDE00"
+      }
+    },
+    "area": "53556.7",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "53556.7",
+      "areaInHa": "5.35567",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4065741489": {
+    "id": "010230A0E7370C96804C",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 11.8138775518219,
+        "lat": -4.692338359997044
+      },
+      {
+        "lng": 11.81271263343255,
+        "lat": -4.693217653349947
+      },
+      {
+        "lng": 11.81232166735763,
+        "lat": -4.692744502622377
+      },
+      {
+        "lng": 11.81074121422681,
+        "lat": -4.694041156644493
+      },
+      {
+        "lng": 11.81183216731653,
+        "lat": -4.695021466806157
+      },
+      {
+        "lng": 11.81419660469498,
+        "lat": -4.692759078977942
+      },
+      {
+        "lng": 11.8138775518219,
+        "lat": -4.692338359997044
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_150D4BDC0837116DCE7E",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00796b"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "Untitled polygon",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "subCategory": "Vacant",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4113590615": {
+    "id": "07E597FEF8370C661AF6",
+    "name": "WATER WORKS",
+    "coordinates": [
+      {
+        "lng": 11.81121021716571,
+        "lat": -4.678868670521257
+      },
+      {
+        "lng": 11.81079935094343,
+        "lat": -4.678301165674172
+      },
+      {
+        "lng": 11.8099213318018,
+        "lat": -4.678992893277776
+      },
+      {
+        "lng": 11.81035108181419,
+        "lat": -4.679548388916446
+      },
+      {
+        "lng": 11.81121021716571,
+        "lat": -4.678868670521257
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "10500",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "10500",
+      "areaInHa": "1.05",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": {
+      "CAoSK0FGMVFpcFBxdmZtS0RZTkc3VlFhYVpiVUkxVEdpMXUzTWlFUUEzNkJvclk.": {
+        "lat": 6.594023844006514,
+        "lng": 2.253451980362946,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPqvfmKDYNG7VQaaZbUI1TGi1u3MiEQA36BorY=w512-h256-k-no",
+        "photoId": "CAoSK0FGMVFpcFBxdmZtS0RZTkc3VlFhYVpiVUkxVEdpMXUzTWlFUUEzNkJvclk."
+      }
+    }
+  },
+  "4340857493": {
+    "id": "08757B0070370BC5E7F7",
+    "name": "IND 05",
+    "coordinates": [
+      {
+        "lng": 11.81414811364091,
+        "lat": -4.689870536576372
+      },
+      {
+        "lng": 11.81643130545167,
+        "lat": -4.688035741198113
+      },
+      {
+        "lng": 11.81571061646672,
+        "lat": -4.687131897298691
+      },
+      {
+        "lng": 11.81343346137449,
+        "lat": -4.688954466551333
+      },
+      {
+        "lng": 11.81414811364091,
+        "lat": -4.689870536576372
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "43400",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "43400",
+      "areaInHa": "4.34",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4377219577": {
+    "id": "07FC4C8DC9370C89E926",
+    "name": "G5A",
+    "coordinates": [
+      {
+        "lng": 11.79092832987186,
+        "lat": -4.685252568853375
+      },
+      {
+        "lng": 11.79109734458648,
+        "lat": -4.685129245383022
+      },
+      {
+        "lng": 11.78925540344908,
+        "lat": -4.682847210706661
+      },
+      {
+        "lng": 11.78909384108376,
+        "lat": -4.682971022754398
+      },
+      {
+        "lng": 11.79092832987186,
+        "lat": -4.685252568853375
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3D21D28CD137116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00DE02"
+      }
+    },
+    "area": "8249.42",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "8249.42",
+      "areaInHa": "0.824942",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4494269761": {
+    "id": "0E53A84C57370BB1A63D",
+    "name": "HEALTH CENTER",
+    "coordinates": [
+      {
+        "lng": 11.80901958137651,
+        "lat": -4.688581568019773
+      },
+      {
+        "lng": 11.80911851722464,
+        "lat": -4.688699609096465
+      },
+      {
+        "lng": 11.80917495817279,
+        "lat": -4.688741195063373
+      },
+      {
+        "lng": 11.80922616289903,
+        "lat": -4.688762311785464
+      },
+      {
+        "lng": 11.80929531609312,
+        "lat": -4.688783947980903
+      },
+      {
+        "lng": 11.80935817747289,
+        "lat": -4.688790594307624
+      },
+      {
+        "lng": 11.80941277282477,
+        "lat": -4.688790964991583
+      },
+      {
+        "lng": 11.80946737024817,
+        "lat": -4.688779655886421
+      },
+      {
+        "lng": 11.809619797139,
+        "lat": -4.688665453022998
+      },
+      {
+        "lng": 11.80934285831288,
+        "lat": -4.6883076779814
+      },
+      {
+        "lng": 11.80901958137651,
+        "lat": -4.688581568019773
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "2017.84",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2017.84",
+      "areaInHa": "0.201784",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4637312034": {
+    "id": "0DE3B9691F370BB4BC31",
+    "name": "IND-42",
+    "coordinates": [
+      {
+        "lng": 11.81079987554695,
+        "lat": -4.686562188811378
+      },
+      {
+        "lng": 11.81136697383738,
+        "lat": -4.687305974889083
+      },
+      {
+        "lng": 11.81168431433861,
+        "lat": -4.687054926133792
+      },
+      {
+        "lng": 11.81111554772171,
+        "lat": -4.686295058364471
+      },
+      {
+        "lng": 11.81079987554695,
+        "lat": -4.686562188811378
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4780019097": {
+    "id": "05414131FB370B963EBB",
+    "name": "IND 26",
+    "coordinates": [
+      {
+        "lng": 11.80976722301187,
+        "lat": -4.681029985318143
+      },
+      {
+        "lng": 11.80919700353035,
+        "lat": -4.681450243234887
+      },
+      {
+        "lng": 11.81039431379463,
+        "lat": -4.683021560879385
+      },
+      {
+        "lng": 11.8110867081469,
+        "lat": -4.68239419373733
+      },
+      {
+        "lng": 11.81049754181826,
+        "lat": -4.681605605678278
+      },
+      {
+        "lng": 11.81029824919034,
+        "lat": -4.681763961343962
+      },
+      {
+        "lng": 11.80976722301187,
+        "lat": -4.681029985318143
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "19098.48",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "19098.48",
+      "areaInHa": "1.909848",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "4928471186": {
+    "id": "0926AA8BCB370C73C77B",
+    "name": "IND 77A",
+    "coordinates": [
+      {
+        "lng": 11.79269348737078,
+        "lat": -4.680445249498436
+      },
+      {
+        "lng": 11.79441813755617,
+        "lat": -4.682606200787362
+      },
+      {
+        "lng": 11.79576654402509,
+        "lat": -4.681561339673448
+      },
+      {
+        "lng": 11.79409010661607,
+        "lat": -4.679514811443425
+      },
+      {
+        "lng": 11.79269348737078,
+        "lat": -4.680445249498436
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "53131.2",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "53131.2",
+      "areaInHa": "5.31312",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5084940744": {
+    "id": "06BBC7F103370B6EA296",
+    "name": "IND-63",
+    "coordinates": [
+      {
+        "lng": 11.80747105685617,
+        "lat": -4.67604125385387
+      },
+      {
+        "lng": 11.81047108985801,
+        "lat": -4.673763750718184
+      },
+      {
+        "lng": 11.80916172645138,
+        "lat": -4.671742550858738
+      },
+      {
+        "lng": 11.80652154700129,
+        "lat": -4.673727630310957
+      },
+      {
+        "lng": 11.80747225077388,
+        "lat": -4.674932601032074
+      },
+      {
+        "lng": 11.8069380302313,
+        "lat": -4.67536401483454
+      },
+      {
+        "lng": 11.80747105685617,
+        "lat": -4.67604125385387
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5255094406": {
+    "id": "059D60A923370C93EE48",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 11.80885409449527,
+        "lat": -4.677713634385129
+      },
+      {
+        "lng": 11.8099253282861,
+        "lat": -4.679004371696457
+      },
+      {
+        "lng": 11.81080354610443,
+        "lat": -4.6783073070901
+      },
+      {
+        "lng": 11.81120586239991,
+        "lat": -4.678869383746219
+      },
+      {
+        "lng": 11.81288276535568,
+        "lat": -4.677525953266571
+      },
+      {
+        "lng": 11.81171374781295,
+        "lat": -4.675650176308385
+      },
+      {
+        "lng": 11.80885409449527,
+        "lat": -4.677713634385129
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_150D4BDC0837116DCE7E",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00796b"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5387978981": {
+    "id": "0666B170AA370B939CD5",
+    "name": "IND 21",
+    "coordinates": [
+      {
+        "lng": 11.80813359549978,
+        "lat": -4.687466752529269
+      },
+      {
+        "lng": 11.80876122312122,
+        "lat": -4.688254970859812
+      },
+      {
+        "lng": 11.81112817790769,
+        "lat": -4.686300300674721
+      },
+      {
+        "lng": 11.81053806619751,
+        "lat": -4.685485163046033
+      },
+      {
+        "lng": 11.80813359549978,
+        "lat": -4.687466752529269
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "40775",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "40775",
+      "areaInHa": "4.0775",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5388087460": {
+    "id": "0A3CE2388D370C837BB0",
+    "name": "IND-67",
+    "coordinates": [
+      {
+        "lng": 11.8059646989528,
+        "lat": -4.673596311357194
+      },
+      {
+        "lng": 11.80661626781978,
+        "lat": -4.673075334956818
+      },
+      {
+        "lng": 11.80575969499241,
+        "lat": -4.671967541053035
+      },
+      {
+        "lng": 11.80506529889387,
+        "lat": -4.672475781725156
+      },
+      {
+        "lng": 11.8059646989528,
+        "lat": -4.673596311357194
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "16619.24",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "16619.24",
+      "areaInHa": "1.6619240000000002",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5512843920": {
+    "id": "0F3EEF83E7370C28FAE9",
+    "name": "IND 16A",
+    "coordinates": [
+      {
+        "lng": 11.80403946496163,
+        "lat": -4.68869047198734
+      },
+      {
+        "lng": 11.80174517802622,
+        "lat": -4.690445200095535
+      },
+      {
+        "lng": 11.80448283876514,
+        "lat": -4.692725313179371
+      },
+      {
+        "lng": 11.80663127799374,
+        "lat": -4.691022200272946
+      },
+      {
+        "lng": 11.80403946496163,
+        "lat": -4.68869047198734
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "96823.19",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "96823.19",
+      "areaInHa": "9.682319",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5612227452": {
+    "id": "05B05D59FA370C1D7A18",
+    "name": "IND 17A",
+    "coordinates": [
+      {
+        "lng": 11.8086266180356,
+        "lat": -4.688729393563059
+      },
+      {
+        "lng": 11.80762330229077,
+        "lat": -4.689537896631141
+      },
+      {
+        "lng": 11.80799549708554,
+        "lat": -4.690001146307191
+      },
+      {
+        "lng": 11.80876794925772,
+        "lat": -4.689410904380797
+      },
+      {
+        "lng": 11.80886407668342,
+        "lat": -4.689311454906233
+      },
+      {
+        "lng": 11.80891014245592,
+        "lat": -4.689179114019129
+      },
+      {
+        "lng": 11.80886548810091,
+        "lat": -4.689024706415629
+      },
+      {
+        "lng": 11.8086266180356,
+        "lat": -4.688729393563059
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "10000",
+    "details": {
+      "companyName": "STP CONGO",
+      "activity": "",
+      "areaInSqm": "10000",
+      "areaInHa": "1",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5634630974": {
+    "id": "04D903D900370C84A873",
+    "name": "RESIDENTIAL 02",
+    "coordinates": [
+      {
+        "lng": 11.8072743471597,
+        "lat": -4.670861542028693
+      },
+      {
+        "lng": 11.80807070231794,
+        "lat": -4.671924315992595
+      },
+      {
+        "lng": 11.80878557711668,
+        "lat": -4.671346512491282
+      },
+      {
+        "lng": 11.80813304170999,
+        "lat": -4.670235427847771
+      },
+      {
+        "lng": 11.8072743471597,
+        "lat": -4.670861542028693
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_64D16F1E7137116DCE7D",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#ffee58"
+      }
+    },
+    "area": "47408.58",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "47408.58",
+      "areaInHa": "4.740858",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5660616225": {
+    "id": "04E82194A7370B8D233E",
+    "name": "ZSS 5",
+    "coordinates": [
+      {
+        "lng": 11.80508233442374,
+        "lat": -4.683594737877746
+      },
+      {
+        "lng": 11.80531043581301,
+        "lat": -4.683897877214728
+      },
+      {
+        "lng": 11.80535752386481,
+        "lat": -4.683953646749095
+      },
+      {
+        "lng": 11.80543858054456,
+        "lat": -4.683982995812396
+      },
+      {
+        "lng": 11.80551440175037,
+        "lat": -4.683972233731462
+      },
+      {
+        "lng": 11.80582293100336,
+        "lat": -4.683721470837996
+      },
+      {
+        "lng": 11.80546908768709,
+        "lat": -4.683289539889139
+      },
+      {
+        "lng": 11.80508233442374,
+        "lat": -4.683594737877746
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "2414.16",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2414.16",
+      "areaInHa": "0.241416",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5714798863": {
+    "id": "070DB87F8F370C7DB057",
+    "name": "IND-71",
+    "coordinates": [
+      {
+        "lng": 11.80266220244933,
+        "lat": -4.676225586224019
+      },
+      {
+        "lng": 11.80346872484612,
+        "lat": -4.675577568122031
+      },
+      {
+        "lng": 11.80242303782597,
+        "lat": -4.67416647809226
+      },
+      {
+        "lng": 11.8015283361021,
+        "lat": -4.674729072909225
+      },
+      {
+        "lng": 11.80266220244933,
+        "lat": -4.676225586224019
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "25402.54",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "25402.54",
+      "areaInHa": "2.540254",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5887601291": {
+    "id": "06810FFDCC370C802EE0",
+    "name": "IND-70",
+    "coordinates": [
+      {
+        "lng": 11.80242259886656,
+        "lat": -4.674166346733402
+      },
+      {
+        "lng": 11.80346550578652,
+        "lat": -4.675588197443385
+      },
+      {
+        "lng": 11.80432217359733,
+        "lat": -4.674915779122517
+      },
+      {
+        "lng": 11.8033257538478,
+        "lat": -4.673597355133769
+      },
+      {
+        "lng": 11.80242259886656,
+        "lat": -4.674166346733402
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "23763.07",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "23763.07",
+      "areaInHa": "2.376307",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5900672993": {
+    "id": "053BB4B1A3370C765C2B",
+    "name": "IND-76",
+    "coordinates": [
+      {
+        "lng": 11.79703039645908,
+        "lat": -4.680601536308548
+      },
+      {
+        "lng": 11.79831199583278,
+        "lat": -4.679632605384882
+      },
+      {
+        "lng": 11.79680789058903,
+        "lat": -4.67768101154393
+      },
+      {
+        "lng": 11.79535569090718,
+        "lat": -4.678591586362757
+      },
+      {
+        "lng": 11.79703039645908,
+        "lat": -4.680601536308548
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "43658.64",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "43658.64",
+      "areaInHa": "4.365864",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6151202886": {
+    "id": "0C2072069F370C7989B6",
+    "name": "IND-74",
+    "coordinates": [
+      {
+        "lng": 11.79965865987288,
+        "lat": -4.678613266358997
+      },
+      {
+        "lng": 11.80101110974338,
+        "lat": -4.677547206971652
+      },
+      {
+        "lng": 11.79967612621753,
+        "lat": -4.67589504605984
+      },
+      {
+        "lng": 11.79823338043059,
+        "lat": -4.676802524804566
+      },
+      {
+        "lng": 11.79965865987288,
+        "lat": -4.678613266358997
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "38090.68",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "38090.68",
+      "areaInHa": "3.809068",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6231986081": {
+    "id": "0CF9B3077D370BC911DB",
+    "name": "X-OIL",
+    "coordinates": [
+      {
+        "lng": 11.814178681343,
+        "lat": -4.686529651462854
+      },
+      {
+        "lng": 11.8148652332525,
+        "lat": -4.685996599964998
+      },
+      {
+        "lng": 11.81469106833765,
+        "lat": -4.685754249545879
+      },
+      {
+        "lng": 11.81459414332122,
+        "lat": -4.685689158539539
+      },
+      {
+        "lng": 11.81448693141081,
+        "lat": -4.68567002589804
+      },
+      {
+        "lng": 11.81437259456614,
+        "lat": -4.685676971250593
+      },
+      {
+        "lng": 11.81427656554568,
+        "lat": -4.685722927672381
+      },
+      {
+        "lng": 11.81384322208091,
+        "lat": -4.686060059429823
+      },
+      {
+        "lng": 11.814178681343,
+        "lat": -4.686529651462854
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0BC7DB18B837116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#757575"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6249249051": {
+    "id": "00388E28A8370C9844BD",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 11.80821928555667,
+        "lat": -4.695341556781504
+      },
+      {
+        "lng": 11.80862088709841,
+        "lat": -4.697177292320804
+      },
+      {
+        "lng": 11.80910591632328,
+        "lat": -4.697690034706786
+      },
+      {
+        "lng": 11.81150139718329,
+        "lat": -4.695365721627062
+      },
+      {
+        "lng": 11.80998594045408,
+        "lat": -4.694019171586381
+      },
+      {
+        "lng": 11.80821928555667,
+        "lat": -4.695341556781504
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_150D4BDC0837116DCE7E",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00796b"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6312720101": {
+    "id": "0C52BCD44D370BC45FB9",
+    "name": "IND 04",
+    "coordinates": [
+      {
+        "lng": 11.81538599987047,
+        "lat": -4.691534902857078
+      },
+      {
+        "lng": 11.81758060276936,
+        "lat": -4.689459564954897
+      },
+      {
+        "lng": 11.81643730550628,
+        "lat": -4.68802696006833
+      },
+      {
+        "lng": 11.81414407809593,
+        "lat": -4.689877198920478
+      },
+      {
+        "lng": 11.81538599987047,
+        "lat": -4.691534902857078
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "67113.98",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "67113.98",
+      "areaInHa": "6.711398",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6467997539": {
+    "id": "01CA9B5EDF370C7C2C9D",
+    "name": "IND-72",
+    "coordinates": [
+      {
+        "lng": 11.80186597493555,
+        "lat": -4.676842593295269
+      },
+      {
+        "lng": 11.80265918658985,
+        "lat": -4.676221382799745
+      },
+      {
+        "lng": 11.8015283361021,
+        "lat": -4.67472907286696
+      },
+      {
+        "lng": 11.80063437901954,
+        "lat": -4.675291673048055
+      },
+      {
+        "lng": 11.80186597493555,
+        "lat": -4.676842593295269
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "27042.02",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "27042.02",
+      "areaInHa": "2.704202",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6519948370": {
+    "id": "0D186B9C24370B972179",
+    "name": "IND 89",
+    "coordinates": [
+      {
+        "lng": 11.8075380859846,
+        "lat": -4.685326532731652
+      },
+      {
+        "lng": 11.80631562865945,
+        "lat": -4.683724579383036
+      },
+      {
+        "lng": 11.80583185639367,
+        "lat": -4.684071850805352
+      },
+      {
+        "lng": 11.80577235212813,
+        "lat": -4.684191845118065
+      },
+      {
+        "lng": 11.80574001822504,
+        "lat": -4.684328104449697
+      },
+      {
+        "lng": 11.80575958550332,
+        "lat": -4.684464030696277
+      },
+      {
+        "lng": 11.80687395193663,
+        "lat": -4.685853622836362
+      },
+      {
+        "lng": 11.8075380859846,
+        "lat": -4.685326532731652
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "21914.16",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "21914.16",
+      "areaInHa": "2.191416",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6529993430": {
+    "id": "031BCB29E3370C5D0E11",
+    "name": "IND 90 B",
+    "coordinates": [
+      {
+        "lng": 11.79257507800439,
+        "lat": -4.689584145490755
+      },
+      {
+        "lng": 11.79653614727402,
+        "lat": -4.686647365874701
+      },
+      {
+        "lng": 11.79434390018294,
+        "lat": -4.683767148315897
+      },
+      {
+        "lng": 11.79403135453989,
+        "lat": -4.683668096984758
+      },
+      {
+        "lng": 11.79367460494746,
+        "lat": -4.683721855543693
+      },
+      {
+        "lng": 11.7900649609705,
+        "lat": -4.686419573196898
+      },
+      {
+        "lng": 11.79257507800439,
+        "lat": -4.689584145490755
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "250000",
+    "photos": null,
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "IND 90 B",
+      "companyName": "CANYON METALLOY SASU",
+      "activity": "",
+      "areaInSqm": "250000",
+      "areaInHa": "25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "category": "Industrial",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "6626913132": {
+    "id": "0515E039BC370C5B3C76",
+    "name": "IND 90 A",
+    "coordinates": [
+      {
+        "lng": 11.79548137882152,
+        "lat": -4.693075034135319
+      },
+      {
+        "lng": 11.79982612470099,
+        "lat": -4.689868846157666
+      },
+      {
+        "lng": 11.79689644854683,
+        "lat": -4.686358913250444
+      },
+      {
+        "lng": 11.79257296853169,
+        "lat": -4.689588603172814
+      },
+      {
+        "lng": 11.79548137882152,
+        "lat": -4.693075034135319
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "250000",
+    "details": {
+      "companyName": "CANYON METALLOY SASU",
+      "activity": "",
+      "areaInSqm": "250000",
+      "areaInHa": "25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6660656348": {
+    "id": "0BA4395AC7370BAEBCC9",
+    "name": "IND-37",
+    "coordinates": [
+      {
+        "lng": 11.81236117435167,
+        "lat": -4.685267297012734
+      },
+      {
+        "lng": 11.81299418463298,
+        "lat": -4.686066801413926
+      },
+      {
+        "lng": 11.81332145991044,
+        "lat": -4.685816069801299
+      },
+      {
+        "lng": 11.81267045542284,
+        "lat": -4.685012349566793
+      },
+      {
+        "lng": 11.81236117435167,
+        "lat": -4.685267297012734
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6801702017": {
+    "id": "0F75F646A2370BCD8187",
+    "name": "G2",
+    "coordinates": [
+      {
+        "lng": 11.81693959556664,
+        "lat": -4.688327767342177
+      },
+      {
+        "lng": 11.81680917213129,
+        "lat": -4.688343974978828
+      },
+      {
+        "lng": 11.81667031577392,
+        "lat": -4.688321749164281
+      },
+      {
+        "lng": 11.81758043606941,
+        "lat": -4.689460723340921
+      },
+      {
+        "lng": 11.81773632367349,
+        "lat": -4.689278671197815
+      },
+      {
+        "lng": 11.81693959556664,
+        "lat": -4.688327767342177
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3D21D28CD137116DCE7C",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00DE02"
+      }
+    },
+    "area": "2439.93",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2439.93",
+      "areaInHa": "0.243993",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "6820894507": {
+    "id": "00B032250E370C20017D",
+    "name": "F3",
+    "coordinates": [
+      {
+        "lng": 11.80658323196173,
+        "lat": -4.690346715891354
+      },
+      {
+        "lng": 11.8070243901187,
+        "lat": -4.690744599318573
+      },
+      {
+        "lng": 11.80799709731451,
+        "lat": -4.689992353505871
+      },
+      {
+        "lng": 11.80761817247038,
+        "lat": -4.689536263350527
+      },
+      {
+        "lng": 11.80658323196173,
+        "lat": -4.690346715891354
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "9339.13",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "9339.13",
+      "areaInHa": "0.9339129999999999",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7050191402": {
+    "id": "08D5632020370BC115B6",
+    "name": "IND 08",
+    "coordinates": [
+      {
+        "lng": 11.81088372844232,
+        "lat": -4.688385415659843
+      },
+      {
+        "lng": 11.81419688081889,
+        "lat": -4.692760892862913
+      },
+      {
+        "lng": 11.81541043004022,
+        "lat": -4.691547593368081
+      },
+      {
+        "lng": 11.81220794586971,
+        "lat": -4.687312335162273
+      },
+      {
+        "lng": 11.81088372844232,
+        "lat": -4.688385415659843
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "120930.53",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "120930.53",
+      "areaInHa": "12.093053",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7265617273": {
+    "id": "0DFD8CE579370B9A93D2",
+    "name": "IND 27",
+    "coordinates": [
+      {
+        "lng": 11.80969568926754,
+        "lat": -4.68361300329452
+      },
+      {
+        "lng": 11.81039170860353,
+        "lat": -4.683009142144781
+      },
+      {
+        "lng": 11.80922998778308,
+        "lat": -4.681458639069437
+      },
+      {
+        "lng": 11.80849471835256,
+        "lat": -4.682007788386912
+      },
+      {
+        "lng": 11.80969568926754,
+        "lat": -4.68361300329452
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "22000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "22000",
+      "areaInHa": "2.2",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7344512745": {
+    "id": "0311310C72370BC6CBD1",
+    "name": "IND 06",
+    "coordinates": [
+      {
+        "lng": 11.81342897896716,
+        "lat": -4.688965854992832
+      },
+      {
+        "lng": 11.81571241750497,
+        "lat": -4.687137433654552
+      },
+      {
+        "lng": 11.81486685788217,
+        "lat": -4.68599714926321
+      },
+      {
+        "lng": 11.81255850244901,
+        "lat": -4.687788312195702
+      },
+      {
+        "lng": 11.81342897896716,
+        "lat": -4.688965854992832
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "46500",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "46500",
+      "areaInHa": "4.65",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7379411753": {
+    "id": "0EAD47A12A370B8A2BA7",
+    "name": "ZSS 4",
+    "coordinates": [
+      {
+        "lng": 11.80664271312375,
+        "lat": -4.675020542681082
+      },
+      {
+        "lng": 11.80694458471915,
+        "lat": -4.675365898320607
+      },
+      {
+        "lng": 11.80747308365924,
+        "lat": -4.674934833173262
+      },
+      {
+        "lng": 11.80718615133426,
+        "lat": -4.674578570288131
+      },
+      {
+        "lng": 11.80664271312375,
+        "lat": -4.675020542681082
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "3000",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "3000",
+      "areaInHa": "0.3",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7410343411": {
+    "id": "02E79CA860370BC1F542",
+    "name": "IND 12",
+    "coordinates": [
+      {
+        "lng": 11.81089048977539,
+        "lat": -4.688395702361392
+      },
+      {
+        "lng": 11.80985131719648,
+        "lat": -4.689164056012908
+      },
+      {
+        "lng": 11.80978578253978,
+        "lat": -4.689277711409507
+      },
+      {
+        "lng": 11.80975488798417,
+        "lat": -4.689381617868333
+      },
+      {
+        "lng": 11.80976490123472,
+        "lat": -4.68952098248357
+      },
+      {
+        "lng": 11.81128679841082,
+        "lat": -4.69148094177956
+      },
+      {
+        "lng": 11.81251411361862,
+        "lat": -4.69052897379104
+      },
+      {
+        "lng": 11.81089048977539,
+        "lat": -4.688395702361392
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "56500",
+    "details": {
+      "companyName": "CAD CONGO",
+      "activity": "",
+      "areaInSqm": "56500",
+      "areaInHa": "5.65",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7440569997": {
+    "id": "0B0383DE3D370BB8568C",
+    "name": "IND-38",
+    "coordinates": [
+      {
+        "lng": 11.81266416953921,
+        "lat": -4.686305517696817
+      },
+      {
+        "lng": 11.81299811331638,
+        "lat": -4.686070160951046
+      },
+      {
+        "lng": 11.81235948688782,
+        "lat": -4.685269274749492
+      },
+      {
+        "lng": 11.81205708918083,
+        "lat": -4.685525819539451
+      },
+      {
+        "lng": 11.81266416953921,
+        "lat": -4.686305517696817
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7499935432": {
+    "id": "07228B3172370C850FFD",
+    "name": "IND 65",
+    "coordinates": [
+      {
+        "lng": 11.80736318032073,
+        "lat": -4.672481093682433
+      },
+      {
+        "lng": 11.80806826180063,
+        "lat": -4.671921420385222
+      },
+      {
+        "lng": 11.80727456806204,
+        "lat": -4.670861423581814
+      },
+      {
+        "lng": 11.80655949803803,
+        "lat": -4.671382637443479
+      },
+      {
+        "lng": 11.80736318032073,
+        "lat": -4.672481093682433
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "98048.17",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "98048.17",
+      "areaInHa": "9.804817",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7511184710": {
+    "id": "0E1D6AEEA8370C825723",
+    "name": "IND-68",
+    "coordinates": [
+      {
+        "lng": 11.80419137901091,
+        "lat": -4.673052184314287
+      },
+      {
+        "lng": 11.80514418295883,
+        "lat": -4.674251094130924
+      },
+      {
+        "lng": 11.80596766594281,
+        "lat": -4.673599452976183
+      },
+      {
+        "lng": 11.80506829294682,
+        "lat": -4.672477604179575
+      },
+      {
+        "lng": 11.80419137901091,
+        "lat": -4.673052184314287
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "16913.76",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "16913.76",
+      "areaInHa": "1.6913759999999998",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7601258811": {
+    "id": "0C5370C05D370BB08289",
+    "name": "ZSS 1",
+    "coordinates": [
+      {
+        "lng": 11.80876211296939,
+        "lat": -4.688248231844554
+      },
+      {
+        "lng": 11.80901314132044,
+        "lat": -4.688582596952677
+      },
+      {
+        "lng": 11.80934330745998,
+        "lat": -4.688308581734085
+      },
+      {
+        "lng": 11.80909154471373,
+        "lat": -4.68797405798396
+      },
+      {
+        "lng": 11.80876211296939,
+        "lat": -4.688248231844554
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "2500",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2500",
+      "areaInHa": "0.25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7874355857": {
+    "id": "048BD4CB81370C5691E3",
+    "name": "ZSS 7",
+    "coordinates": [
+      {
+        "lng": 11.79961346897992,
+        "lat": -4.695985926103384
+      },
+      {
+        "lng": 11.79987015178746,
+        "lat": -4.696219609770706
+      },
+      {
+        "lng": 11.8001979121457,
+        "lat": -4.695951708837659
+      },
+      {
+        "lng": 11.79991345462766,
+        "lat": -4.695726335762483
+      },
+      {
+        "lng": 11.79961346897992,
+        "lat": -4.695985926103384
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "2533.53",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "2533.53",
+      "areaInHa": "0.253353",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7953900598": {
+    "id": "0CCA33439D370B99F184",
+    "name": "IND 28",
+    "coordinates": [
+      {
+        "lng": 11.8089820174992,
+        "lat": -4.684177129833879
+      },
+      {
+        "lng": 11.80970689205817,
+        "lat": -4.683592528994912
+      },
+      {
+        "lng": 11.80851804631297,
+        "lat": -4.682007980849209
+      },
+      {
+        "lng": 11.80779578313502,
+        "lat": -4.682539585624579
+      },
+      {
+        "lng": 11.8089820174992,
+        "lat": -4.684177129833879
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "22000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "22000",
+      "areaInHa": "2.2",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7982179186": {
+    "id": "0C74B2F577370BB461B2",
+    "name": "IND-45",
+    "coordinates": [
+      {
+        "lng": 11.8097885041265,
+        "lat": -4.687394081401361
+      },
+      {
+        "lng": 11.81034033949066,
+        "lat": -4.688110552490206
+      },
+      {
+        "lng": 11.81068163112475,
+        "lat": -4.687838948617516
+      },
+      {
+        "lng": 11.81012443490357,
+        "lat": -4.687130424503613
+      },
+      {
+        "lng": 11.8097885041265,
+        "lat": -4.687394081401361
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7995822341": {
+    "id": "0F16BBD7AA370B79A467",
+    "name": "IND-31",
+    "coordinates": [
+      {
+        "lng": 11.81561801416579,
+        "lat": -4.681728736117827
+      },
+      {
+        "lng": 11.81332608403902,
+        "lat": -4.683408093741161
+      },
+      {
+        "lng": 11.81405671165177,
+        "lat": -4.68436783533451
+      },
+      {
+        "lng": 11.81626001205618,
+        "lat": -4.682685350198706
+      },
+      {
+        "lng": 11.81561801416579,
+        "lat": -4.681728736117827
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "37269.98",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "37269.98",
+      "areaInHa": "3.7269980000000005",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8037382043": {
+    "id": "0321570F65370BB72089",
+    "name": "IND-41",
+    "coordinates": [
+      {
+        "lng": 11.81111691248967,
+        "lat": -4.686297406342762
+      },
+      {
+        "lng": 11.8116853346103,
+        "lat": -4.687059271117047
+      },
+      {
+        "lng": 11.81202326775031,
+        "lat": -4.686796170946961
+      },
+      {
+        "lng": 11.81144027917721,
+        "lat": -4.686036216679568
+      },
+      {
+        "lng": 11.81111691248967,
+        "lat": -4.686297406342762
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8159196159": {
+    "id": "0732A39633370C7466CA",
+    "name": "IND-75",
+    "coordinates": [
+      {
+        "lng": 11.79679378924302,
+        "lat": -4.677703497058151
+      },
+      {
+        "lng": 11.79830165409909,
+        "lat": -4.679625396109763
+      },
+      {
+        "lng": 11.79966293448647,
+        "lat": -4.678604546676517
+      },
+      {
+        "lng": 11.7982333214897,
+        "lat": -4.676802311271779
+      },
+      {
+        "lng": 11.79679378924302,
+        "lat": -4.677703497058151
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "41137.79",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "41137.79",
+      "areaInHa": "4.113779",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8192840102": {
+    "id": "08AEFC7589370C0EAA63",
+    "name": "U2",
+    "coordinates": [
+      {
+        "lng": 11.81038665495728,
+        "lat": -4.693725664211332
+      },
+      {
+        "lng": 11.8107438036522,
+        "lat": -4.694042320652505
+      },
+      {
+        "lng": 11.81124950188519,
+        "lat": -4.693626958077566
+      },
+      {
+        "lng": 11.81091051507956,
+        "lat": -4.693303297656012
+      },
+      {
+        "lng": 11.81038665495728,
+        "lat": -4.693725664211332
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "5489.08",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "5489.08",
+      "areaInHa": "0.548908",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8363481175": {
+    "id": "021BFC7957370B635E3F",
+    "name": "IND 50",
+    "coordinates": [
+      {
+        "lng": 11.80551286748456,
+        "lat": -4.6745369112264
+      },
+      {
+        "lng": 11.80108348482628,
+        "lat": -4.67804155283088
+      },
+      {
+        "lng": 11.80095001343714,
+        "lat": -4.678212669150433
+      },
+      {
+        "lng": 11.800974718203,
+        "lat": -4.678414048021109
+      },
+      {
+        "lng": 11.80222928064329,
+        "lat": -4.680042130517426
+      },
+      {
+        "lng": 11.80714593296548,
+        "lat": -4.676086920240854
+      },
+      {
+        "lng": 11.80595710894656,
+        "lat": -4.674560039253687
+      },
+      {
+        "lng": 11.80574811766078,
+        "lat": -4.674440105254389
+      },
+      {
+        "lng": 11.80551286748456,
+        "lat": -4.6745369112264
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0D2CBE444C37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#7b1fa2"
+      }
+    },
+    "area": "222500",
+    "details": {
+      "companyName": "CONGO CERAMICS",
+      "activity": "",
+      "areaInSqm": "222500",
+      "areaInHa": "22.25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8409349147": {
+    "id": "0907BB6DFC370C725534",
+    "name": "F4",
+    "coordinates": [
+      {
+        "lng": 11.79075283798571,
+        "lat": -4.684701825123627
+      },
+      {
+        "lng": 11.79109778777539,
+        "lat": -4.685129890047677
+      },
+      {
+        "lng": 11.79175060682208,
+        "lat": -4.684628922699609
+      },
+      {
+        "lng": 11.79141580838429,
+        "lat": -4.684182405124869
+      },
+      {
+        "lng": 11.79075283798571,
+        "lat": -4.684701825123627
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "4437.46",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "4437.46",
+      "areaInHa": "0.44374600000000003",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8509026331": {
+    "id": "0710405FD2370C232D87",
+    "name": "INCUBATION CENTER",
+    "coordinates": [
+      {
+        "lng": 11.80668395160909,
+        "lat": -4.686164326947469
+      },
+      {
+        "lng": 11.80584385765903,
+        "lat": -4.686850306611209
+      },
+      {
+        "lng": 11.8062492000774,
+        "lat": -4.687365862769221
+      },
+      {
+        "lng": 11.80710131880847,
+        "lat": -4.686706818810488
+      },
+      {
+        "lng": 11.80668395160909,
+        "lat": -4.686164326947469
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "9800",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "9800",
+      "areaInHa": "0.98",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8549832662": {
+    "id": "0FF08F2888370C840BD1",
+    "name": "IND-66",
+    "coordinates": [
+      {
+        "lng": 11.80661562519439,
+        "lat": -4.673075515469339
+      },
+      {
+        "lng": 11.8073632456621,
+        "lat": -4.672480959460241
+      },
+      {
+        "lng": 11.8065605060931,
+        "lat": -4.671381992758588
+      },
+      {
+        "lng": 11.80575215596925,
+        "lat": -4.671966780965708
+      },
+      {
+        "lng": 11.80661562519439,
+        "lat": -4.673075515469339
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "16403.67",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "16403.67",
+      "areaInHa": "1.640367",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8587025362": {
+    "id": "02B0BC1C0F370CA4992E",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 11.79530061511789,
+        "lat": -4.682530305637711
+      },
+      {
+        "lng": 11.79452803547773,
+        "lat": -4.683138266474216
+      },
+      {
+        "lng": 11.79449606230546,
+        "lat": -4.683285982832616
+      },
+      {
+        "lng": 11.79455469918777,
+        "lat": -4.68340232292908
+      },
+      {
+        "lng": 11.79689378960237,
+        "lat": -4.686416787222568
+      },
+      {
+        "lng": 11.79978821818664,
+        "lat": -4.689869062419269
+      },
+      {
+        "lng": 11.79548351912094,
+        "lat": -4.693075532270044
+      },
+      {
+        "lng": 11.79671073430171,
+        "lat": -4.694382297276221
+      },
+      {
+        "lng": 11.80037166878378,
+        "lat": -4.691700228253277
+      },
+      {
+        "lng": 11.80122997503063,
+        "lat": -4.692557182201035
+      },
+      {
+        "lng": 11.80178276133944,
+        "lat": -4.692184345622803
+      },
+      {
+        "lng": 11.80327009368808,
+        "lat": -4.693598763480801
+      },
+      {
+        "lng": 11.80449230466421,
+        "lat": -4.692701577902023
+      },
+      {
+        "lng": 11.80175938923165,
+        "lat": -4.690425055116493
+      },
+      {
+        "lng": 11.80403653025913,
+        "lat": -4.688697673736413
+      },
+      {
+        "lng": 11.80426295521529,
+        "lat": -4.688895796507076
+      },
+      {
+        "lng": 11.80625356448441,
+        "lat": -4.687363213794765
+      },
+      {
+        "lng": 11.80583953607838,
+        "lat": -4.686845743146073
+      },
+      {
+        "lng": 11.80667155719973,
+        "lat": -4.686160116530734
+      },
+      {
+        "lng": 11.80522489628451,
+        "lat": -4.684524609717949
+      },
+      {
+        "lng": 11.80117472428863,
+        "lat": -4.687635365293756
+      },
+      {
+        "lng": 11.79825610155018,
+        "lat": -4.684773948184627
+      },
+      {
+        "lng": 11.79648285799841,
+        "lat": -4.682513411470102
+      },
+      {
+        "lng": 11.79591234708885,
+        "lat": -4.683028956556878
+      },
+      {
+        "lng": 11.79559732811862,
+        "lat": -4.682944659674747
+      },
+      {
+        "lng": 11.79530061511789,
+        "lat": -4.682530305637711
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_150D4BDC0837116DCE7E",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#00796b"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8823107985": {
+    "id": "023C57BFBE370C0E4213",
+    "name": "STP 01",
+    "coordinates": [
+      {
+        "lng": 11.81090930514299,
+        "lat": -4.693303331341245
+      },
+      {
+        "lng": 11.81124644118855,
+        "lat": -4.693626392642308
+      },
+      {
+        "lng": 11.81217499339508,
+        "lat": -4.692862565195608
+      },
+      {
+        "lng": 11.81188659000117,
+        "lat": -4.692517947778777
+      },
+      {
+        "lng": 11.81090930514299,
+        "lat": -4.693303331341245
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "8771.22",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "8771.22",
+      "areaInHa": "0.877122",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8823750722": {
+    "id": "0C7528A145370BC7660A",
+    "name": "IND 07",
+    "coordinates": [
+      {
+        "lng": 11.81256306313856,
+        "lat": -4.687787965465811
+      },
+      {
+        "lng": 11.81364497587804,
+        "lat": -4.68694727625451
+      },
+      {
+        "lng": 11.81332472020252,
+        "lat": -4.686477912634915
+      },
+      {
+        "lng": 11.81219902192153,
+        "lat": -4.68733338082835
+      },
+      {
+        "lng": 11.81256306313856,
+        "lat": -4.687787965465811
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "15400",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "15400",
+      "areaInHa": "1.54",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8824306545": {
+    "id": "0C7C7C8E0D370BB7B88B",
+    "name": "IND-40",
+    "coordinates": [
+      {
+        "lng": 11.81202414229381,
+        "lat": -4.686806509407589
+      },
+      {
+        "lng": 11.81233005484632,
+        "lat": -4.686546065308405
+      },
+      {
+        "lng": 11.81174351993644,
+        "lat": -4.685783509526953
+      },
+      {
+        "lng": 11.81143397005777,
+        "lat": -4.686043642847666
+      },
+      {
+        "lng": 11.81202414229381,
+        "lat": -4.686806509407589
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8921623516": {
+    "id": "042C53274A370B93557A",
+    "name": "IND 20",
+    "coordinates": [
+      {
+        "lng": 11.80813614503964,
+        "lat": -4.687467415492831
+      },
+      {
+        "lng": 11.81053941025991,
+        "lat": -4.685486823038573
+      },
+      {
+        "lng": 11.80993229168777,
+        "lat": -4.684661400497309
+      },
+      {
+        "lng": 11.80750955185724,
+        "lat": -4.68667231034979
+      },
+      {
+        "lng": 11.80813614503964,
+        "lat": -4.687467415492831
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "40775",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "40775",
+      "areaInHa": "4.0775",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "8963225647": {
+    "id": "0D3444CF55370BB55582",
+    "name": "IND-43",
+    "coordinates": [
+      {
+        "lng": 11.81045093574589,
+        "lat": -4.686854149321862
+      },
+      {
+        "lng": 11.81100520813826,
+        "lat": -4.68757593863026
+      },
+      {
+        "lng": 11.8113652431065,
+        "lat": -4.687301419353972
+      },
+      {
+        "lng": 11.81080114189544,
+        "lat": -4.686561680546288
+      },
+      {
+        "lng": 11.81045093574589,
+        "lat": -4.686854149321862
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "5000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "5000",
+      "areaInHa": "0.5",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9037341751": {
+    "id": "02A78BE385370B9921CC",
+    "name": "IND 29",
+    "coordinates": [
+      {
+        "lng": 11.80826728155679,
+        "lat": -4.684758085919222
+      },
+      {
+        "lng": 11.80901249664003,
+        "lat": -4.684168284475229
+      },
+      {
+        "lng": 11.80781950509981,
+        "lat": -4.682534589616205
+      },
+      {
+        "lng": 11.80707929350727,
+        "lat": -4.683149966581969
+      },
+      {
+        "lng": 11.80826728155679,
+        "lat": -4.684758085919222
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "22000",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "22000",
+      "areaInHa": "2.2",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9051495637": {
+    "id": "007F489151370B787DA2",
+    "name": "PARKING ZONE",
+    "coordinates": [
+      {
+        "lng": 11.81539313529724,
+        "lat": -4.684270789426707
+      },
+      {
+        "lng": 11.81574016148361,
+        "lat": -4.684038778897783
+      },
+      {
+        "lng": 11.81591819380937,
+        "lat": -4.683904809749688
+      },
+      {
+        "lng": 11.81602608191558,
+        "lat": -4.683739766401707
+      },
+      {
+        "lng": 11.81637737920788,
+        "lat": -4.68353750533177
+      },
+      {
+        "lng": 11.81668442031793,
+        "lat": -4.683303688461043
+      },
+      {
+        "lng": 11.81625267743691,
+        "lat": -4.682685270722337
+      },
+      {
+        "lng": 11.81495029929233,
+        "lat": -4.683686668373364
+      },
+      {
+        "lng": 11.81539313529724,
+        "lat": -4.684270789426707
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "12279.79",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "12279.79",
+      "areaInHa": "1.2279790000000002",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9052861709": {
+    "id": "04B4107480370B8708ED",
+    "name": "IND 86",
+    "coordinates": [
+      {
+        "lng": 11.80648865229337,
+        "lat": -4.683187538656129
+      },
+      {
+        "lng": 11.80707030801138,
+        "lat": -4.682722958429667
+      },
+      {
+        "lng": 11.80632594668073,
+        "lat": -4.681792421744531
+      },
+      {
+        "lng": 11.80573061058119,
+        "lat": -4.682254066759079
+      },
+      {
+        "lng": 11.80648865229337,
+        "lat": -4.683187538656129
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "9088",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "9088",
+      "areaInHa": "0.9088",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9317123752": {
+    "id": "0559556A71370C56088A",
+    "name": "F4",
+    "coordinates": [
+      {
+        "lng": 11.79901858549808,
+        "lat": -4.696494458715756
+      },
+      {
+        "lng": 11.79991374890344,
+        "lat": -4.695727249817785
+      },
+      {
+        "lng": 11.79970163408503,
+        "lat": -4.695554867956859
+      },
+      {
+        "lng": 11.79881116620162,
+        "lat": -4.696306669828112
+      },
+      {
+        "lng": 11.79901858549808,
+        "lat": -4.696494458715756
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62365D485437116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0039DD"
+      }
+    },
+    "area": "4437.46",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "4437.46",
+      "areaInHa": "0.44374600000000003",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9411906065": {
+    "id": "09D1AC4DE9370B90EA7D",
+    "name": "IND 22",
+    "coordinates": [
+      {
+        "lng": 11.81053652323687,
+        "lat": -4.685487348365402
+      },
+      {
+        "lng": 11.81112642411763,
+        "lat": -4.68630235381053
+      },
+      {
+        "lng": 11.81309537154559,
+        "lat": -4.68466566011008
+      },
+      {
+        "lng": 11.81280534991858,
+        "lat": -4.684298063263574
+      },
+      {
+        "lng": 11.81325002259312,
+        "lat": -4.68393608461371
+      },
+      {
+        "lng": 11.81290847346928,
+        "lat": -4.683458782440325
+      },
+      {
+        "lng": 11.81053652323687,
+        "lat": -4.685487348365402
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3A2486366A37116DCE7A",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#AF62FF"
+      }
+    },
+    "area": "38450",
+    "details": {
+      "companyName": "Open",
+      "activity": "",
+      "areaInSqm": "38450",
+      "areaInHa": "3.845",
+      "plotStatus": "Available",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9429700850": {
+    "id": "0CD603C991370B828F49",
+    "name": "U3",
+    "coordinates": [
+      {
+        "lng": 11.818669038854,
+        "lat": -4.68646208816395
+      },
+      {
+        "lng": 11.81714964941676,
+        "lat": -4.687766466061256
+      },
+      {
+        "lng": 11.81720135303524,
+        "lat": -4.687824894027833
+      },
+      {
+        "lng": 11.81723453139816,
+        "lat": -4.687929077602689
+      },
+      {
+        "lng": 11.81724218349578,
+        "lat": -4.68802801377186
+      },
+      {
+        "lng": 11.81721580394369,
+        "lat": -4.688145093819641
+      },
+      {
+        "lng": 11.81714518260366,
+        "lat": -4.688231161314572
+      },
+      {
+        "lng": 11.81702911867803,
+        "lat": -4.688312688391591
+      },
+      {
+        "lng": 11.81693762198932,
+        "lat": -4.688328588461809
+      },
+      {
+        "lng": 11.81773312967836,
+        "lat": -4.689278765575257
+      },
+      {
+        "lng": 11.81942985033136,
+        "lat": -4.687604728759191
+      },
+      {
+        "lng": 11.818669038854,
+        "lat": -4.68646208816395
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "45551.42",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "45551.42",
+      "areaInHa": "4.555142",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9652939236": {
+    "id": "0A9D79407B370C0D895B",
+    "name": "WASTE RECYCLING & SEGREGATION COMPLEX",
+    "coordinates": [
+      {
+        "lng": 11.81065228411919,
+        "lat": -4.691337086226249
+      },
+      {
+        "lng": 11.80905697139101,
+        "lat": -4.692555347116223
+      },
+      {
+        "lng": 11.81038645561086,
+        "lat": -4.693726769555733
+      },
+      {
+        "lng": 11.81188769387439,
+        "lat": -4.692517637639924
+      },
+      {
+        "lng": 11.81147572822265,
+        "lat": -4.692024173711542
+      },
+      {
+        "lng": 11.81143605168534,
+        "lat": -4.692124306196212
+      },
+      {
+        "lng": 11.81137786415294,
+        "lat": -4.692210237193998
+      },
+      {
+        "lng": 11.81127522268166,
+        "lat": -4.692281998633849
+      },
+      {
+        "lng": 11.81112846565064,
+        "lat": -4.692305636837586
+      },
+      {
+        "lng": 11.81100676713651,
+        "lat": -4.692261048232142
+      },
+      {
+        "lng": 11.81093215657656,
+        "lat": -4.692175271246328
+      },
+      {
+        "lng": 11.81090230756953,
+        "lat": -4.692061948199323
+      },
+      {
+        "lng": 11.81090997334129,
+        "lat": -4.691976331665071
+      },
+      {
+        "lng": 11.81093389660834,
+        "lat": -4.691907858506219
+      },
+      {
+        "lng": 11.81095985783467,
+        "lat": -4.691826235948948
+      },
+      {
+        "lng": 11.81095913812074,
+        "lat": -4.691751396047094
+      },
+      {
+        "lng": 11.81089520354522,
+        "lat": -4.691651086528634
+      },
+      {
+        "lng": 11.81065228411919,
+        "lat": -4.691337086226249
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11CFF4C0C337116DCE7B",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#0080FF"
+      }
+    },
+    "area": "35682.68",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "35682.68",
+      "areaInHa": "3.568268",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9728654198": {
+    "id": "02CE432574370C2F09E0",
+    "name": "HYDROCARBON STORAGE & REFINERY",
+    "coordinates": [
+      {
+        "lng": 11.80532378459703,
+        "lat": -4.692712603581444
+      },
+      {
+        "lng": 11.79965434676955,
+        "lat": -4.697008437857422
+      },
+      {
+        "lng": 11.80489204177995,
+        "lat": -4.701900468117634
+      },
+      {
+        "lng": 11.80910439884649,
+        "lat": -4.697684669870786
+      },
+      {
+        "lng": 11.80862215898573,
+        "lat": -4.697178097635977
+      },
+      {
+        "lng": 11.80821944060938,
+        "lat": -4.69534143606877
+      },
+      {
+        "lng": 11.80532378459703,
+        "lat": -4.692712603581444
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_04EA0C73BD37116DCE7D",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#bdbdbd"
+      }
+    },
+    "area": "443567.78",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "443567.78",
+      "areaInHa": "44.356778000000006",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9829591987": {
+    "id": "0F12160D5B370C9CFB2C",
+    "name": "GREEN BUFFER (50 M) FOR SERVICES",
+    "coordinates": [
+      {
+        "lng": 11.81149632426293,
+        "lat": -4.695366496234691
+      },
+      {
+        "lng": 11.81184641362005,
+        "lat": -4.695018591919204
+      },
+      {
+        "lng": 11.8073895648658,
+        "lat": -4.691071666899152
+      },
+      {
+        "lng": 11.80702822885463,
+        "lat": -4.691367574747746
+      },
+      {
+        "lng": 11.81149632426293,
+        "lat": -4.695366496234691
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_4E89D3AF3037116DCE7E",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "#6DDE00"
+      }
+    },
+    "area": "53556.7",
+    "details": {
+      "companyName": " ",
+      "activity": "",
+      "areaInSqm": "53556.7",
+      "areaInHa": "5.35567",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  }
+}

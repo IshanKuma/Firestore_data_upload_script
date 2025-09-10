@@ -1,0 +1,7451 @@
+{
+  "1008878100": {
+    "id": "0C73846846340C50B56F",
+    "name": "WH4-Zones",
+    "coordinates": [
+      {
+        "lng": 1.220239235888598,
+        "lat": 6.333145676486285
+      },
+      {
+        "lng": 1.220796872349585,
+        "lat": 6.333281328403895
+      },
+      {
+        "lng": 1.221268363669992,
+        "lat": 6.33338636034313
+      },
+      {
+        "lng": 1.221324795895404,
+        "lat": 6.333444242848697
+      },
+      {
+        "lng": 1.221339212561265,
+        "lat": 6.333520588416159
+      },
+      {
+        "lng": 1.221306599911944,
+        "lat": 6.333652183357604
+      },
+      {
+        "lng": 1.221273524926294,
+        "lat": 6.333784701240197
+      },
+      {
+        "lng": 1.221219838071832,
+        "lat": 6.333873912421364
+      },
+      {
+        "lng": 1.221112955158592,
+        "lat": 6.333856426338622
+      },
+      {
+        "lng": 1.220673752344574,
+        "lat": 6.333757273577045
+      },
+      {
+        "lng": 1.220124112180272,
+        "lat": 6.33360726010833
+      },
+      {
+        "lng": 1.220239235888598,
+        "lat": 6.333145676486285
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "4000",
+    "photos": {
+      "CAoSLEFGMVFpcE94UThNdDIxSnRrSlFGMVU0a1dWcjZ4VWgtNm95eWpJYkcxdmVf": {
+        "lat": 6.333942298853048,
+        "lng": 1.2205538345324343,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOxQ8Mt21JtkJQF1U4kWVr6xUh-6oyyjIbG1ve_=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE94UThNdDIxSnRrSlFGMVU0a1dWcjZ4VWgtNm95eWpJYkcxdmVf"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/89ef7e32-afc2-4b5e-9889-de93a886c6ed.JPG?v=1746718911504",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/5162c2bc-4ad3-4496-a7ed-a7124f35d896.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH4-Zones",
+      "companyName": "NEW HUASHA and BRILLANTE INDUSTRIE",
+      "details": "WH-4 Zone (WH)",
+      "activity": "Shoes & Plates",
+      "areaInSqm": "4000",
+      "areaInHa": "0.4",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "1037600888": {
+    "id": "090EA58808340D7A1A28",
+    "name": "C-4",
+    "coordinates": [
+      {
+        "lng": 1.217468202081864,
+        "lat": 6.336007278081572
+      },
+      {
+        "lng": 1.21758203899518,
+        "lat": 6.335606948211963
+      },
+      {
+        "lng": 1.218252569652698,
+        "lat": 6.335857622585561
+      },
+      {
+        "lng": 1.218168475289465,
+        "lat": 6.336109687937617
+      },
+      {
+        "lng": 1.218089744154534,
+        "lat": 6.336165283815337
+      },
+      {
+        "lng": 1.218063212402738,
+        "lat": 6.336255739930207
+      },
+      {
+        "lng": 1.217468202081864,
+        "lat": 6.336007278081572
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_53",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "2000",
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/33b79c86-fadf-4d58-809c-c6e34c028e20.JPG?v=1747326211857"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "C-4",
+      "companyName": "Commercial Zone",
+      "details": "Commercial area",
+      "activity": "",
+      "areaInSqm": "2000",
+      "areaInHa": "0.2",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Commercial Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "1043951190": {
+    "id": "022D3DB9E1340CFEAAEB",
+    "name": "P1S-3",
+    "coordinates": [
+      {
+        "lng": 1.229363231059968,
+        "lat": 6.339007863848469
+      },
+      {
+        "lng": 1.228340509515056,
+        "lat": 6.340491340045824
+      },
+      {
+        "lng": 1.227719850949733,
+        "lat": 6.340186738144152
+      },
+      {
+        "lng": 1.227568023818826,
+        "lat": 6.340112780124444
+      },
+      {
+        "lng": 1.227496140564597,
+        "lat": 6.340074550844772
+      },
+      {
+        "lng": 1.227435375459229,
+        "lat": 6.340019881823052
+      },
+      {
+        "lng": 1.2273857054548,
+        "lat": 6.33997130158619
+      },
+      {
+        "lng": 1.227349240384497,
+        "lat": 6.339913587755639
+      },
+      {
+        "lng": 1.227325761088649,
+        "lat": 6.339854590121197
+      },
+      {
+        "lng": 1.227310045977776,
+        "lat": 6.339790644953433
+      },
+      {
+        "lng": 1.227306192829696,
+        "lat": 6.339718341260248
+      },
+      {
+        "lng": 1.227312001729017,
+        "lat": 6.339639802440997
+      },
+      {
+        "lng": 1.227329854600918,
+        "lat": 6.339567469346463
+      },
+      {
+        "lng": 1.227363904944398,
+        "lat": 6.339496759557085
+      },
+      {
+        "lng": 1.227628617504385,
+        "lat": 6.33911138287169
+      },
+      {
+        "lng": 1.228158042624359,
+        "lat": 6.3383406295009
+      },
+      {
+        "lng": 1.22827392685495,
+        "lat": 6.338405848259201
+      },
+      {
+        "lng": 1.229363231059968,
+        "lat": 6.339007863848469
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_32",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "30,000",
+    "photos": {
+      "CAoSLEFGMVFpcE83OUhOdVR2ckNnbmRBbG16Q1FlMzU1dDRHbkl2aC1id20zSGRq": {
+        "lat": 6.340459187911922,
+        "lng": 1.2280648999191153,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipO79HNuTvrCgndAlmzCQe355t4GnIvh-bwm3Hdj=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE83OUhOdVR2ckNnbmRBbG16Q1FlMzU1dDRHbkl2aC1id20zSGRq"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/2910db21-ccf8-41c8-a125-581a8bc59a2d.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/91c1b2f7-4b10-4a5f-988a-dcbc91d7d403.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-3",
+      "companyName": "Togo Soja SARL U",
+      "details": "Conventional Soy Processing",
+      "activity": "Soya Oil, Meal & Cake",
+      "areaInSqm": "30,000",
+      "areaInHa": "3",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "1062951146": {
+    "id": "07B35AF0103759CE4240",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.221375668839901,
+        "lat": 6.334825163991609
+      },
+      {
+        "lng": 1.221217784281015,
+        "lat": 6.334784500304957
+      },
+      {
+        "lng": 1.221543778384366,
+        "lat": 6.333455084129223
+      },
+      {
+        "lng": 1.221703815152284,
+        "lat": 6.333493517647105
+      },
+      {
+        "lng": 1.221375668839901,
+        "lat": 6.334825163991609
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_66CCDDB597377246D1D4",
+      "lineStyle": {
+        "color": "ff8d6e63",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c08d6e63"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/97ec6035-ef26-4939-8bf1-135f3d2b3ac3.JPG?v=1746795283369"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "CMDT",
+      "details": "WH 4 & 5",
+      "activity": "Cotton storage",
+      "areaInSqm": "33 100",
+      "areaInHa": "3.31",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "shedSizeInSqm": "17,000"
+    }
+  },
+  "1086836436": {
+    "id": "0817FE798B340D128BB5",
+    "name": "F-10",
+    "coordinates": [
+      {
+        "lng": 1.226213879591616,
+        "lat": 6.340828634387507
+      },
+      {
+        "lng": 1.225287900180287,
+        "lat": 6.340071009690157
+      },
+      {
+        "lng": 1.225904325114624,
+        "lat": 6.339310000943652
+      },
+      {
+        "lng": 1.226288507393763,
+        "lat": 6.339674656531646
+      },
+      {
+        "lng": 1.226480598533333,
+        "lat": 6.339856984325642
+      },
+      {
+        "lng": 1.226536705809613,
+        "lat": 6.339948104349298
+      },
+      {
+        "lng": 1.226566344608129,
+        "lat": 6.340068859617933
+      },
+      {
+        "lng": 1.226556730430775,
+        "lat": 6.340154611780507
+      },
+      {
+        "lng": 1.226527636727968,
+        "lat": 6.340239582342394
+      },
+      {
+        "lng": 1.226443284632259,
+        "lat": 6.340433973253574
+      },
+      {
+        "lng": 1.226213879591616,
+        "lat": 6.340828634387507
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_42",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "6,400",
+    "photos": {
+      "CAoSLEFGMVFpcFBmcWZQaVFIcTJ0TmVpLTMzanJmTEVETFFkZGF2Ym5jS1FMV2xk": {
+        "lat": 6.339687140416264,
+        "lng": 1.226434676412621,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPfqfPiQHq2tNei-33jrfLEDLQddavbncKQLWld=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBmcWZQaVFIcTJ0TmVpLTMzanJmTEVETFFkZGF2Ym5jS1FMV2xk"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e14edc95-2bb1-43fa-9d75-886909f3bd78.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/296df4d4-837e-499d-a097-0696573bf233.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-10 A",
+      "companyName": "ICD Administration Building",
+      "details": "ICD Administration Building",
+      "activity": "ICD",
+      "areaInSqm": "5,100",
+      "areaInHa": "0.51",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Other Logistics",
+      "subCategory": "ICD",
+      "shedSizeInSqm": "n/a"
+    }
+  },
+  "1117296613": {
+    "id": "09DE15B8C73759973C6B",
+    "name": "F-6 Water Works 1 0.40 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.220859569191983,
+        "lat": 6.336342248765411
+      },
+      {
+        "lng": 1.221784423520185,
+        "lat": 6.336976645923909
+      },
+      {
+        "lng": 1.221758758604172,
+        "lat": 6.337017186775484
+      },
+      {
+        "lng": 1.221907870546106,
+        "lat": 6.337110171472736
+      },
+      {
+        "lng": 1.221656452614273,
+        "lat": 6.337535393284079
+      },
+      {
+        "lng": 1.220859569191983,
+        "lat": 6.336342248765411
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_66C5DE3015377246D1D1",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c042a5f5"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-6 ",
+      "activity": "Water work",
+      "areaInSqm": "3,600",
+      "areaInHa": "0.36",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied"
+    }
+  },
+  "1119905454": {
+    "id": "03A8DBEB9E340DE4CFF0",
+    "name": "F-12",
+    "coordinates": [
+      {
+        "lng": 1.221975212265287,
+        "lat": 6.334860359559967
+      },
+      {
+        "lng": 1.222643235110088,
+        "lat": 6.33388437981848
+      },
+      {
+        "lng": 1.22295935654069,
+        "lat": 6.334103484828225
+      },
+      {
+        "lng": 1.223108952598522,
+        "lat": 6.334223449074378
+      },
+      {
+        "lng": 1.223146921627822,
+        "lat": 6.334283518494399
+      },
+      {
+        "lng": 1.223154798098518,
+        "lat": 6.334360811282466
+      },
+      {
+        "lng": 1.223129040386275,
+        "lat": 6.334458162929245
+      },
+      {
+        "lng": 1.223072904225575,
+        "lat": 6.33453493385934
+      },
+      {
+        "lng": 1.222869748201871,
+        "lat": 6.334747358307065
+      },
+      {
+        "lng": 1.222677014332627,
+        "lat": 6.33496889790713
+      },
+      {
+        "lng": 1.222502083948669,
+        "lat": 6.335203372798908
+      },
+      {
+        "lng": 1.221975212265287,
+        "lat": 6.334860359559967
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_73",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "9,000",
+    "photos": {
+      "CAoSLEFGMVFpcE44ajlxRXVwSFlsMGdTQ2Fham11bWpOeFFQWGh5RWhvQXFIMGZC": {
+        "lat": 6.334204211534287,
+        "lng": 1.2222308893734477,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipN8j9qEupHYl0gSCaajmumjNxQPXhyEhoAqH0fB=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE44ajlxRXVwSFlsMGdTQ2Fham11bWpOeFFQWGh5RWhvQXFIMGZC"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ccb388e9-6847-45ff-b818-67a9ae7d66fe.JPG?v=1746793177422"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-12",
+      "companyName": "Vocational Training Institute",
+      "details": "Training Institute",
+      "activity": "Training Center",
+      "areaInSqm": "9,000",
+      "areaInHa": "0.9",
+      "plotStatus": "Under Development Plot",
+      "operationalStatus": "Yet to Start",
+      "category": "Facility/Utility",
+      "subCategory": "Reserved",
+      "shedSizeInSqm": ""
+    }
+  },
+  "1297536749": {
+    "id": "00ADF87BEA340C59AC1F",
+    "name": "WH-5 Zone",
+    "coordinates": [
+      {
+        "lng": 1.221174947474652,
+        "lat": 6.332487917329082
+      },
+      {
+        "lng": 1.221105520062373,
+        "lat": 6.33322951433591
+      },
+      {
+        "lng": 1.220066954898664,
+        "lat": 6.332976417314013
+      },
+      {
+        "lng": 1.220207146147354,
+        "lat": 6.332527054755515
+      },
+      {
+        "lng": 1.221174947474652,
+        "lat": 6.332487917329082
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_11",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "6096",
+    "photos": null,
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH-5 Zone",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "6096",
+      "areaInHa": "0.61",
+      "plotStatus": "Open",
+      "operationalStatus": "Vacant",
+      "category": "Warehouse",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "1453213867": {
+    "id": "01E3FEFF90340C72F42B",
+    "name": "F-3",
+    "coordinates": [
+      {
+        "lng": 1.223585504560873,
+        "lat": 6.333379103461978
+      },
+      {
+        "lng": 1.223711517704194,
+        "lat": 6.333112884892437
+      },
+      {
+        "lng": 1.223909954717115,
+        "lat": 6.333214234668656
+      },
+      {
+        "lng": 1.223770561836217,
+        "lat": 6.333496538135643
+      },
+      {
+        "lng": 1.223585504560873,
+        "lat": 6.333379103461978
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_15",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "10,000",
+    "details": {
+      "companyName": "Water Works",
+      "activity": "",
+      "areaInSqm": "10,000",
+      "areaInHa": "1.0",
+      "plotStatus": "Operational",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/dc20dae0-311e-4c16-a036-066d82c55e7e.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/a37d6637-75ef-4fee-9aac-5136d8ca2565.jpg"
+      ]
+    },
+    "photos": null
+  },
+  "1547645238": {
+    "id": "0CB86FC35F3759D0FED1",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.222202275655597,
+        "lat": 6.333624744141136
+      },
+      {
+        "lng": 1.222375899650918,
+        "lat": 6.333667374805718
+      },
+      {
+        "lng": 1.222395682128155,
+        "lat": 6.33369348220385
+      },
+      {
+        "lng": 1.222413181260797,
+        "lat": 6.333727660000678
+      },
+      {
+        "lng": 1.222423789793889,
+        "lat": 6.333766484436648
+      },
+      {
+        "lng": 1.222422840009418,
+        "lat": 6.333804307925713
+      },
+      {
+        "lng": 1.222413755838323,
+        "lat": 6.333835909408745
+      },
+      {
+        "lng": 1.222389574582885,
+        "lat": 6.333872572899166
+      },
+      {
+        "lng": 1.222350523468463,
+        "lat": 6.333932573039353
+      },
+      {
+        "lng": 1.22231637361254,
+        "lat": 6.333994507966845
+      },
+      {
+        "lng": 1.222281994858936,
+        "lat": 6.33410961073234
+      },
+      {
+        "lng": 1.222232989192091,
+        "lat": 6.33423100245627
+      },
+      {
+        "lng": 1.222167692402496,
+        "lat": 6.334389085946751
+      },
+      {
+        "lng": 1.222078676876925,
+        "lat": 6.334564434934049
+      },
+      {
+        "lng": 1.221900811743883,
+        "lat": 6.334828209524208
+      },
+      {
+        "lng": 1.222202275655597,
+        "lat": 6.333624744141136
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_66CCDDB597377246D1D4",
+      "lineStyle": {
+        "color": "ff8d6e63",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c08d6e63"
+      }
+    }
+  },
+  "1613593135": {
+    "id": "0AC16F4329340CAB343B",
+    "name": "Eatery Area 1",
+    "coordinates": [
+      {
+        "lng": 1.223770702795262,
+        "lat": 6.334124456893929
+      },
+      {
+        "lng": 1.224091580164397,
+        "lat": 6.333830299574419
+      },
+      {
+        "lng": 1.224280098501038,
+        "lat": 6.334030290215418
+      },
+      {
+        "lng": 1.223930580757371,
+        "lat": 6.334311524391823
+      },
+      {
+        "lng": 1.223770702795262,
+        "lat": 6.334124456893929
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_27",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": null,
+    "photos": {
+      "CAoSLEFGMVFpcE1FYTh1Uzh1d0pwQkJvLU1qcVJzR3ZYN3dEUTZLaUFwRkYzUUly": {
+        "lat": 6.333759401967854,
+        "lng": 1.223833233800879,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipMEa8uS8uwJpBBo-MjqRsGvX7wDQ6KiApFF3QIr=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE1FYTh1Uzh1d0pwQkJvLU1qcVJzR3ZYN3dEUTZLaUFwRkYzUUly"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "Eatery Area 1",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "0",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    }
+  },
+  "1754955130": {
+    "id": "05B43B371D3759DD6E91",
+    "name": "WH 1 AVC 1",
+    "coordinates": [
+      {
+        "lng": 1.223231226399226,
+        "lat": 6.332898513444841
+      },
+      {
+        "lng": 1.223615603469579,
+        "lat": 6.333170229666758
+      },
+      {
+        "lng": 1.223085787970206,
+        "lat": 6.333911304832666
+      },
+      {
+        "lng": 1.222707207099374,
+        "lat": 6.333630686193128
+      },
+      {
+        "lng": 1.223231226399226,
+        "lat": 6.332898513444841
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/6ad296b5-41c9-42b4-9df9-adb31e04e34f.JPG?v=1746719001720"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH 1 ",
+      "companyName": "CAMEG",
+      "details": "WH-1",
+      "activity": "Medical products storage",
+      "areaInSqm": "5,000",
+      "areaInHa": "0.5",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Warehouse",
+      "subCategory": "Occupied"
+    }
+  },
+  "1829922942": {
+    "id": "0AD02C8D3D340D115794",
+    "name": "Inland Container Depot",
+    "coordinates": [
+      {
+        "lng": 1.225131582602266,
+        "lat": 6.340025896734399
+      },
+      {
+        "lng": 1.226176648677044,
+        "lat": 6.340880656273342
+      },
+      {
+        "lng": 1.226412837163873,
+        "lat": 6.341047226816271
+      },
+      {
+        "lng": 1.229682183505323,
+        "lat": 6.343218925755393
+      },
+      {
+        "lng": 1.229472025156639,
+        "lat": 6.344143531973729
+      },
+      {
+        "lng": 1.228780444869761,
+        "lat": 6.345072031219887
+      },
+      {
+        "lng": 1.226799892012285,
+        "lat": 6.344633706958881
+      },
+      {
+        "lng": 1.22682575029456,
+        "lat": 6.344496285099039
+      },
+      {
+        "lng": 1.226077764665805,
+        "lat": 6.344271728503344
+      },
+      {
+        "lng": 1.225331068147488,
+        "lat": 6.344085775041129
+      },
+      {
+        "lng": 1.224957370628059,
+        "lat": 6.343751337996784
+      },
+      {
+        "lng": 1.224451432836997,
+        "lat": 6.343668620495348
+      },
+      {
+        "lng": 1.224293866302197,
+        "lat": 6.343469240350046
+      },
+      {
+        "lng": 1.224205422024716,
+        "lat": 6.343144369006996
+      },
+      {
+        "lng": 1.22380465757479,
+        "lat": 6.342677191799399
+      },
+      {
+        "lng": 1.22391550159751,
+        "lat": 6.342556623590428
+      },
+      {
+        "lng": 1.22344165817577,
+        "lat": 6.34204436897529
+      },
+      {
+        "lng": 1.225131582602266,
+        "lat": 6.340025896734399
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_41",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "4000ff00"
+      }
+    },
+    "area": "202,700",
+    "photos": {
+      "CAoSLEFGMVFpcE9qSzU4MHRxUEkzb0pDWWFyMElLZnpuLWl3c19RVFo0cTlfOS1N": {
+        "lat": 6.342842288982737,
+        "lng": 1.2288846717563806,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOjK580tqPI3oJCYar0IKfzn-iws_QTZ4q9_9-M=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9qSzU4MHRxUEkzb0pDWWFyMElLZnpuLWl3c19RVFo0cTlfOS1N"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Inland Container Depot/1.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Inland Container Depot/2.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Inland Container Depot",
+      "companyName": "Container Yard",
+      "details": "Inland Container Depot",
+      "activity": "Container Yard storage",
+      "areaInSqm": "202,700",
+      "areaInHa": "2.02",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Other Logistics",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "n/a"
+    }
+  },
+  "1846582888": {
+    "id": "0EF8B8F8D03759C82F9C",
+    "name": "WH 3",
+    "coordinates": [
+      {
+        "lng": 1.221669753209738,
+        "lat": 6.333630897662406
+      },
+      {
+        "lng": 1.222169539072233,
+        "lat": 6.333753354556669
+      },
+      {
+        "lng": 1.221900751838922,
+        "lat": 6.334828536420955
+      },
+      {
+        "lng": 1.221408465670393,
+        "lat": 6.334692153387613
+      },
+      {
+        "lng": 1.221669753209738,
+        "lat": 6.333630897662406
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_0A40E66990377246D1DC",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0757575"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ade7d09a-c72a-4f6a-9db7-eaf14620bed1.JPG?v=1746719173271"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH 3",
+      "companyName": "Rlogistic/SSECQU",
+      "details": "WH-3",
+      "activity": "Cotton/Medical products ",
+      "areaInSqm": "6,000",
+      "areaInHa": "0.6",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Warehouse",
+      "subCategory": "Occupied"
+    }
+  },
+  "2256148889": {
+    "id": "0227B881C1340C88D332",
+    "name": "P1S-2B",
+    "coordinates": [
+      {
+        "lng": 1.225042988541378,
+        "lat": 6.33661177856763
+      },
+      {
+        "lng": 1.226128261615407,
+        "lat": 6.337417903260152
+      },
+      {
+        "lng": 1.226169773482451,
+        "lat": 6.337455790032787
+      },
+      {
+        "lng": 1.226187944249042,
+        "lat": 6.337492181574442
+      },
+      {
+        "lng": 1.226216040489896,
+        "lat": 6.337693461452714
+      },
+      {
+        "lng": 1.225646414887229,
+        "lat": 6.338454196135353
+      },
+      {
+        "lng": 1.225567002515191,
+        "lat": 6.338225780144734
+      },
+      {
+        "lng": 1.225466977002139,
+        "lat": 6.338014397480639
+      },
+      {
+        "lng": 1.225279906884542,
+        "lat": 6.337798209859518
+      },
+      {
+        "lng": 1.224981120354565,
+        "lat": 6.33751463199106
+      },
+      {
+        "lng": 1.224586638674523,
+        "lat": 6.337237029349125
+      },
+      {
+        "lng": 1.225042988541378,
+        "lat": 6.33661177856763
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_19",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "5000",
+    "photos": {
+      "CAoSLEFGMVFpcE44ajhRdGJsdlNJWkJzbV82LWdPVWlWTHZHYjBqOUtLYXdHUFlS": {
+        "lat": 6.337744111533828,
+        "lng": 1.2251970336201525,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipN8j8QtblvSIZBsm_6-gOUiVLvGb0j9KKawGPYR=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE44ajhRdGJsdlNJWkJzbV82LWdPVWlWTHZHYjBqOUtLYXdHUFlS"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/69cb8e3f-56db-4b5f-ae81-2b6377ecb228.JPG?v=1747324804884"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-2B",
+      "companyName": "",
+      "details": "P1S-2B",
+      "activity": "",
+      "areaInSqm": "16 000",
+      "areaInHa": "1.6",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "2416550217": {
+    "id": "09DF44F1A4340C989E0B",
+    "name": "Truck terminal",
+    "coordinates": [
+      {
+        "lng": 1.224545176130185,
+        "lat": 6.333961242002625
+      },
+      {
+        "lng": 1.227382794126262,
+        "lat": 6.335744574118641
+      },
+      {
+        "lng": 1.226200139061642,
+        "lat": 6.33727942596779
+      },
+      {
+        "lng": 1.22341699124737,
+        "lat": 6.335303391625717
+      },
+      {
+        "lng": 1.224545176130185,
+        "lat": 6.333961242002625
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_25",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "4000ff00"
+      }
+    },
+    "area": "107,500",
+    "photos": {
+      "CAoSLEFGMVFpcE9rVmNXRUlGb09lVjRtNkwzN0hPYzRRVlcwWkhVM2dzdXNUNHFV": {
+        "lat": 6.334816281367802,
+        "lng": 1.2243837680051406,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOkVcWEIFoOeV4m6L37HOc4QVW0ZHU3gsusT4qU=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9rVmNXRUlGb09lVjRtNkwzN0hPYzRRVlcwWkhVM2dzdXNUNHFV"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Truck terminal/1.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Truck terminal/2.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Truck terminal/3.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Truck terminal/4.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/Truck terminal/5.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Truck terminal",
+      "companyName": "N/A",
+      "details": "Truck terminal",
+      "activity": "Truck parking",
+      "areaInSqm": "107,500",
+      "areaInHa": "10,75",
+      "plotStatus": "Warehouse, Building, Truck.P & Weight.B",
+      "operationalStatus": "Operational",
+      "category": "Other Logistics",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "2461432321": {
+    "id": "04FEE7A96A340D1A4380",
+    "name": "P1N-5",
+    "coordinates": [
+      {
+        "lng": 1.22488857624407,
+        "lat": 6.338242028252
+      },
+      {
+        "lng": 1.225347638358312,
+        "lat": 6.338696946563935
+      },
+      {
+        "lng": 1.225787953089548,
+        "lat": 6.339179246095758
+      },
+      {
+        "lng": 1.223415084809603,
+        "lat": 6.342025105437141
+      },
+      {
+        "lng": 1.2232499013905,
+        "lat": 6.341868785026914
+      },
+      {
+        "lng": 1.223080270695329,
+        "lat": 6.34198701495392
+      },
+      {
+        "lng": 1.222798775914864,
+        "lat": 6.341528697248548
+      },
+      {
+        "lng": 1.222610533269572,
+        "lat": 6.340964167925375
+      },
+      {
+        "lng": 1.221827861737748,
+        "lat": 6.339265450861046
+      },
+      {
+        "lng": 1.221025420236261,
+        "lat": 6.339491967011865
+      },
+      {
+        "lng": 1.220754349339752,
+        "lat": 6.339249857056453
+      },
+      {
+        "lng": 1.221961816517916,
+        "lat": 6.337957627290625
+      },
+      {
+        "lng": 1.222067872366759,
+        "lat": 6.337959425195294
+      },
+      {
+        "lng": 1.222184441828402,
+        "lat": 6.337808920027867
+      },
+      {
+        "lng": 1.223958126943443,
+        "lat": 6.339318081711489
+      },
+      {
+        "lng": 1.22488857624407,
+        "lat": 6.338242028252
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_44",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "114,500",
+    "photos": {
+      "CAoSLEFGMVFpcFBaZlhucFNNd2t6aENybWZ3MjZkQTcxQ3VRUTc1NC1sa2dVRFJr": {
+        "lat": 6.338460777470815,
+        "lng": 1.2252944504714651,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPZfXnpSMwkzhCrmfw26dA71CuQQ754-lkgUDRk=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBaZlhucFNNd2t6aENybWZ3MjZkQTcxQ3VRUTc1NC1sa2dVRFJr"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ad22d1d1-8edc-4ce9-8e52-513cd821de37.JPG?v=1746792542225"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-5",
+      "companyName": "",
+      "details": "Integrated textile unit 1",
+      "activity": "",
+      "areaInSqm": "114,500",
+      "areaInHa": "11.45",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "Available",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "2758239319": {
+    "id": "03E3B6C345340C90B6C6",
+    "name": "F-8",
+    "coordinates": [
+      {
+        "lng": 1.227287249978428,
+        "lat": 6.338546172553016
+      },
+      {
+        "lng": 1.227468864697852,
+        "lat": 6.338310672312704
+      },
+      {
+        "lng": 1.227737828593167,
+        "lat": 6.338535123308189
+      },
+      {
+        "lng": 1.22756860432373,
+        "lat": 6.33877078511056
+      },
+      {
+        "lng": 1.227287249978428,
+        "lat": 6.338546172553016
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_23",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "2400",
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "2400",
+      "areaInHa": "0.24",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": {
+      "CAoSLEFGMVFpcFAyVWRmOGp5OF9qQjRhTkNIdGgzdy00VE1VdFlBRzlyb3NkN0Za": {
+        "lat": 6.338725467647764,
+        "lng": 1.2274266258922422,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipP2Udf8jy8_jB4aNCHth3w-4TMUtYAG9rosd7FZ=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFAyVWRmOGp5OF9qQjRhTkNIdGgzdy00VE1VdFlBRzlyb3NkN0Za"
+      }
+    }
+  },
+  "2828914138": {
+    "id": "0C8A05F44F340DBDCB9D",
+    "name": "G-7",
+    "coordinates": [
+      {
+        "lng": 1.229803037952633,
+        "lat": 6.343295512577437
+      },
+      {
+        "lng": 1.229814736961874,
+        "lat": 6.343226751698273
+      },
+      {
+        "lng": 1.230091306821728,
+        "lat": 6.343402363535338
+      },
+      {
+        "lng": 1.230026274996263,
+        "lat": 6.343440481404446
+      },
+      {
+        "lng": 1.229803037952633,
+        "lat": 6.343295512577437
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_66",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff6b7900"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "2951570293": {
+    "id": "0E284DB40D340D21BA0F",
+    "name": "F-11",
+    "coordinates": [
+      {
+        "lng": 1.22191559522798,
+        "lat": 6.336384082466854
+      },
+      {
+        "lng": 1.221684351697336,
+        "lat": 6.336752010344395
+      },
+      {
+        "lng": 1.221042362414761,
+        "lat": 6.336321487183223
+      },
+      {
+        "lng": 1.221267832619668,
+        "lat": 6.335894920410346
+      },
+      {
+        "lng": 1.221461758769466,
+        "lat": 6.335970049204818
+      },
+      {
+        "lng": 1.221554401717599,
+        "lat": 6.336015854792652
+      },
+      {
+        "lng": 1.221630627404182,
+        "lat": 6.336070549703258
+      },
+      {
+        "lng": 1.221728278359584,
+        "lat": 6.336177151684977
+      },
+      {
+        "lng": 1.221772599766788,
+        "lat": 6.33623602833439
+      },
+      {
+        "lng": 1.221798003464014,
+        "lat": 6.336302984484782
+      },
+      {
+        "lng": 1.22191559522798,
+        "lat": 6.336384082466854
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_46",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "2500",
+    "photos": {
+      "CAoSLEFGMVFpcFBJMXB1a1V0LXNtdFJyWTdJWTdFanNHSlJMaVBackdXbERxeWdF": {
+        "lat": 6.336155798502794,
+        "lng": 1.221882907224383,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPI1pukUt-smtRrY7IY7EjsGJRLiPZrGWlDqygE=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBJMXB1a1V0LXNtdFJyWTdJWTdFanNHSlJMaVBackdXbERxeWdF"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/b36349a4-d274-413c-a97b-2dee1d268460.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/5c5da80d-c522-4f0a-bdae-d5ebcd35b221.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-11",
+      "companyName": "SPER",
+      "details": "F-11",
+      "activity": "Fuel oil",
+      "areaInSqm": "2500",
+      "areaInHa": "0.25",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Under Construction",
+      "category": "Commercial Zone",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3039151133": {
+    "id": "0CC56686FD340D02F99F",
+    "name": "P1N-10",
+    "coordinates": [
+      {
+        "lng": 1.229679847718059,
+        "lat": 6.34193683267481
+      },
+      {
+        "lng": 1.229884963145542,
+        "lat": 6.342138234821229
+      },
+      {
+        "lng": 1.229987520859284,
+        "lat": 6.342238935894438
+      },
+      {
+        "lng": 1.230038799716154,
+        "lat": 6.342289286431043
+      },
+      {
+        "lng": 1.230064905956294,
+        "lat": 6.342358168701193
+      },
+      {
+        "lng": 1.230042840055028,
+        "lat": 6.342443163862478
+      },
+      {
+        "lng": 1.229995601537031,
+        "lat": 6.342546690757307
+      },
+      {
+        "lng": 1.229922709157518,
+        "lat": 6.342630358238957
+      },
+      {
+        "lng": 1.229848001337388,
+        "lat": 6.34274130213733
+      },
+      {
+        "lng": 1.22979169828179,
+        "lat": 6.342845170934146
+      },
+      {
+        "lng": 1.229753344069244,
+        "lat": 6.342952121294416
+      },
+      {
+        "lng": 1.229712170429047,
+        "lat": 6.343167852126282
+      },
+      {
+        "lng": 1.229189534932826,
+        "lat": 6.342821907100329
+      },
+      {
+        "lng": 1.229679847718059,
+        "lat": 6.34193683267481
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_37",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "8200",
+    "photos": {
+      "CAoSLEFGMVFpcE1sbmV2OUpQa0FmYWVvLVlmMHd3bEo4SDJXeWswdUMxbGl6bDR3": {
+        "lat": 6.342027628645121,
+        "lng": 1.229898140060011,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipMlnev9JPkAfaeo-Yf0wwlJ8H2Wyk0uC1lizl4w=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE1sbmV2OUpQa0FmYWVvLVlmMHd3bEo4SDJXeWswdUMxbGl6bDR3"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/88ea5f65-7b43-49b5-a456-7d505bf1a037.JPG?v=1746792514079"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-10",
+      "companyName": "",
+      "details": "P1N-10",
+      "activity": "",
+      "areaInSqm": "8200",
+      "areaInHa": "0.82",
+      "plotStatus": "Vacant Plots",
+      "operationalStatus": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3040618314": {
+    "id": "0281D74C06340CFD3CC8",
+    "name": "P1S-4B",
+    "coordinates": [
+      {
+        "lng": 1.228340462390152,
+        "lat": 6.340491227392104
+      },
+      {
+        "lng": 1.22890865787965,
+        "lat": 6.339664909851536
+      },
+      {
+        "lng": 1.229591248378694,
+        "lat": 6.340128546045383
+      },
+      {
+        "lng": 1.229017711576204,
+        "lat": 6.340928073709738
+      },
+      {
+        "lng": 1.22870203965584,
+        "lat": 6.340705045149948
+      },
+      {
+        "lng": 1.228340462390152,
+        "lat": 6.340491227392104
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_31",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "9700",
+    "photos": {
+      "CAoSLEFGMVFpcE9ZVUJhMU5Zb0hvV1EyTVpINDJpVnVzSWJNdXI5blFUcXpFOEE4": {
+        "lat": 6.340847734567674,
+        "lng": 1.2286194828703023,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOYUBa1NYoHoWQ2MZH42iVusIbMur9nQTqzE8A8=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9ZVUJhMU5Zb0hvV1EyTVpINDJpVnVzSWJNdXI5blFUcXpFOEE4"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/b5b18a3a-8984-421c-8eff-6e3c29721ab4.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e7b03ef9-b6fa-4246-a565-9d6c3e68ab8f.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/72ba8292-1ce9-44b2-a032-48645b032f9c.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-4B",
+      "companyName": "Togo Organics SARL U",
+      "details": "Organic Soy Processing",
+      "activity": "Soya Oil, Meal & Cake",
+      "areaInSqm": "9700",
+      "areaInHa": "0.97",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3308719273": {
+    "id": "099B704ACF340D81F2D2",
+    "name": "C-2",
+    "coordinates": [
+      {
+        "lng": 1.216915638599794,
+        "lat": 6.335398874768344
+      },
+      {
+        "lng": 1.216943094504364,
+        "lat": 6.335290575904351
+      },
+      {
+        "lng": 1.216977251733129,
+        "lat": 6.335195089855443
+      },
+      {
+        "lng": 1.217023968721966,
+        "lat": 6.335100920495393
+      },
+      {
+        "lng": 1.217686959584576,
+        "lat": 6.335300167493202
+      },
+      {
+        "lng": 1.217581745199852,
+        "lat": 6.335606771249974
+      },
+      {
+        "lng": 1.216915638599794,
+        "lat": 6.335398874768344
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_57",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "1700",
+    "photos": {
+      "CAoSLEFGMVFpcFB1cTRpRXBhY2tRNWo4OWtyQ0s4Wnc4VV9fUnZuUzFnY01JbGJH": {
+        "lat": 6.335249285349466,
+        "lng": 1.2169439091005434,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPuq4iEpackQ5j89krCK8Zw8U__RvnS1gcMIlbG=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFB1cTRpRXBhY2tRNWo4OWtyQ0s4Wnc4VV9fUnZuUzFnY01JbGJH"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/55a2d582-c11c-458f-8242-9f3d31fe4a5e.jfif?v=1746795651723"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "C-2",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "1700",
+      "areaInHa": "0.17",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Commercial Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3313868699": {
+    "id": "0FF5685DDA340CFC2FC7",
+    "name": "P1S-3A",
+    "coordinates": [
+      {
+        "lng": 1.22977001296247,
+        "lat": 6.340250255710917
+      },
+      {
+        "lng": 1.229730487001006,
+        "lat": 6.340665014403307
+      },
+      {
+        "lng": 1.230417910819335,
+        "lat": 6.342150227715694
+      },
+      {
+        "lng": 1.229034817303478,
+        "lat": 6.340939639665249
+      },
+      {
+        "lng": 1.229609138949519,
+        "lat": 6.340140989925754
+      },
+      {
+        "lng": 1.22977001296247,
+        "lat": 6.340250255710917
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_30",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "9200",
+    "photos": {
+      "CAoSLEFGMVFpcE5Ha0kyQ3J5akthTk5qdDBITFgyamtRUXc4elRLbmlTQXRXMElp": {
+        "lat": 6.3414485104306255,
+        "lng": 1.2294617940030526,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNGkI2CryjKaNNjt0HLX2jkQQw8zTKniSAtW0Ii=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5Ha0kyQ3J5akthTk5qdDBITFgyamtRUXc4elRLbmlTQXRXMElp"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/50ce7768-5820-405c-bb12-ec1f01db9a45.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/5b229b20-5ae3-479c-9acd-f295a84708f0.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-3A",
+      "companyName": "JCEM TOGO",
+      "details": "Concrete Batching Plant",
+      "activity": "Concrete",
+      "areaInSqm": "9200",
+      "areaInHa": "0.92",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3353566208": {
+    "id": "0DD568093D3759D599D4",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.22105687545687,
+        "lat": 6.332959087597072
+      },
+      {
+        "lng": 1.222562468800028,
+        "lat": 6.33314465524393
+      },
+      {
+        "lng": 1.222532254055662,
+        "lat": 6.333421193154295
+      },
+      {
+        "lng": 1.2210325476756,
+        "lat": 6.333183680015019
+      },
+      {
+        "lng": 1.22105687545687,
+        "lat": 6.332959087597072
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_979398504B377246D1D4",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c08d6e63"
+      }
+    }
+  },
+  "3400617706": {
+    "id": "049C6614F3340D1EEACE",
+    "name": "F-5",
+    "coordinates": [
+      {
+        "lng": 1.22186772556041,
+        "lat": 6.337817201579151
+      },
+      {
+        "lng": 1.22153214612573,
+        "lat": 6.337314236540293
+      },
+      {
+        "lng": 1.222055171381076,
+        "lat": 6.336512617020417
+      },
+      {
+        "lng": 1.222121702964118,
+        "lat": 6.336489715462335
+      },
+      {
+        "lng": 1.222190779444774,
+        "lat": 6.336481751236838
+      },
+      {
+        "lng": 1.222270287432448,
+        "lat": 6.336504016773766
+      },
+      {
+        "lng": 1.222340779358144,
+        "lat": 6.336537531580234
+      },
+      {
+        "lng": 1.222584190481302,
+        "lat": 6.336680529417221
+      },
+      {
+        "lng": 1.22186772556041,
+        "lat": 6.337817201579151
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_45",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "2,100",
+    "photos": {
+      "CAoSLEFGMVFpcE5Wd2t2bWcwXzlqLUhtVC1SS0stcXZVMXkzY09OMGlDcVlsd2Uy": {
+        "lat": 6.336482593313423,
+        "lng": 1.222298597031053,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNVwkvmg0_9j-HmT-RKK-qvU1y3cON0iCqYlwe2=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5Wd2t2bWcwXzlqLUhtVC1SS0stcXZVMXkzY09OMGlDcVlsd2Uy"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-5a",
+      "companyName": "ZSS-1",
+      "activity": "",
+      "areaInSqm": "5,300",
+      "areaInHa": "0.53",
+      "plotStatus": "Operational",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3618293459": {
+    "id": "0347278E373759BC546B",
+    "name": "P1S1 (WH) Nutrisource - Fertislizer Unit",
+    "coordinates": [
+      {
+        "lng": 1.220956469408114,
+        "lat": 6.335156252973731
+      },
+      {
+        "lng": 1.219943786675084,
+        "lat": 6.334894664225212
+      },
+      {
+        "lng": 1.220083502436244,
+        "lat": 6.334327544578316
+      },
+      {
+        "lng": 1.220283512028972,
+        "lat": 6.33437382597198
+      },
+      {
+        "lng": 1.220372101931286,
+        "lat": 6.334021151082795
+      },
+      {
+        "lng": 1.2206398887575,
+        "lat": 6.334083900029849
+      },
+      {
+        "lng": 1.220694031802347,
+        "lat": 6.333877320234089
+      },
+      {
+        "lng": 1.221233277936473,
+        "lat": 6.334009119264111
+      },
+      {
+        "lng": 1.220956469408114,
+        "lat": 6.335156252973731
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_047D15293D377246D1D4",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c07b1fa2"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e2396bb4-2689-4e1c-a656-ea779cd5a2a2.JPG?v=1746720938913"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S1 ",
+      "companyName": "Nutrisource",
+      "details": "P1S-1",
+      "activity": "Fertilizer",
+      "areaInSqm": "22000",
+      "areaInHa": "2,2",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "15000"
+    }
+  },
+  "3781189274": {
+    "id": "023568274E340C62775B",
+    "name": "F-17",
+    "coordinates": [
+      {
+        "lng": 1.223179093358782,
+        "lat": 6.334097741893982
+      },
+      {
+        "lng": 1.223054532788344,
+        "lat": 6.334011847827128
+      },
+      {
+        "lng": 1.223512025110849,
+        "lat": 6.333359403585206
+      },
+      {
+        "lng": 1.223890024279675,
+        "lat": 6.333596320279538
+      },
+      {
+        "lng": 1.223391216281629,
+        "lat": 6.334100869150763
+      },
+      {
+        "lng": 1.22333240906735,
+        "lat": 6.33412570047679
+      },
+      {
+        "lng": 1.223262378191832,
+        "lat": 6.334131703801211
+      },
+      {
+        "lng": 1.223179093358782,
+        "lat": 6.334097741893982
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_14",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "2200",
+    "photos": {
+      "CAoSLEFGMVFpcE9Ld3phaXFFcTVrRXRLcnVZUktJOXN3YTVtUFZTbG5nVzl4Uko2": {
+        "lat": 6.333778595966344,
+        "lng": 1.223533167230678,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOKwzaiqEq5kEtKruYRKI9swa5mPVSlngW9xRJ6=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9Ld3phaXFFcTVrRXRLcnVZUktJOXN3YTVtUFZTbG5nVzl4Uko2"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/bb8e219d-61f9-471e-b3b2-21ab14d9f21c.JPG?v=1746793422674"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-17",
+      "companyName": "",
+      "details": "F-17",
+      "activity": "",
+      "areaInSqm": "2200",
+      "areaInHa": "0.22",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "3848252388": {
+    "id": "011D7F2896340D057228",
+    "name": "F-9",
+    "coordinates": [
+      {
+        "lng": 1.230296970023237,
+        "lat": 6.342478282598918
+      },
+      {
+        "lng": 1.230988033603937,
+        "lat": 6.342912698849685
+      },
+      {
+        "lng": 1.23085320694498,
+        "lat": 6.342893169731883
+      },
+      {
+        "lng": 1.230773152984999,
+        "lat": 6.342904776451981
+      },
+      {
+        "lng": 1.2307012469398,
+        "lat": 6.342938013704484
+      },
+      {
+        "lng": 1.230486129288768,
+        "lat": 6.343106473600269
+      },
+      {
+        "lng": 1.230091143525152,
+        "lat": 6.343402079622538
+      },
+      {
+        "lng": 1.229814823816617,
+        "lat": 6.343226514551398
+      },
+      {
+        "lng": 1.229831058425874,
+        "lat": 6.343124443916032
+      },
+      {
+        "lng": 1.229854466227871,
+        "lat": 6.343021285641704
+      },
+      {
+        "lng": 1.229885787743572,
+        "lat": 6.34291558773141
+      },
+      {
+        "lng": 1.229933176254328,
+        "lat": 6.342813041123829
+      },
+      {
+        "lng": 1.230091709617485,
+        "lat": 6.342577384165482
+      },
+      {
+        "lng": 1.230130639382976,
+        "lat": 6.342528276289676
+      },
+      {
+        "lng": 1.230184217119463,
+        "lat": 6.342488385340384
+      },
+      {
+        "lng": 1.230240958360169,
+        "lat": 6.342473837887609
+      },
+      {
+        "lng": 1.230296970023237,
+        "lat": 6.342478282598918
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_38",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "5,300",
+    "details": {
+      "companyName": "CETP",
+      "activity": "",
+      "areaInSqm": "5,300",
+      "areaInHa": "0.53",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": {
+      "CAoSLEFGMVFpcE9NSzV6MTdaalhrVkNKTWNUaU8tWVNXeExIRC10WTAzOUhQbWJk": {
+        "lat": 6.34259782286686,
+        "lng": 1.2305636141778022,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOMK5z17ZjXkVCJMcTiO-YSWxLHD-tY039HPmbd=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9NSzV6MTdaalhrVkNKTWNUaU8tWVNXeExIRC10WTAzOUhQbWJk"
+      }
+    }
+  },
+  "4007104986": {
+    "id": "09C8130B923759CFEC2F",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.22170305271553,
+        "lat": 6.333495616917466
+      },
+      {
+        "lng": 1.222202311766172,
+        "lat": 6.333624062743253
+      },
+      {
+        "lng": 1.222169356793181,
+        "lat": 6.333753460588422
+      },
+      {
+        "lng": 1.221670036140796,
+        "lat": 6.33363092657288
+      },
+      {
+        "lng": 1.22170305271553,
+        "lat": 6.333495616917466
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_66CCDDB597377246D1D4",
+      "lineStyle": {
+        "color": "ff8d6e63",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c08d6e63"
+      }
+    }
+  },
+  "4267042559": {
+    "id": "0D9DBA168D3759B86A3F",
+    "name": "WH 5 Maersk",
+    "coordinates": [
+      {
+        "lng": 1.218693560397319,
+        "lat": 6.333347729886696
+      },
+      {
+        "lng": 1.219143577113431,
+        "lat": 6.333455853587744
+      },
+      {
+        "lng": 1.218824738808872,
+        "lat": 6.334715422078664
+      },
+      {
+        "lng": 1.218381577162353,
+        "lat": 6.334608515970385
+      },
+      {
+        "lng": 1.218693560397319,
+        "lat": 6.333347729886696
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/4e3aa135-2a21-437f-864a-cf34b9a64808.JPG?v=1746718769084"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH 5",
+      "companyName": "CMDT",
+      "activity": "Cotton storage",
+      "areaInSqm": "7000",
+      "areaInHa": "0,7",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Warehouse",
+      "subCategory": "Occupied"
+    }
+  },
+  "4314888930": {
+    "id": "0742E5B06F376D572C26",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.223221659983327,
+        "lat": 6.341882024214778
+      },
+      {
+        "lng": 1.223927173919019,
+        "lat": 6.342587856189803
+      },
+      {
+        "lng": 1.223829237175484,
+        "lat": 6.342684973612847
+      },
+      {
+        "lng": 1.22419881077191,
+        "lat": 6.343114312705408
+      },
+      {
+        "lng": 1.224385761462259,
+        "lat": 6.343617070456977
+      },
+      {
+        "lng": 1.224653505031015,
+        "lat": 6.343740286448116
+      },
+      {
+        "lng": 1.224736303049057,
+        "lat": 6.343646561799355
+      },
+      {
+        "lng": 1.225115143087516,
+        "lat": 6.343873448301986
+      },
+      {
+        "lng": 1.225485916678686,
+        "lat": 6.34409294428904
+      },
+      {
+        "lng": 1.225701890763382,
+        "lat": 6.344170269754023
+      },
+      {
+        "lng": 1.22636419579512,
+        "lat": 6.344338143438077
+      },
+      {
+        "lng": 1.226803216509442,
+        "lat": 6.344463210062102
+      },
+      {
+        "lng": 1.226770074458778,
+        "lat": 6.34460219055119
+      },
+      {
+        "lng": 1.225474133184925,
+        "lat": 6.344325772227281
+      },
+      {
+        "lng": 1.225034439381139,
+        "lat": 6.344095035994041
+      },
+      {
+        "lng": 1.224934172734033,
+        "lat": 6.343933182245372
+      },
+      {
+        "lng": 1.224336581348358,
+        "lat": 6.343871771209395
+      },
+      {
+        "lng": 1.224148869850792,
+        "lat": 6.34312109182157
+      },
+      {
+        "lng": 1.223095482992411,
+        "lat": 6.341976233322613
+      },
+      {
+        "lng": 1.223221659983327,
+        "lat": 6.341882024214778
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "4517275773": {
+    "id": "04F5AFDAE7340CFA65EA",
+    "name": "P1S-4C",
+    "coordinates": [
+      {
+        "lng": 1.230017988697656,
+        "lat": 6.339369331162907
+      },
+      {
+        "lng": 1.229817244241798,
+        "lat": 6.339756294222767
+      },
+      {
+        "lng": 1.229770519107416,
+        "lat": 6.340250534065347
+      },
+      {
+        "lng": 1.228908739645085,
+        "lat": 6.339664865220081
+      },
+      {
+        "lng": 1.229363248614626,
+        "lat": 6.339007847323017
+      },
+      {
+        "lng": 1.230017988697656,
+        "lat": 6.339369331162907
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_29",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "8300",
+    "photos": {
+      "CAoSLEFGMVFpcE9NeHpENlNsODEyUkVwVFV6V1pjZHJFaGlhcnNCUE1MaEttc3J0": {
+        "lat": 6.339141740776264,
+        "lng": 1.229650957296204,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOMxzD6Sl812REpTUzWZcdrEhiarsBPMLhKmsrt=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9NeHpENlNsODEyUkVwVFV6V1pjZHJFaGlhcnNCUE1MaEttc3J0"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/43f13d6a-faeb-4f1b-a78c-d5558050c00c.JPG?v=1746792406564"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-4C",
+      "companyName": "n/a",
+      "details": "Available Plot",
+      "activity": "n/a",
+      "areaInSqm": "8300",
+      "areaInHa": "0.83",
+      "plotStatus": "Vacant Plots",
+      "operationalStatus": "Available",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4584127347": {
+    "id": "048A5B4F00340C92CBBA",
+    "name": "F-7",
+    "coordinates": [
+      {
+        "lng": 1.227196279956753,
+        "lat": 6.338470349098273
+      },
+      {
+        "lng": 1.227376760200383,
+        "lat": 6.338238312931519
+      },
+      {
+        "lng": 1.227469685206892,
+        "lat": 6.338310682456
+      },
+      {
+        "lng": 1.227287555948877,
+        "lat": 6.338545719318143
+      },
+      {
+        "lng": 1.227196279956753,
+        "lat": 6.338470349098273
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_24",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "2400",
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "2400",
+      "areaInHa": "0.24",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": {
+      "CAoSLEFGMVFpcFA2enBuSFFHYWN0WEZ0d0JkZ1ZzaUx0NzNTaEdKTFdMQlFtSncy": {
+        "lat": 6.3385185186025526,
+        "lng": 1.2271112641324695,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipP6zpnHQGactXFtwBdgVsiLt73ShGJLWLBQmJw2=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFA2enBuSFFHYWN0WEZ0d0JkZ1ZzaUx0NzNTaEdKTFdMQlFtSncy"
+      }
+    }
+  },
+  "4599495115": {
+    "id": "0F6E7D7F7C340C8B4C70",
+    "name": "P1S-2A",
+    "coordinates": [
+      {
+        "lng": 1.226758766131344,
+        "lat": 6.338229395117074
+      },
+      {
+        "lng": 1.227517634255544,
+        "lat": 6.338847265357169
+      },
+      {
+        "lng": 1.227195108698003,
+        "lat": 6.339282636964406
+      },
+      {
+        "lng": 1.227131752763644,
+        "lat": 6.339375769931031
+      },
+      {
+        "lng": 1.227044494355025,
+        "lat": 6.339448096745836
+      },
+      {
+        "lng": 1.226947045343845,
+        "lat": 6.339492456873499
+      },
+      {
+        "lng": 1.226848296662912,
+        "lat": 6.339505968105227
+      },
+      {
+        "lng": 1.226750351904089,
+        "lat": 6.339505978480325
+      },
+      {
+        "lng": 1.226656073915713,
+        "lat": 6.339475484863508
+      },
+      {
+        "lng": 1.226575689888978,
+        "lat": 6.339422955059571
+      },
+      {
+        "lng": 1.226501940697654,
+        "lat": 6.339356197455643
+      },
+      {
+        "lng": 1.226131298254847,
+        "lat": 6.338994386339643
+      },
+      {
+        "lng": 1.226758766131344,
+        "lat": 6.338229395117074
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_21",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "12,000",
+    "photos": {
+      "CAoSLEFGMVFpcE02UldtazktNkpkNHh3d1VadHVLbXhNQ1FYeGZlSUhOOXJ4bXlE": {
+        "lat": 6.33944082873889,
+        "lng": 1.2263712818480905,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipM6RWmk9-6Jd4xwwUZtuKmxMCQXxfeIHN9rxmyD=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE02UldtazktNkpkNHh3d1VadHVLbXhNQ1FYeGZlSUhOOXJ4bXlE"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/4d0433f4-a598-4226-b807-16db0cefac1f.JPG?v=1746792772896"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-2A",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "12,000",
+      "areaInHa": "1.2",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "In-active",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4709088623": {
+    "id": "0BCE84A2D1340D0139B7",
+    "name": "P1N-8",
+    "coordinates": [
+      {
+        "lng": 1.228253231446703,
+        "lat": 6.340883784377102
+      },
+      {
+        "lng": 1.228949407759441,
+        "lat": 6.341339397129802
+      },
+      {
+        "lng": 1.228334657461394,
+        "lat": 6.342241153848165
+      },
+      {
+        "lng": 1.227642830091082,
+        "lat": 6.341771843877344
+      },
+      {
+        "lng": 1.228253231446703,
+        "lat": 6.340883784377102
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_35",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "10,900",
+    "photos": {
+      "CAoSLEFGMVFpcE5uZlZybVlEclRBeFhqYksybmxVZXIyY2N6ZnEtZHhHZ1FtaWRL": {
+        "lat": 6.340973047938419,
+        "lng": 1.2285839736974586,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNnfVrmYDrTAxXjbK2nlUer2cczfq-dxGgQmidK=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5uZlZybVlEclRBeFhqYksybmxVZXIyY2N6ZnEtZHhHZ1FtaWRL"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/06aac8ac-5fe0-4e18-a50c-7910d15299ab.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-8",
+      "companyName": "GTC 2",
+      "details": "GTC 2",
+      "activity": "Garmenting",
+      "areaInSqm": "10,900",
+      "areaInHa": "1.09",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "In-active",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4833603239": {
+    "id": "0E90C5F09E340DA86C59",
+    "name": "G-2",
+    "coordinates": [
+      {
+        "lng": 1.216828771610032,
+        "lat": 6.335742698848563
+      },
+      {
+        "lng": 1.218062770639412,
+        "lat": 6.336255671377359
+      },
+      {
+        "lng": 1.21812616445361,
+        "lat": 6.336264084748841
+      },
+      {
+        "lng": 1.218591813319916,
+        "lat": 6.336673168467436
+      },
+      {
+        "lng": 1.21873713265692,
+        "lat": 6.336795220298684
+      },
+      {
+        "lng": 1.219510981426484,
+        "lat": 6.336304897359229
+      },
+      {
+        "lng": 1.220498500189606,
+        "lat": 6.335679925101063
+      },
+      {
+        "lng": 1.220844180588672,
+        "lat": 6.336228408811436
+      },
+      {
+        "lng": 1.220798848604185,
+        "lat": 6.336213227040366
+      },
+      {
+        "lng": 1.220476554687651,
+        "lat": 6.335728640805476
+      },
+      {
+        "lng": 1.218730274954334,
+        "lat": 6.336842650557278
+      },
+      {
+        "lng": 1.218083852885581,
+        "lat": 6.336305598300051
+      },
+      {
+        "lng": 1.216813999898918,
+        "lat": 6.33579073895433
+      },
+      {
+        "lng": 1.216828771610032,
+        "lat": 6.335742698848563
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_61",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff6b7900"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/361bdd72-7019-44d3-be6b-163719aba55f.JPG?v=1746795015728"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "",
+      "details": "G2",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4848869273": {
+    "id": "0A5E0863E5340D723880",
+    "name": "Res Zone 4",
+    "coordinates": [
+      {
+        "lng": 1.218591381697778,
+        "lat": 6.336672927770842
+      },
+      {
+        "lng": 1.218744299859911,
+        "lat": 6.336126712120548
+      },
+      {
+        "lng": 1.219511293740239,
+        "lat": 6.336304723313967
+      },
+      {
+        "lng": 1.218737327675121,
+        "lat": 6.336795399077629
+      },
+      {
+        "lng": 1.218591381697778,
+        "lat": 6.336672927770842
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_48",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "fff9e300"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/f954fb5d-c45e-4fb6-8e20-7585a60c6990.JPG?v=1747326502710"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Res Zone 4",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "0",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Residential Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4891407144": {
+    "id": "044951969B340C87BCAA",
+    "name": "P1S-2",
+    "coordinates": [
+      {
+        "lng": 1.222846290917197,
+        "lat": 6.336388761300828
+      },
+      {
+        "lng": 1.223406158260423,
+        "lat": 6.335550469097159
+      },
+      {
+        "lng": 1.223602460094231,
+        "lat": 6.335681064790208
+      },
+      {
+        "lng": 1.223811251562745,
+        "lat": 6.335813161099846
+      },
+      {
+        "lng": 1.224224403292133,
+        "lat": 6.336064245512292
+      },
+      {
+        "lng": 1.224436768696076,
+        "lat": 6.336198396679885
+      },
+      {
+        "lng": 1.224627443103738,
+        "lat": 6.336347312963838
+      },
+      {
+        "lng": 1.225042010685922,
+        "lat": 6.336612905065708
+      },
+      {
+        "lng": 1.224587617472086,
+        "lat": 6.337235375875372
+      },
+      {
+        "lng": 1.224297560873826,
+        "lat": 6.337050534218151
+      },
+      {
+        "lng": 1.224204284844186,
+        "lat": 6.337018157430428
+      },
+      {
+        "lng": 1.223686526957461,
+        "lat": 6.336917817220336
+      },
+      {
+        "lng": 1.223124612223438,
+        "lat": 6.336562822316687
+      },
+      {
+        "lng": 1.222846290917197,
+        "lat": 6.336388761300828
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_18",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "18,400",
+    "photos": {
+      "CAoSLEFGMVFpcFBMWFpSOTllaUZBaktwUTdNeldfbS1RbTBfNzJSMHNGaFh6ZXlp": {
+        "lat": 6.336933178718142,
+        "lng": 1.2238613198534236,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPLXZR99eiFAjKpQ7MzW_m-Qm0_72R0sFhXzeyi=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBMWFpSOTllaUZBaktwUTdNeldfbS1RbTBfNzJSMHNGaFh6ZXlp"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/d0fa4ec5-005b-4678-8914-294dd5eeb20b.JPG?v=1747324911628"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-2",
+      "companyName": "",
+      "details": "P1S-2",
+      "activity": "",
+      "areaInSqm": "18,400",
+      "areaInHa": "1.84",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "Available",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "4895018643": {
+    "id": "06C34A1B61340C47F2D2",
+    "name": "WH-4",
+    "coordinates": [
+      {
+        "lng": 1.219673498017768,
+        "lat": 6.33299403215817
+      },
+      {
+        "lng": 1.219913699554789,
+        "lat": 6.333028792450362
+      },
+      {
+        "lng": 1.220118007266098,
+        "lat": 6.333106918885236
+      },
+      {
+        "lng": 1.219681540400488,
+        "lat": 6.334867633000648
+      },
+      {
+        "lng": 1.21945881459337,
+        "lat": 6.334801549435342
+      },
+      {
+        "lng": 1.219251688637764,
+        "lat": 6.334762479572849
+      },
+      {
+        "lng": 1.219673498017768,
+        "lat": 6.33299403215817
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_5",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "7000",
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ceb3f536-5b50-4a6a-b090-0f3978dfcecc.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH-4",
+      "companyName": "CMDT",
+      "activity": "Cotton storage",
+      "areaInSqm": "10,000",
+      "areaInHa": "1,00",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Warehouse",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5152945781": {
+    "id": "0F78B603E3340D22593C",
+    "name": "P1N-4",
+    "coordinates": [
+      {
+        "lng": 1.221041982365429,
+        "lat": 6.336322378045147
+      },
+      {
+        "lng": 1.220844192305939,
+        "lat": 6.336228231805547
+      },
+      {
+        "lng": 1.220464354908264,
+        "lat": 6.335625511081324
+      },
+      {
+        "lng": 1.220948391218417,
+        "lat": 6.335781763525032
+      },
+      {
+        "lng": 1.221132604127964,
+        "lat": 6.336148765052283
+      },
+      {
+        "lng": 1.221041982365429,
+        "lat": 6.336322378045147
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_47",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "3500",
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "3500",
+      "areaInHa": "3.5",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5156849391": {
+    "id": "0D14E8D09F376D654948",
+    "name": "Water Retention Basin 6.73 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.230548899181332,
+        "lat": 6.343045914356381
+      },
+      {
+        "lng": 1.230770500361837,
+        "lat": 6.342916973701413
+      },
+      {
+        "lng": 1.231117864242817,
+        "lat": 6.343034245182841
+      },
+      {
+        "lng": 1.231277189322426,
+        "lat": 6.343237695783133
+      },
+      {
+        "lng": 1.231447079876311,
+        "lat": 6.343272000763045
+      },
+      {
+        "lng": 1.231934445259482,
+        "lat": 6.343635340249181
+      },
+      {
+        "lng": 1.232166715436553,
+        "lat": 6.344162043193581
+      },
+      {
+        "lng": 1.232357337775167,
+        "lat": 6.344364249127458
+      },
+      {
+        "lng": 1.232309601678652,
+        "lat": 6.345065160318836
+      },
+      {
+        "lng": 1.231862603121423,
+        "lat": 6.345786029202444
+      },
+      {
+        "lng": 1.230183900409705,
+        "lat": 6.346037482966574
+      },
+      {
+        "lng": 1.230036008385977,
+        "lat": 6.345875372447591
+      },
+      {
+        "lng": 1.229657072976047,
+        "lat": 6.344447332963699
+      },
+      {
+        "lng": 1.229610180034237,
+        "lat": 6.344159750366502
+      },
+      {
+        "lng": 1.230053608230479,
+        "lat": 6.343933304383183
+      },
+      {
+        "lng": 1.229968204860763,
+        "lat": 6.343484290578666
+      },
+      {
+        "lng": 1.230548899181332,
+        "lat": 6.343045914356381
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_FF0CF83C8C377246D1DC",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c042ecf5"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "Water Retention Basin",
+      "areaInSqm": "67,300",
+      "areaInHa": "6.73 ",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied"
+    }
+  },
+  "5179913422": {
+    "id": "005A52C24937599A6718",
+    "name": "P1N4 0.35 Ha",
+    "coordinates": [
+      {
+        "lng": 1.221055846954906,
+        "lat": 6.335878149166919
+      },
+      {
+        "lng": 1.221187100112588,
+        "lat": 6.336108267399049
+      },
+      {
+        "lng": 1.22121875789974,
+        "lat": 6.33617059618861
+      },
+      {
+        "lng": 1.221212414230111,
+        "lat": 6.336223666507921
+      },
+      {
+        "lng": 1.221047931571457,
+        "lat": 6.3364724414826
+      },
+      {
+        "lng": 1.220903804704596,
+        "lat": 6.336376667020599
+      },
+      {
+        "lng": 1.22046823005111,
+        "lat": 6.335702854930132
+      },
+      {
+        "lng": 1.221055846954906,
+        "lat": 6.335878149166919
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_9EB9283D10377246D1D1",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0ab47bc"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N4 0.35 Ha",
+      "areaInSqm": "3,500",
+      "areaInHa": "0,35",
+      "operationalStatus": "",
+      "category": "Commercial Zone",
+      "subCategory": "Available"
+    }
+  },
+  "5214630784": {
+    "id": "0E9FF2D8FF340C413172",
+    "name": "F-1",
+    "coordinates": [
+      {
+        "lng": 1.217798624541457,
+        "lat": 6.333414847544722
+      },
+      {
+        "lng": 1.218363763668313,
+        "lat": 6.333806755256703
+      },
+      {
+        "lng": 1.218174268535588,
+        "lat": 6.334603133300127
+      },
+      {
+        "lng": 1.217626883740577,
+        "lat": 6.334458303015045
+      },
+      {
+        "lng": 1.217536797163199,
+        "lat": 6.334364182235628
+      },
+      {
+        "lng": 1.217704612343551,
+        "lat": 6.333730842632836
+      },
+      {
+        "lng": 1.217798624541457,
+        "lat": 6.333414847544722
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "8,500",
+    "photos": {
+      "CAoSLEFGMVFpcE92X3luektkSUMxeGdYQ21oUnRNYVBwR2luZHZwdnZRUFMxYjh5": {
+        "lat": 6.3342909541480426,
+        "lng": 1.2179837340285826,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOv_ynzKdIC1xgXCmhRtMaPpGindvpvvQPS1b8y=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE92X3luektkSUMxeGdYQ21oUnRNYVBwR2luZHZwdnZRUFMxYjh5"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/536cdba3-32bc-4966-94e2-3c2cf480df75.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/9c2485c9-a317-426b-aae0-9c65f03392a3.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/9f18c621-d222-4429-bf3c-38aa12040a53.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "Single window clearance",
+      "details": "",
+      "activity": "",
+      "areaInSqm": "8,500",
+      "areaInHa": "0.85",
+      "plotStatus": "Operational",
+      "operationalStatus": "Operational",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5251371982": {
+    "id": "0A18AE9FB5340D73F9B6",
+    "name": "Res Amenities",
+    "coordinates": [
+      {
+        "lng": 1.219531983556419,
+        "lat": 6.33586817838331
+      },
+      {
+        "lng": 1.220039058370737,
+        "lat": 6.335971923220839
+      },
+      {
+        "lng": 1.219510697628379,
+        "lat": 6.336305003358584
+      },
+      {
+        "lng": 1.219414250872017,
+        "lat": 6.336281916221449
+      },
+      {
+        "lng": 1.219531983556419,
+        "lat": 6.33586817838331
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_50",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "fff9e300"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/2a52bf5f-27b3-4033-a999-e79427d8d8f5.JPG?v=1747326528619"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Res Amenities",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "0",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Residential Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5262493686": {
+    "id": "0EC113BB9E340D0BA816",
+    "name": "P1N-11",
+    "coordinates": [
+      {
+        "lng": 1.228780672909908,
+        "lat": 6.34507211925713
+      },
+      {
+        "lng": 1.229472844217379,
+        "lat": 6.344143884312784
+      },
+      {
+        "lng": 1.22994866490457,
+        "lat": 6.344227768365791
+      },
+      {
+        "lng": 1.229939804980735,
+        "lat": 6.344333922301194
+      },
+      {
+        "lng": 1.229740336047884,
+        "lat": 6.344669168617447
+      },
+      {
+        "lng": 1.229663287236153,
+        "lat": 6.345029009821448
+      },
+      {
+        "lng": 1.229708997133221,
+        "lat": 6.345259597190455
+      },
+      {
+        "lng": 1.229824790825955,
+        "lat": 6.345410245285596
+      },
+      {
+        "lng": 1.229941248923621,
+        "lat": 6.345601612409109
+      },
+      {
+        "lng": 1.230046412462258,
+        "lat": 6.346031472447704
+      },
+      {
+        "lng": 1.231910815375572,
+        "lat": 6.345805972199722
+      },
+      {
+        "lng": 1.231864751113088,
+        "lat": 6.345881033667053
+      },
+      {
+        "lng": 1.231138151417956,
+        "lat": 6.34755395432649
+      },
+      {
+        "lng": 1.230057028786138,
+        "lat": 6.347999160583862
+      },
+      {
+        "lng": 1.229893245942371,
+        "lat": 6.347906047255512
+      },
+      {
+        "lng": 1.22898788498065,
+        "lat": 6.348116209210296
+      },
+      {
+        "lng": 1.228780672909908,
+        "lat": 6.34507211925713
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_40",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "70,000",
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/4e88a063-e066-4cba-85e7-287f5a1f8fed.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e78307fb-8169-4fe6-94f7-1f0c69392b6e.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e1ba961f-b380-4965-8697-514789615a1c.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ad5cb6da-c40f-4e88-926f-4a8121cdf33b.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-11",
+      "companyName": "DONGACO",
+      "details": "Beverage",
+      "activity": "Consumer Goods (Coca Cola Drinks)",
+      "areaInSqm": " 72,300",
+      "areaInHa": "7.23",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5276199519": {
+    "id": "063430ECAD3759A82C88",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.217082752004548,
+        "lat": 6.334783935296464
+      },
+      {
+        "lng": 1.217102541044675,
+        "lat": 6.334749302932011
+      },
+      {
+        "lng": 1.217131446990152,
+        "lat": 6.334721253412627
+      },
+      {
+        "lng": 1.217169572741068,
+        "lat": 6.334705961316826
+      },
+      {
+        "lng": 1.217218907371769,
+        "lat": 6.334705151768649
+      },
+      {
+        "lng": 1.217479077785582,
+        "lat": 6.334768140906079
+      },
+      {
+        "lng": 1.217364404411425,
+        "lat": 6.334782658526319
+      },
+      {
+        "lng": 1.217270640723591,
+        "lat": 6.334808719793153
+      },
+      {
+        "lng": 1.217178183545458,
+        "lat": 6.334857068432087
+      },
+      {
+        "lng": 1.217088104390882,
+        "lat": 6.334929907470555
+      },
+      {
+        "lng": 1.217020668247413,
+        "lat": 6.335009351012786
+      },
+      {
+        "lng": 1.217082752004548,
+        "lat": 6.334783935296464
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_1DA640E237377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0388e3c"
+      }
+    }
+  },
+  "5280966740": {
+    "id": "003354962D340CA65CFF",
+    "name": "F-16A",
+    "coordinates": [
+      {
+        "lng": 1.223714372736024,
+        "lat": 6.334170229135285
+      },
+      {
+        "lng": 1.223884555571089,
+        "lat": 6.334356822265004
+      },
+      {
+        "lng": 1.223706529423025,
+        "lat": 6.334541386360897
+      },
+      {
+        "lng": 1.223513137831724,
+        "lat": 6.334352095736088
+      },
+      {
+        "lng": 1.223714372736024,
+        "lat": 6.334170229135285
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_26",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "5,400",
+    "details": {
+      "companyName": "Canteen Area",
+      "activity": "",
+      "areaInSqm": "5,400",
+      "areaInHa": "0.54",
+      "plotStatus": "Operational",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": {
+      "CAoSLEFGMVFpcE1Qejl6cU52NGVuNjhad3RLOGRBRWdoQnVYQ3pWcURRbU5GbFNh": {
+        "lat": 6.334299091276235,
+        "lng": 1.2234926340033898,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipMPz9zqNv4en68ZwtK8dAEghBuXCzVqDQmNFlSa=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE1Qejl6cU52NGVuNjhad3RLOGRBRWdoQnVYQ3pWcURRbU5GbFNh"
+      }
+    }
+  },
+  "5309338549": {
+    "id": "0D0B373C67376D39A0F6",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.224823551369265,
+        "lat": 6.338273436139072
+      },
+      {
+        "lng": 1.225648590819304,
+        "lat": 6.339030364005142
+      },
+      {
+        "lng": 1.225779460910488,
+        "lat": 6.339173138223319
+      },
+      {
+        "lng": 1.225145573326025,
+        "lat": 6.339933413435801
+      },
+      {
+        "lng": 1.224132393471531,
+        "lat": 6.33911023445744
+      },
+      {
+        "lng": 1.224823551369265,
+        "lat": 6.338273436139072
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_9EB9283D10377246D1D1",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0ab47bc"
+      }
+    }
+  },
+  "5441391603": {
+    "id": "00731FC41C376D486C54",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.225145328977884,
+        "lat": 6.339933376549371
+      },
+      {
+        "lng": 1.225186545396901,
+        "lat": 6.339966426433223
+      },
+      {
+        "lng": 1.223431234565235,
+        "lat": 6.342091952936817
+      },
+      {
+        "lng": 1.223402255101467,
+        "lat": 6.342062971011907
+      },
+      {
+        "lng": 1.225145328977884,
+        "lat": 6.339933376549371
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "5469839332": {
+    "id": "008B25C06F340DB5450F",
+    "name": "G-7",
+    "coordinates": [
+      {
+        "lng": 1.229711844602721,
+        "lat": 6.343168194005185
+      },
+      {
+        "lng": 1.229682369192908,
+        "lat": 6.343219159943718
+      },
+      {
+        "lng": 1.226343038276323,
+        "lat": 6.340998801580331
+      },
+      {
+        "lng": 1.22640868370014,
+        "lat": 6.340908941406362
+      },
+      {
+        "lng": 1.226817715116597,
+        "lat": 6.34119759683304
+      },
+      {
+        "lng": 1.227022302305587,
+        "lat": 6.34134163026878
+      },
+      {
+        "lng": 1.227228211664571,
+        "lat": 6.341484231240482
+      },
+      {
+        "lng": 1.227640722295864,
+        "lat": 6.341770639167343
+      },
+      {
+        "lng": 1.228053118645773,
+        "lat": 6.342050210347252
+      },
+      {
+        "lng": 1.228879951744861,
+        "lat": 6.342611472626399
+      },
+      {
+        "lng": 1.229087044929023,
+        "lat": 6.342751191033404
+      },
+      {
+        "lng": 1.229189941310038,
+        "lat": 6.342822092071691
+      },
+      {
+        "lng": 1.229294138113184,
+        "lat": 6.342890909440409
+      },
+      {
+        "lng": 1.229711844602721,
+        "lat": 6.343168194005185
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_64",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff6b7900"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "5469840070": {
+    "id": "00DAFCE74E340D754877",
+    "name": "Res Zone 2",
+    "coordinates": [
+      {
+        "lng": 1.219933445515355,
+        "lat": 6.335487589083299
+      },
+      {
+        "lng": 1.220463047905278,
+        "lat": 6.33562409592203
+      },
+      {
+        "lng": 1.220498337445568,
+        "lat": 6.335679722023595
+      },
+      {
+        "lng": 1.220037528648628,
+        "lat": 6.3359717684064
+      },
+      {
+        "lng": 1.219803212428361,
+        "lat": 6.335923476162663
+      },
+      {
+        "lng": 1.219933445515355,
+        "lat": 6.335487589083299
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_52",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "fff9e300"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/6967e893-4ef7-4e8c-b704-b92b5df228c9.JPG?v=1747326565301"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Res Zone 2",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "0",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Residential Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5563266287": {
+    "id": "05FD20E2EC3759BAF7C4",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.2201587247285,
+        "lat": 6.33311601410751
+      },
+      {
+        "lng": 1.220244195081794,
+        "lat": 6.333135838017083
+      },
+      {
+        "lng": 1.219797662027182,
+        "lat": 6.334980730340311
+      },
+      {
+        "lng": 1.219715985371723,
+        "lat": 6.334956577481082
+      },
+      {
+        "lng": 1.2201587247285,
+        "lat": 6.33311601410751
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "5717532935": {
+    "id": "06E030F67B340D7B26C4",
+    "name": "C-6",
+    "coordinates": [
+      {
+        "lng": 1.217687145080035,
+        "lat": 6.335300124214271
+      },
+      {
+        "lng": 1.217809837689847,
+        "lat": 6.334948385398223
+      },
+      {
+        "lng": 1.218498504734458,
+        "lat": 6.335125859754531
+      },
+      {
+        "lng": 1.218368806714953,
+        "lat": 6.335511735279708
+      },
+      {
+        "lng": 1.217687145080035,
+        "lat": 6.335300124214271
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_55",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "1700",
+    "photos": {
+      "CAoSLEFGMVFpcFBXMEJpZ21FYm9LcTlWdzVyN0FWcl9fMnEwUVpMMFBhYmQ2UHBP": {
+        "lat": 6.3349986036335455,
+        "lng": 1.2182742776460864,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPW0BigmEboKq9Vw5r7AVr__2q0QZL0Pabd6PpO=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBXMEJpZ21FYm9LcTlWdzVyN0FWcl9fMnEwUVpMMFBhYmQ2UHBP"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ec4ed004-9ef5-4691-b8be-df3b59a171c9.JPG?v=1747326138355"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "",
+      "details": "gt",
+      "activity": "",
+      "areaInSqm": "1700",
+      "areaInHa": "0.17",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5724203099": {
+    "id": "02C8DA9A9F3759C42DD9",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.221101436903402,
+        "lat": 6.335261412175047
+      },
+      {
+        "lng": 1.221030817410209,
+        "lat": 6.335242618226976
+      },
+      {
+        "lng": 1.221466737266261,
+        "lat": 6.333454807296386
+      },
+      {
+        "lng": 1.221490273922266,
+        "lat": 6.333442206077231
+      },
+      {
+        "lng": 1.221543913230221,
+        "lat": 6.333455097379197
+      },
+      {
+        "lng": 1.221101436903402,
+        "lat": 6.335261412175047
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "5755917314": {
+    "id": "0A47D6DD00340C8F9652",
+    "name": "P1S-1A",
+    "coordinates": [
+      {
+        "lng": 1.226316171595403,
+        "lat": 6.337355269464308
+      },
+      {
+        "lng": 1.227585159701858,
+        "lat": 6.335710306348252
+      },
+      {
+        "lng": 1.227310545983573,
+        "lat": 6.335510153097394
+      },
+      {
+        "lng": 1.228032937253876,
+        "lat": 6.334929536498479
+      },
+      {
+        "lng": 1.228485876546388,
+        "lat": 6.334722262369121
+      },
+      {
+        "lng": 1.229012014244657,
+        "lat": 6.334959683376991
+      },
+      {
+        "lng": 1.22955176688444,
+        "lat": 6.336133455216305
+      },
+      {
+        "lng": 1.228995392554693,
+        "lat": 6.336551453307457
+      },
+      {
+        "lng": 1.228892697663901,
+        "lat": 6.336951213578285
+      },
+      {
+        "lng": 1.227568082712496,
+        "lat": 6.338770664867988
+      },
+      {
+        "lng": 1.226444750099087,
+        "lat": 6.33786405517893
+      },
+      {
+        "lng": 1.226371771076262,
+        "lat": 6.337742681167098
+      },
+      {
+        "lng": 1.226325980362402,
+        "lat": 6.337610444733418
+      },
+      {
+        "lng": 1.226297617529279,
+        "lat": 6.337484291826436
+      },
+      {
+        "lng": 1.226316171595403,
+        "lat": 6.337355269464308
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_22",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "77,900",
+    "photos": {
+      "CAoSLEFGMVFpcE1uejRnb3V3QWhPUXBCdTcyYUZqTEFjU2VCN1RBM3lFc0tQR0s2": {
+        "lat": 6.338172144993088,
+        "lng": 1.2266621259143144,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipMnz4gouwAhOQpBu72aFjLAcSeB7TA3yEsKPGK6=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE1uejRnb3V3QWhPUXBCdTcyYUZqTEFjU2VCN1RBM3lFc0tQR0s2"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/559471da-1017-46f3-b935-43154793b829.JPG?v=1746792474412"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-1A",
+      "companyName": "ATMS",
+      "details": "Textile",
+      "activity": "Textile",
+      "areaInSqm": "77,900",
+      "areaInHa": "7.79",
+      "plotStatus": "Under Development Plot",
+      "operationalStatus": "Yet to Start",
+      "category": "Industrial Plot",
+      "subCategory": "Reserved",
+      "shedSizeInSqm": ""
+    }
+  },
+  "5834464209": {
+    "id": "08BB6246333759A8AE30",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.217322887014505,
+        "lat": 6.334369142495273
+      },
+      {
+        "lng": 1.217385619656166,
+        "lat": 6.334457869415763
+      },
+      {
+        "lng": 1.21744290079334,
+        "lat": 6.334519047761229
+      },
+      {
+        "lng": 1.217542031269228,
+        "lat": 6.334590464804998
+      },
+      {
+        "lng": 1.217286984598744,
+        "lat": 6.334520515784493
+      },
+      {
+        "lng": 1.21725072803903,
+        "lat": 6.334494511476881
+      },
+      {
+        "lng": 1.217232092256952,
+        "lat": 6.334464267103354
+      },
+      {
+        "lng": 1.21722198600074,
+        "lat": 6.334421787960267
+      },
+      {
+        "lng": 1.217269964245797,
+        "lat": 6.334250801115822
+      },
+      {
+        "lng": 1.217322887014505,
+        "lat": 6.334369142495273
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_1DA640E237377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0388e3c"
+      }
+    }
+  },
+  "5966258688": {
+    "id": "03921897F1340D18A939",
+    "name": "P1N-3",
+    "coordinates": [
+      {
+        "lng": 1.22186604006197,
+        "lat": 6.337819364378104
+      },
+      {
+        "lng": 1.222584029761045,
+        "lat": 6.336680475170068
+      },
+      {
+        "lng": 1.222777499213583,
+        "lat": 6.336808587352699
+      },
+      {
+        "lng": 1.223004131618926,
+        "lat": 6.337242318505979
+      },
+      {
+        "lng": 1.2231172563602,
+        "lat": 6.337334852875038
+      },
+      {
+        "lng": 1.223625373111754,
+        "lat": 6.337632934488363
+      },
+      {
+        "lng": 1.223881678576126,
+        "lat": 6.3377798987834
+      },
+      {
+        "lng": 1.224120633014902,
+        "lat": 6.337933069908622
+      },
+      {
+        "lng": 1.224286151984793,
+        "lat": 6.337993884098804
+      },
+      {
+        "lng": 1.224371902916987,
+        "lat": 6.338005688806571
+      },
+      {
+        "lng": 1.224463484339013,
+        "lat": 6.338010846979399
+      },
+      {
+        "lng": 1.224614579016443,
+        "lat": 6.338049636344546
+      },
+      {
+        "lng": 1.224888220890603,
+        "lat": 6.338241955599369
+      },
+      {
+        "lng": 1.223957923786951,
+        "lat": 6.339317825672618
+      },
+      {
+        "lng": 1.222184598030314,
+        "lat": 6.337808844839127
+      },
+      {
+        "lng": 1.222067815186358,
+        "lat": 6.337959293667998
+      },
+      {
+        "lng": 1.221961604456387,
+        "lat": 6.337957414488595
+      },
+      {
+        "lng": 1.22186604006197,
+        "lat": 6.337819364378104
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_43",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "37,000",
+    "photos": {
+      "CAoSLEFGMVFpcE5xXzZUd0VxQktTSHpnTGhJV3k0RHRsM09BRUlzTXZjdG84SUlP": {
+        "lat": 6.337545753517141,
+        "lng": 1.2235771953123729,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNq_6TwEqBKSHzgLhIWy4Dtl3OAEIsMvcto8IIO=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5xXzZUd0VxQktTSHpnTGhJV3k0RHRsM09BRUlzTXZjdG84SUlP"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/b8e94b24-14a6-42c6-b617-15524dab9793.JPG?v=1747321870935"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-3",
+      "companyName": "STAR GARMENTS TOGO",
+      "details": "STAR GARMENTS TOGO",
+      "activity": "Garmenting",
+      "areaInSqm": "37,000",
+      "areaInHa": "3.7",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "17,773"
+    }
+  },
+  "6172310668": {
+    "id": "060CD75BBB340D7CD932",
+    "name": "C-3",
+    "coordinates": [
+      {
+        "lng": 1.217468542107392,
+        "lat": 6.336006071490695
+      },
+      {
+        "lng": 1.21682884050786,
+        "lat": 6.33574233679919
+      },
+      {
+        "lng": 1.216915825714497,
+        "lat": 6.335398751989648
+      },
+      {
+        "lng": 1.217581278073594,
+        "lat": 6.335606762712391
+      },
+      {
+        "lng": 1.217468542107392,
+        "lat": 6.336006071490695
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_56",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "1500",
+    "photos": {
+      "CAoSLEFGMVFpcE5COUs4SE5LYTVTWG5LSWRscnR4Z2NwamF2aHR5eEp0UUUzNmVB": {
+        "lat": 6.335425023427853,
+        "lng": 1.2168744571478234,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNB9K8HNKa5SXnKIdlrtxgcpjavhtyxJtQE36eA=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5COUs4SE5LYTVTWG5LSWRscnR4Z2NwamF2aHR5eEp0UUUzNmVB"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/3c4c5e5f-7297-4ee7-a57a-8732ca0521ef.JPG?v=1746794888345"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "C-3",
+      "companyName": "Commercial area",
+      "details": "C3",
+      "activity": "",
+      "areaInSqm": "1500",
+      "areaInHa": "0.15",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "category": "Commercial Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "6196703145": {
+    "id": "05D63802C2340C49C588",
+    "name": "P1S-1",
+    "coordinates": [
+      {
+        "lng": 1.220116551680706,
+        "lat": 6.334301136233079
+      },
+      {
+        "lng": 1.220311803641165,
+        "lat": 6.334352153768812
+      },
+      {
+        "lng": 1.220400565461679,
+        "lat": 6.333995270327429
+      },
+      {
+        "lng": 1.22066687241313,
+        "lat": 6.334065177632488
+      },
+      {
+        "lng": 1.220716992177029,
+        "lat": 6.333866666945691
+      },
+      {
+        "lng": 1.221262181553233,
+        "lat": 6.333991140701335
+      },
+      {
+        "lng": 1.220952960936241,
+        "lat": 6.335209480666539
+      },
+      {
+        "lng": 1.219955203422751,
+        "lat": 6.334945574888426
+      },
+      {
+        "lng": 1.220116551680706,
+        "lat": 6.334301136233079
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_6",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "15000",
+    "investor": {
+      "logo": "/togo/nutri-source.png",
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e23850c3-cfac-4d55-b640-47616c27b0ee.jpg"
+      ]
+    },
+    "photos": {
+      "CAoSLEFGMVFpcE5DcFNXQVFRT2pLWmEwTE41clFkdUV0OUhCV1NoMkhYejNCNG1D": {
+        "lat": 6.333986939875896,
+        "lng": 1.2204731928080135,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNCpSWAQQOjKZa0LN5rQduEt9HBWSh2HXz3B4mC=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5DcFNXQVFRT2pLWmEwTE41clFkdUV0OUhCV1NoMkhYejNCNG1D"
+      }
+    },
+    "details": {
+      "name": "P1S-1",
+      "companyName": "NUTRISOURCE",
+      "details": "NUTRISOURCE",
+      "activity": "",
+      "areaInSqm": "15000",
+      "areaInHa": "1.5",
+      "plotStatus": "Operational",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "6252284192": {
+    "id": "0BD152B7C93759B5962C",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.218526320101287,
+        "lat": 6.333326645189069
+      },
+      {
+        "lng": 1.21861232677571,
+        "lat": 6.333282708278428
+      },
+      {
+        "lng": 1.218636311740064,
+        "lat": 6.333338652800191
+      },
+      {
+        "lng": 1.21831166655531,
+        "lat": 6.334593195746628
+      },
+      {
+        "lng": 1.218212717614708,
+        "lat": 6.334572113048777
+      },
+      {
+        "lng": 1.218526320101287,
+        "lat": 6.333326645189069
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "6300613301": {
+    "id": "0111327AC53759B6B38C",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.218612425744163,
+        "lat": 6.33328280540774
+      },
+      {
+        "lng": 1.220083112615429,
+        "lat": 6.332524343151164
+      },
+      {
+        "lng": 1.22135311129439,
+        "lat": 6.33245065069672
+      },
+      {
+        "lng": 1.22156117783109,
+        "lat": 6.332474043964398
+      },
+      {
+        "lng": 1.220088032841216,
+        "lat": 6.332584262833738
+      },
+      {
+        "lng": 1.218636014035763,
+        "lat": 6.333338777929784
+      },
+      {
+        "lng": 1.218612425744163,
+        "lat": 6.33328280540774
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "6365905406": {
+    "id": "04837D1D09340C45B451",
+    "name": "WH-5",
+    "coordinates": [
+      {
+        "lng": 1.218706388253736,
+        "lat": 6.333294617849178
+      },
+      {
+        "lng": 1.218931376671593,
+        "lat": 6.333331248591131
+      },
+      {
+        "lng": 1.219155342930551,
+        "lat": 6.333404419365404
+      },
+      {
+        "lng": 1.218831629254227,
+        "lat": 6.334689339939816
+      },
+      {
+        "lng": 1.218553353359679,
+        "lat": 6.334618879644777
+      },
+      {
+        "lng": 1.21826931562079,
+        "lat": 6.334545416123971
+      },
+      {
+        "lng": 1.218590900986947,
+        "lat": 6.333383049925302
+      },
+      {
+        "lng": 1.218706388253736,
+        "lat": 6.333294617849178
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_4",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "10000",
+    "details": {
+      "companyName": "Maersk",
+      "activity": "",
+      "areaInSqm": "10000",
+      "areaInHa": "1",
+      "plotStatus": "Operational",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": {
+      "logo": "/togo/cmdt.png",
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/1101266e-eb70-45cd-a2f4-465b73ec0f2f.jpg"
+      ]
+    },
+    "photos": null
+  },
+  "6459308818": {
+    "id": "0F0F3CD273340CFFDB77",
+    "name": "P1N-6",
+    "coordinates": [
+      {
+        "lng": 1.226408645342043,
+        "lat": 6.340908753159712
+      },
+      {
+        "lng": 1.226688286049193,
+        "lat": 6.340518925818969
+      },
+      {
+        "lng": 1.22675177435031,
+        "lat": 6.340458899950936
+      },
+      {
+        "lng": 1.226829561670855,
+        "lat": 6.34040667928361
+      },
+      {
+        "lng": 1.226914113149893,
+        "lat": 6.340372351966661
+      },
+      {
+        "lng": 1.227002999135365,
+        "lat": 6.340348372199736
+      },
+      {
+        "lng": 1.22709670043988,
+        "lat": 6.340349292146829
+      },
+      {
+        "lng": 1.227185602764982,
+        "lat": 6.340360569699957
+      },
+      {
+        "lng": 1.227273024446696,
+        "lat": 6.340393462892823
+      },
+      {
+        "lng": 1.227352415524707,
+        "lat": 6.340440521908884
+      },
+      {
+        "lng": 1.2274913104851,
+        "lat": 6.340513177525368
+      },
+      {
+        "lng": 1.226955646417658,
+        "lat": 6.341294939619964
+      },
+      {
+        "lng": 1.226408645342043,
+        "lat": 6.340908753159712
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_33",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "7000",
+    "photos": {
+      "CAoSLEFGMVFpcE96RzhrMUFEWk02ZGRmNkdzemJUZVNwOGdkcW1tY2RxLTlTc3hG": {
+        "lat": 6.340621447326229,
+        "lng": 1.226694894788429,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOzG8k1ADZM6ddf6GszbTeSp8gdqmmcdq-9SsxF=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE96RzhrMUFEWk02ZGRmNkdzemJUZVNwOGdkcW1tY2RxLTlTc3hG"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/4e7ea036-8a9c-40f2-a7a4-df0d49a710fc.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e7a645e5-4268-40ef-b53a-4c2266d93cd5.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-6",
+      "companyName": "FHC MEDICA",
+      "details": "Pharmaceutical Company",
+      "activity": "Pharmaceutical Products",
+      "areaInSqm": "7000",
+      "areaInHa": "0.7",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "6659788280": {
+    "id": "04E3F26462376D46FF50",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.225239713319446,
+        "lat": 6.340112660594233
+      },
+      {
+        "lng": 1.225285536456471,
+        "lat": 6.340055040025687
+      },
+      {
+        "lng": 1.22619957006725,
+        "lat": 6.340802877468615
+      },
+      {
+        "lng": 1.226160406164849,
+        "lat": 6.340858656634399
+      },
+      {
+        "lng": 1.225239713319446,
+        "lat": 6.340112660594233
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "6735803565": {
+    "id": "0C348DC7D13759C16F66",
+    "name": "WH 4 Zone 0.64 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.220244148138065,
+        "lat": 6.333136014091231
+      },
+      {
+        "lng": 1.221286246495712,
+        "lat": 6.333381265542803
+      },
+      {
+        "lng": 1.221335986570371,
+        "lat": 6.333430537907104
+      },
+      {
+        "lng": 1.22134440616793,
+        "lat": 6.333504143027572
+      },
+      {
+        "lng": 1.221276681998138,
+        "lat": 6.333793385185812
+      },
+      {
+        "lng": 1.221223542426295,
+        "lat": 6.333851678504375
+      },
+      {
+        "lng": 1.221134525250724,
+        "lat": 6.333852714699012
+      },
+      {
+        "lng": 1.220133121856017,
+        "lat": 6.333593147140275
+      },
+      {
+        "lng": 1.220244148138065,
+        "lat": 6.333136014091231
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/d1596529-10bb-4019-bc2a-a45e56d0a42b.JPG?v=1746794235328"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "BIT & NHC",
+      "details": "WH Zone 4",
+      "areaInSqm": "6400",
+      "areaInHa": "0.64",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "shedSizeInSqm": "4,000"
+    }
+  },
+  "6747288364": {
+    "id": "011D390B58375A0A30C4",
+    "name": "Truck Terminal 10.75 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.22330811264036,
+        "lat": 6.335563120468326
+      },
+      {
+        "lng": 1.223319766811448,
+        "lat": 6.335519172304995
+      },
+      {
+        "lng": 1.223308743583238,
+        "lat": 6.335472777939471
+      },
+      {
+        "lng": 1.223214149598233,
+        "lat": 6.33538589784129
+      },
+      {
+        "lng": 1.223184216468938,
+        "lat": 6.335317080696288
+      },
+      {
+        "lng": 1.223199313194547,
+        "lat": 6.335248556758457
+      },
+      {
+        "lng": 1.223955466300677,
+        "lat": 6.334303300308864
+      },
+      {
+        "lng": 1.223989733913065,
+        "lat": 6.334280439655349
+      },
+      {
+        "lng": 1.224041504019047,
+        "lat": 6.334278528919507
+      },
+      {
+        "lng": 1.224107583669478,
+        "lat": 6.334266000831812
+      },
+      {
+        "lng": 1.224175729593642,
+        "lat": 6.334236395960588
+      },
+      {
+        "lng": 1.224233013408653,
+        "lat": 6.334185773900142
+      },
+      {
+        "lng": 1.224348150549674,
+        "lat": 6.334020267937142
+      },
+      {
+        "lng": 1.224354021612131,
+        "lat": 6.3339177229839
+      },
+      {
+        "lng": 1.224306191178437,
+        "lat": 6.333827180836426
+      },
+      {
+        "lng": 1.224211783770226,
+        "lat": 6.333775287083292
+      },
+      {
+        "lng": 1.224105966652798,
+        "lat": 6.333772966990399
+      },
+      {
+        "lng": 1.22401932990678,
+        "lat": 6.333829717832042
+      },
+      {
+        "lng": 1.223874547360768,
+        "lat": 6.333676638785144
+      },
+      {
+        "lng": 1.22393783269712,
+        "lat": 6.333665437289192
+      },
+      {
+        "lng": 1.223940703578592,
+        "lat": 6.333609807833047
+      },
+      {
+        "lng": 1.224019863907164,
+        "lat": 6.333539907344649
+      },
+      {
+        "lng": 1.224067568016487,
+        "lat": 6.333502010022885
+      },
+      {
+        "lng": 1.224212503477899,
+        "lat": 6.333482039894246
+      },
+      {
+        "lng": 1.224380612345206,
+        "lat": 6.333490085988289
+      },
+      {
+        "lng": 1.224542559983666,
+        "lat": 6.333567711774553
+      },
+      {
+        "lng": 1.224979483713862,
+        "lat": 6.334132262395822
+      },
+      {
+        "lng": 1.226377377129304,
+        "lat": 6.334806015316367
+      },
+      {
+        "lng": 1.227363306549689,
+        "lat": 6.33552737753902
+      },
+      {
+        "lng": 1.227377750642031,
+        "lat": 6.335511895674525
+      },
+      {
+        "lng": 1.227601833696164,
+        "lat": 6.335673870001113
+      },
+      {
+        "lng": 1.226331458610417,
+        "lat": 6.337323478350504
+      },
+      {
+        "lng": 1.226314558437176,
+        "lat": 6.337411851324088
+      },
+      {
+        "lng": 1.226303656013452,
+        "lat": 6.33750049195775
+      },
+      {
+        "lng": 1.226309047751708,
+        "lat": 6.337570110019889
+      },
+      {
+        "lng": 1.226326349307696,
+        "lat": 6.337638236625285
+      },
+      {
+        "lng": 1.226349262396902,
+        "lat": 6.337708281453454
+      },
+      {
+        "lng": 1.226378447734269,
+        "lat": 6.33776240579232
+      },
+      {
+        "lng": 1.226408133860266,
+        "lat": 6.337811497400886
+      },
+      {
+        "lng": 1.226454369801402,
+        "lat": 6.337866587485519
+      },
+      {
+        "lng": 1.227570065836281,
+        "lat": 6.338745602855072
+      },
+      {
+        "lng": 1.227515552923277,
+        "lat": 6.338825823262295
+      },
+      {
+        "lng": 1.226325788601055,
+        "lat": 6.337885944535239
+      },
+      {
+        "lng": 1.226248964413563,
+        "lat": 6.337774323846541
+      },
+      {
+        "lng": 1.226215171868261,
+        "lat": 6.337700047523781
+      },
+      {
+        "lng": 1.226197728547493,
+        "lat": 6.337634630669905
+      },
+      {
+        "lng": 1.226182369118365,
+        "lat": 6.337517207346434
+      },
+      {
+        "lng": 1.226175455354763,
+        "lat": 6.337479856926536
+      },
+      {
+        "lng": 1.226157306185716,
+        "lat": 6.337448504437389
+      },
+      {
+        "lng": 1.225067894725853,
+        "lat": 6.336611038431444
+      },
+      {
+        "lng": 1.223441222154191,
+        "lat": 6.335568751670393
+      },
+      {
+        "lng": 1.223405795437411,
+        "lat": 6.33557461727891
+      },
+      {
+        "lng": 1.223363358914735,
+        "lat": 6.335606034553805
+      },
+      {
+        "lng": 1.222899434480507,
+        "lat": 6.336293998000458
+      },
+      {
+        "lng": 1.222844842215338,
+        "lat": 6.33625819694479
+      },
+      {
+        "lng": 1.22330811264036,
+        "lat": 6.335563120468326
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_9088361DC0377246D1DC",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0cbd4df"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "Truck Terminal",
+      "companyName": "PIA",
+      "details": "Truck Terminal",
+      "activity": "Truck Parking",
+      "areaInSqm": "107500",
+      "areaInHa": "10.75",
+      "operationalStatus": "Operational",
+      "category": "Other Logistics",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "n/a"
+    }
+  },
+  "6948920069": {
+    "id": "0300750CCA3759B994A8",
+    "name": "WH 4 CMDT",
+    "coordinates": [
+      {
+        "lng": 1.219671312936412,
+        "lat": 6.333012344819843
+      },
+      {
+        "lng": 1.220104726237961,
+        "lat": 6.333104863778998
+      },
+      {
+        "lng": 1.219667891403915,
+        "lat": 6.334941846134273
+      },
+      {
+        "lng": 1.219231370325031,
+        "lat": 6.334824292372435
+      },
+      {
+        "lng": 1.219671312936412,
+        "lat": 6.333012344819843
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    }
+  },
+  "7005929236": {
+    "id": "02F6113A083759CD1998",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.221829679545892,
+        "lat": 6.334951610074576
+      },
+      {
+        "lng": 1.221375633837041,
+        "lat": 6.334826156980948
+      },
+      {
+        "lng": 1.221408292403032,
+        "lat": 6.334692165676097
+      },
+      {
+        "lng": 1.22190058196155,
+        "lat": 6.334828540436057
+      },
+      {
+        "lng": 1.221829679545892,
+        "lat": 6.334951610074576
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_66CCDDB597377246D1D4",
+      "lineStyle": {
+        "color": "ff8d6e63",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c08d6e63"
+      }
+    }
+  },
+  "7034746777": {
+    "id": "00E9FFDB2F340C570001",
+    "name": "Utility",
+    "coordinates": [
+      {
+        "lng": 1.220091393499227,
+        "lat": 6.332531217199624
+      },
+      {
+        "lng": 1.220206980646021,
+        "lat": 6.332526975255745
+      },
+      {
+        "lng": 1.220068045840721,
+        "lat": 6.332975580506854
+      },
+      {
+        "lng": 1.219505597993384,
+        "lat": 6.332835129381298
+      },
+      {
+        "lng": 1.220091393499227,
+        "lat": 6.332531217199624
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_10",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7141393296": {
+    "id": "0D24319AC7376D4911C1",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.225779326012455,
+        "lat": 6.339173647548678
+      },
+      {
+        "lng": 1.225814634099349,
+        "lat": 6.339205368204452
+      },
+      {
+        "lng": 1.225186496610366,
+        "lat": 6.339966373739831
+      },
+      {
+        "lng": 1.225145120463338,
+        "lat": 6.339933671588011
+      },
+      {
+        "lng": 1.225779326012455,
+        "lat": 6.339173647548678
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_1DA640E237377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0388e3c"
+      }
+    }
+  },
+  "7286594809": {
+    "id": "0F03B076C3340C5E2040",
+    "name": "WH1-AVC1",
+    "coordinates": [
+      {
+        "lng": 1.223233108465189,
+        "lat": 6.332898133144912
+      },
+      {
+        "lng": 1.223436982462414,
+        "lat": 6.333023328043413
+      },
+      {
+        "lng": 1.223611996896179,
+        "lat": 6.333159385152451
+      },
+      {
+        "lng": 1.223086718826578,
+        "lat": 6.333900428245738
+      },
+      {
+        "lng": 1.222913411194693,
+        "lat": 6.333758496719176
+      },
+      {
+        "lng": 1.222715222190804,
+        "lat": 6.333633193594665
+      },
+      {
+        "lng": 1.223233108465189,
+        "lat": 6.332898133144912
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_13",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "2500",
+    "photos": {
+      "CAoSLEFGMVFpcE41LUJDdG9rU2pzb1JhbVhNRlhtVTY3NVRKb0llNkw4d1R5T1NZ": {
+        "lat": 6.33325927185851,
+        "lng": 1.2227943499586027,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipN5-BCtokSjsoRamXMFXmU675TJoIe6L8wTyOSY=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE41LUJDdG9rU2pzb1JhbVhNRlhtVTY3NVRKb0llNkw4d1R5T1NZ"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/ecfde225-48df-431d-ae85-9bd2c53d7e84.JPG?v=1746794527870"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "WH1-AVC1",
+      "companyName": "CAMEG",
+      "details": "WH1",
+      "activity": "Medical products storage",
+      "areaInSqm": "11 121",
+      "areaInHa": "1.112",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "category": "Warehouse",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "5,000"
+    }
+  },
+  "7289729045": {
+    "id": "05B3A3DBC9340D82BDBF",
+    "name": "C-1",
+    "coordinates": [
+      {
+        "lng": 1.217023874110108,
+        "lat": 6.335101011438339
+      },
+      {
+        "lng": 1.217028370932243,
+        "lat": 6.335092371752808
+      },
+      {
+        "lng": 1.21711130048223,
+        "lat": 6.335010905475344
+      },
+      {
+        "lng": 1.21720811399034,
+        "lat": 6.334937481706272
+      },
+      {
+        "lng": 1.217337139077415,
+        "lat": 6.334885545132274
+      },
+      {
+        "lng": 1.217474677285657,
+        "lat": 6.334868527161747
+      },
+      {
+        "lng": 1.217642156782468,
+        "lat": 6.334900600542996
+      },
+      {
+        "lng": 1.217809719835061,
+        "lat": 6.334948149730832
+      },
+      {
+        "lng": 1.2176871118455,
+        "lat": 6.335300365143685
+      },
+      {
+        "lng": 1.217023874110108,
+        "lat": 6.335101011438339
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_58",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "1700",
+    "photos": {
+      "CAoSLEFGMVFpcE1HSkpLb2w5cTAtZlBQV2U3ZlpGTUhTeU9jdUNKNGRLenhQeU9i": {
+        "lat": 6.334864951158318,
+        "lng": 1.2173408587161554,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipMGJJKol9q0-fPPWe7fZFMHSyOcuCJ4dKzxPyOb=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE1HSkpLb2w5cTAtZlBQV2U3ZlpGTUhTeU9jdUNKNGRLenhQeU9i"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/28635395-53c1-4e4b-b4f7-5c73406ce027.JPG?v=1746794833908"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "Commercial area",
+      "details": "C",
+      "activity": "",
+      "areaInSqm": "1700",
+      "areaInHa": "0.17",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    }
+  },
+  "7332764249": {
+    "id": "0A04D47537340C5C1407",
+    "name": "WH2-AVC2",
+    "coordinates": [
+      {
+        "lng": 1.221190076567531,
+        "lat": 6.332512813306245
+      },
+      {
+        "lng": 1.221910185247876,
+        "lat": 6.332593260284678
+      },
+      {
+        "lng": 1.222265335872486,
+        "lat": 6.332633344455248
+      },
+      {
+        "lng": 1.222618427453759,
+        "lat": 6.332693323564914
+      },
+      {
+        "lng": 1.222566006281556,
+        "lat": 6.33314247053894
+      },
+      {
+        "lng": 1.221852321935315,
+        "lat": 6.333027815446711
+      },
+      {
+        "lng": 1.221141009146964,
+        "lat": 6.332950111442825
+      },
+      {
+        "lng": 1.221190076567531,
+        "lat": 6.332512813306245
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_12",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "5666",
+    "details": {
+      "companyName": "ELLIPSE",
+      "activity": "Electrical Materials Manufacturing",
+      "areaInSqm": "5666",
+      "areaInHa": "0.56",
+      "plotStatus": "Operational",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": {
+      "CAoSLEFGMVFpcE1JOUkzQmJnaUZ0WW5wb2Y3ajR1Sy1RZWZ0X2JtTHZwaEwzRUc3": {
+        "lat": 6.333383490865837,
+        "lng": 1.2214363135479736,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipMI9I3BbgiFtYnpof7j4uK-Qeft_bmLvphL3EG7=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE1JOUkzQmJnaUZ0WW5wb2Y3ajR1Sy1RZWZ0X2JtTHZwaEwzRUc3"
+      }
+    }
+  },
+  "7413506383": {
+    "id": "0854F031C4340DB09653",
+    "name": "G-5",
+    "coordinates": [
+      {
+        "lng": 1.223080192679415,
+        "lat": 6.341987413339988
+      },
+      {
+        "lng": 1.223249690010686,
+        "lat": 6.341868739943791
+      },
+      {
+        "lng": 1.223415121495397,
+        "lat": 6.342025212704675
+      },
+      {
+        "lng": 1.225137720483129,
+        "lat": 6.339959111278255
+      },
+      {
+        "lng": 1.225167879209965,
+        "lat": 6.339982078636649
+      },
+      {
+        "lng": 1.223441629116895,
+        "lat": 6.342044402406594
+      },
+      {
+        "lng": 1.223915464975684,
+        "lat": 6.342556697112329
+      },
+      {
+        "lng": 1.223804441998073,
+        "lat": 6.342677139486357
+      },
+      {
+        "lng": 1.224205543884658,
+        "lat": 6.343144559831504
+      },
+      {
+        "lng": 1.224293849423859,
+        "lat": 6.343469524220046
+      },
+      {
+        "lng": 1.224451438503884,
+        "lat": 6.343668701389732
+      },
+      {
+        "lng": 1.224957563132552,
+        "lat": 6.343751483471319
+      },
+      {
+        "lng": 1.225330871978867,
+        "lat": 6.34408581110342
+      },
+      {
+        "lng": 1.226075461131941,
+        "lat": 6.344271053284701
+      },
+      {
+        "lng": 1.226825687489899,
+        "lat": 6.344496525119659
+      },
+      {
+        "lng": 1.226800208122902,
+        "lat": 6.344631649993895
+      },
+      {
+        "lng": 1.226015550255741,
+        "lat": 6.34446670345884
+      },
+      {
+        "lng": 1.225943805110297,
+        "lat": 6.344450360919351
+      },
+      {
+        "lng": 1.225664171894354,
+        "lat": 6.344383664586715
+      },
+      {
+        "lng": 1.225466772410335,
+        "lat": 6.34433630355375
+      },
+      {
+        "lng": 1.225095911156528,
+        "lat": 6.344143456120319
+      },
+      {
+        "lng": 1.224975332516915,
+        "lat": 6.343935544805792
+      },
+      {
+        "lng": 1.224337831229736,
+        "lat": 6.34387986565282
+      },
+      {
+        "lng": 1.22414452967871,
+        "lat": 6.343140063245828
+      },
+      {
+        "lng": 1.223610241243795,
+        "lat": 6.34256566034209
+      },
+      {
+        "lng": 1.223343154113923,
+        "lat": 6.342279415150856
+      },
+      {
+        "lng": 1.223080192679415,
+        "lat": 6.341987413339988
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_62",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff6b7900"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "7559897356": {
+    "id": "09F864DF65340C3DEB26",
+    "name": "F-13",
+    "coordinates": [
+      {
+        "lng": 1.218228146791545,
+        "lat": 6.333496311070013
+      },
+      {
+        "lng": 1.218513065507345,
+        "lat": 6.333348379280505
+      },
+      {
+        "lng": 1.218363589847755,
+        "lat": 6.333805798069032
+      },
+      {
+        "lng": 1.217733719463565,
+        "lat": 6.333370898302864
+      },
+      {
+        "lng": 1.217767859164991,
+        "lat": 6.333241924933165
+      },
+      {
+        "lng": 1.218228146791545,
+        "lat": 6.333496311070013
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_2",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffaa0000"
+      }
+    },
+    "area": "2,100",
+    "photos": null,
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-13",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "2,100",
+      "areaInHa": "0.21",
+      "plotStatus": "",
+      "operationalStatus": "Operational",
+      "category": "Greens/Water Body",
+      "subCategory": "Reserved",
+      "shedSizeInSqm": ""
+    }
+  },
+  "7697055453": {
+    "id": "0826523DEE375A051330",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.223224285882425,
+        "lat": 6.335588702775098
+      },
+      {
+        "lng": 1.223270939265342,
+        "lat": 6.335621859029787
+      },
+      {
+        "lng": 1.222844534774006,
+        "lat": 6.336259659200162
+      },
+      {
+        "lng": 1.222792299491127,
+        "lat": 6.336223202929254
+      },
+      {
+        "lng": 1.223224285882425,
+        "lat": 6.335588702775098
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_1DA640E237377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0388e3c"
+      }
+    }
+  },
+  "8192879121": {
+    "id": "09E96AA978340DBB4C80",
+    "name": "water retension basin",
+    "coordinates": [
+      {
+        "lng": 1.230091311253003,
+        "lat": 6.343402132030709
+      },
+      {
+        "lng": 1.230381312135072,
+        "lat": 6.343185454268585
+      },
+      {
+        "lng": 1.230701124397964,
+        "lat": 6.342938420417238
+      },
+      {
+        "lng": 1.230772895971128,
+        "lat": 6.342904692345294
+      },
+      {
+        "lng": 1.230853792171327,
+        "lat": 6.342892988965896
+      },
+      {
+        "lng": 1.23100361259965,
+        "lat": 6.342915156026868
+      },
+      {
+        "lng": 1.231383876826517,
+        "lat": 6.343201685997232
+      },
+      {
+        "lng": 1.231689695087153,
+        "lat": 6.343086119153138
+      },
+      {
+        "lng": 1.232048443630185,
+        "lat": 6.343937782370366
+      },
+      {
+        "lng": 1.232613149267556,
+        "lat": 6.344643264788841
+      },
+      {
+        "lng": 1.231864724900955,
+        "lat": 6.345880973947102
+      },
+      {
+        "lng": 1.230005619168975,
+        "lat": 6.346112333120477
+      },
+      {
+        "lng": 1.229872852086447,
+        "lat": 6.345626564452727
+      },
+      {
+        "lng": 1.229668302753895,
+        "lat": 6.345327730442424
+      },
+      {
+        "lng": 1.229611424437358,
+        "lat": 6.345039377019987
+      },
+      {
+        "lng": 1.229683039018004,
+        "lat": 6.344666648233714
+      },
+      {
+        "lng": 1.229872342489342,
+        "lat": 6.344322302921099
+      },
+      {
+        "lng": 1.229891201588944,
+        "lat": 6.344218046863034
+      },
+      {
+        "lng": 1.229599925564344,
+        "lat": 6.344166289660475
+      },
+      {
+        "lng": 1.229802979131784,
+        "lat": 6.343295530819877
+      },
+      {
+        "lng": 1.2300261541376,
+        "lat": 6.343440523500019
+      },
+      {
+        "lng": 1.230091311253003,
+        "lat": 6.343402132030709
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_65",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "67300",
+    "photos": {
+      "CAoSLEFGMVFpcE96M1l6RFZuWURxUWk0UXNfczAtUU0wSWpXczF3Z1d6Z2wtY1Bx": {
+        "lat": 6.3430212536888275,
+        "lng": 1.231434067899576,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOz3YzDVnYDqQi4Qs_s0-QM0IjWs1wgWzgl-cPq=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE96M1l6RFZuWURxUWk0UXNfczAtUU0wSWpXczF3Z1d6Z2wtY1Bx"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/water retension basin/1.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/water retension basin/2.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/PIA+SITE+PICTURES/water retension basin/3.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Water Retention Basin",
+      "companyName": "Water Retention Basin",
+      "details": "QABC",
+      "activity": "QABC",
+      "areaInSqm": "67300",
+      "areaInHa": "6.73",
+      "plotStatus": "",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "345678"
+    }
+  },
+  "8213392219": {
+    "id": "098EA9759737599F9903",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.221480219752409,
+        "lat": 6.336058131050269
+      },
+      {
+        "lng": 1.221590751163313,
+        "lat": 6.336191908541271
+      },
+      {
+        "lng": 1.221793541602014,
+        "lat": 6.336398650240237
+      },
+      {
+        "lng": 1.222040220919307,
+        "lat": 6.33654533599104
+      },
+      {
+        "lng": 1.221754159665143,
+        "lat": 6.336398691105431
+      },
+      {
+        "lng": 1.221443677954761,
+        "lat": 6.336195006959031
+      },
+      {
+        "lng": 1.221315342484171,
+        "lat": 6.336064184195402
+      },
+      {
+        "lng": 1.221217768337868,
+        "lat": 6.335937940055884
+      },
+      {
+        "lng": 1.221480219752409,
+        "lat": 6.336058131050269
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_1DA640E237377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0388e3c"
+      }
+    }
+  },
+  "8286179477": {
+    "id": "02941CBC61340D020AA2",
+    "name": "P1N-9",
+    "coordinates": [
+      {
+        "lng": 1.228949412957663,
+        "lat": 6.341339457811231
+      },
+      {
+        "lng": 1.22967969556363,
+        "lat": 6.341936886144958
+      },
+      {
+        "lng": 1.229189419581378,
+        "lat": 6.342821793788791
+      },
+      {
+        "lng": 1.228334662957857,
+        "lat": 6.342241125488596
+      },
+      {
+        "lng": 1.228949412957663,
+        "lat": 6.341339457811231
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_36",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "10,700",
+    "photos": {
+      "CAoSLEFGMVFpcFBsRUg3eXJpWWFta2NpMmlVM29ZR0l1RnFhSHdvOFhRRW9zSTZK": {
+        "lat": 6.341513326274011,
+        "lng": 1.2293539585447735,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPlEH7yriYamkci2iU3oYGIuFqaHwo8XQEosI6J=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBsRUg3eXJpWWFta2NpMmlVM29ZR0l1RnFhSHdvOFhRRW9zSTZK"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/fd69a434-3fa6-4a18-9b92-0f55d54bf432.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-9",
+      "companyName": "ADETIVO",
+      "details": "P1N-9",
+      "activity": "Textile & Garmenting",
+      "areaInSqm": "10,700",
+      "areaInHa": "1.07",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Yet to Start",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "5600"
+    }
+  },
+  "8474794818": {
+    "id": "0339E91754340CF6C1D8",
+    "name": "P1S-4A",
+    "coordinates": [
+      {
+        "lng": 1.22827381551929,
+        "lat": 6.338405809291291
+      },
+      {
+        "lng": 1.228487023783953,
+        "lat": 6.33800307997863
+      },
+      {
+        "lng": 1.228245050950103,
+        "lat": 6.337846902159086
+      },
+      {
+        "lng": 1.228892692934604,
+        "lat": 6.336951937908884
+      },
+      {
+        "lng": 1.230511644281467,
+        "lat": 6.337874802190493
+      },
+      {
+        "lng": 1.230570446682375,
+        "lat": 6.338305166513232
+      },
+      {
+        "lng": 1.230018120101743,
+        "lat": 6.339369447707584
+      },
+      {
+        "lng": 1.22827381551929,
+        "lat": 6.338405809291291
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_28",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "41,000",
+    "photos": {
+      "CAoSLEFGMVFpcE5Dd18tVVZYZkFwUG9oNlhqZFRMck9QcXoxZFhVRWR6UU9OT1RH": {
+        "lat": 6.338344945584249,
+        "lng": 1.2282771052339891,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipNCw_-UVXfApPoh6XjdTLrOPqz1dXUEdzQONOTG=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE5Dd18tVVZYZkFwUG9oNlhqZFRMck9QcXoxZFhVRWR6UU9OT1RH"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/843bf112-f73c-4404-9585-fbc10435b22c.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/f9d80c32-9cc5-4ca5-abd6-cb47adf0c078.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/f1d0dd52-9a58-4f13-846c-5b09c0319789.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/c1aa67a4-51c8-427f-9a98-59b362d6aa7d.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-4A",
+      "companyName": "ADETIVO",
+      "details": "P1S-4A",
+      "activity": "Textiles & Garmenting",
+      "areaInSqm": "42,000",
+      "areaInHa": "4.2",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Yet to Start",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": "15700"
+    }
+  },
+  "8530329396": {
+    "id": "082BD1378D376D4E2AB7",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.22639081753777,
+        "lat": 6.340930311106878
+      },
+      {
+        "lng": 1.229697053816805,
+        "lat": 6.343201583155097
+      },
+      {
+        "lng": 1.229675115829998,
+        "lat": 6.343262744942566
+      },
+      {
+        "lng": 1.226347875511016,
+        "lat": 6.340988791824859
+      },
+      {
+        "lng": 1.22639081753777,
+        "lat": 6.340930311106878
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "8607241789": {
+    "id": "0C28AE365B340D008BB5",
+    "name": "P1N-7",
+    "coordinates": [
+      {
+        "lng": 1.227491361444677,
+        "lat": 6.340513176072509
+      },
+      {
+        "lng": 1.228253172178473,
+        "lat": 6.340883879472556
+      },
+      {
+        "lng": 1.227642882925399,
+        "lat": 6.341771667887413
+      },
+      {
+        "lng": 1.226955055056458,
+        "lat": 6.341295128109953
+      },
+      {
+        "lng": 1.227491361444677,
+        "lat": 6.340513176072509
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_34",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "10,100",
+    "photos": {
+      "CAoSLEFGMVFpcE04Q3hKVmUwc0dFMXZYMm5Ka2NZQ011d0VFMlg2NjB1RVpqVF9o": {
+        "lat": 6.340621474177764,
+        "lng": 1.22791405620676,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipM8CxJVe0sGE1vX2nJkcYCMuwEE2X660uEZjT_h=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE04Q3hKVmUwc0dFMXZYMm5Ka2NZQ011d0VFMlg2NjB1RVpqVF9o"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/58ff93ef-4f01-4b69-8e69-bc2bcdc6e328.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1N-7",
+      "companyName": "GTC 1",
+      "details": "Garmenting",
+      "activity": "Garmenting",
+      "areaInSqm": "10,100",
+      "areaInHa": "1.01",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "In-active",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "8621019037": {
+    "id": "0647B5B1A5340C8A47EC",
+    "name": "P1S-2A/1",
+    "coordinates": [
+      {
+        "lng": 1.226216226390111,
+        "lat": 6.337693297888675
+      },
+      {
+        "lng": 1.226264866220295,
+        "lat": 6.337789502772438
+      },
+      {
+        "lng": 1.226315994515892,
+        "lat": 6.337885612141366
+      },
+      {
+        "lng": 1.226758290707324,
+        "lat": 6.338229343047145
+      },
+      {
+        "lng": 1.226131515429605,
+        "lat": 6.338994171635417
+      },
+      {
+        "lng": 1.225646155911528,
+        "lat": 6.338451793563942
+      },
+      {
+        "lng": 1.226216226390111,
+        "lat": 6.337693297888675
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_20",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "8,000",
+    "photos": {
+      "CAoSLEFGMVFpcE45WXQ3U0JSdWhJdGxpVGkta1ZzclhhOE5Tck1HaHh3QXVRMUN6": {
+        "lat": 6.338881946596191,
+        "lng": 1.2258289006179357,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipN9Yt7SBRuhItliTi-kVsrXa8NSrMGhxwAuQ1Cz=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE45WXQ3U0JSdWhJdGxpVGkta1ZzclhhOE5Tck1HaHh3QXVRMUN6"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/f9155932-c882-4b8b-9aee-520fb42c841b.JPG?v=1747324707167"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-2A",
+      "companyName": "ODIL",
+      "details": "P1S-2A",
+      "activity": "",
+      "areaInSqm": "5,000",
+      "areaInHa": "0.5",
+      "plotStatus": "",
+      "operationalStatus": "Yet to Start",
+      "category": "Industrial Plot",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "8649393391": {
+    "id": "06A2F24EFA340DEBFF17",
+    "name": "F-2",
+    "coordinates": [
+      {
+        "lng": 1.222501987035112,
+        "lat": 6.335203265783903
+      },
+      {
+        "lng": 1.222286909992496,
+        "lat": 6.335515467983128
+      },
+      {
+        "lng": 1.222179371471188,
+        "lat": 6.335671569082741
+      },
+      {
+        "lng": 1.222115887683042,
+        "lat": 6.335721160662693
+      },
+      {
+        "lng": 1.222039220367546,
+        "lat": 6.335750481949714
+      },
+      {
+        "lng": 1.221952236268422,
+        "lat": 6.335759723309772
+      },
+      {
+        "lng": 1.221868317998229,
+        "lat": 6.335745312330526
+      },
+      {
+        "lng": 1.221719493082758,
+        "lat": 6.335687796493507
+      },
+      {
+        "lng": 1.221467608163656,
+        "lat": 6.335586562790462
+      },
+      {
+        "lng": 1.221488989000596,
+        "lat": 6.335540644178341
+      },
+      {
+        "lng": 1.221842209872648,
+        "lat": 6.335077356065974
+      },
+      {
+        "lng": 1.221975079965096,
+        "lat": 6.334860558585895
+      },
+      {
+        "lng": 1.222501987035112,
+        "lat": 6.335203265783903
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_74",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "10,000",
+    "photos": {
+      "CAoSLEFGMVFpcFBmR09XOGRLZ3c4aTd0WTB2eDU5TS1sNjRWMTFQaWsxTFFYdFli": {
+        "lat": 6.335532889795269,
+        "lng": 1.222489599727817,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipPfGOW8dKgw8i7tY0vx59M-l64V11Pik1LQXtYb=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFBmR09XOGRLZ3c4aTd0WTB2eDU5TS1sNjRWMTFQaWsxTFFYdFli"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/2653839d-c9b9-41f9-b191-f1a2ebf36443.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/2f9a7a40-fa41-4b97-9cc2-33445188ca4e.jpg",
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/80c57e3d-ef31-4b93-bcd4-3fc2cffb2aa3.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-2",
+      "companyName": "",
+      "details": "F-2",
+      "activity": "",
+      "areaInSqm": "10,000",
+      "areaInHa": "1.0",
+      "plotStatus": "Occupied",
+      "operationalStatus": "",
+      "category": "Commercial Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "8684398448": {
+    "id": "0DBDC6EC10376D62DAC6",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.230054808646126,
+        "lat": 6.343431264609839
+      },
+      {
+        "lng": 1.229991098747829,
+        "lat": 6.343471982924171
+      },
+      {
+        "lng": 1.229802326264364,
+        "lat": 6.343348230126
+      },
+      {
+        "lng": 1.229820998283095,
+        "lat": 6.34327729599452
+      },
+      {
+        "lng": 1.230054808646126,
+        "lat": 6.343431264609839
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_7B10A3C7F5377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c066bb6a"
+      }
+    }
+  },
+  "8730796497": {
+    "id": "02D19F14B9340C82CCFF",
+    "name": "F-16",
+    "coordinates": [
+      {
+        "lng": 1.223394428384872,
+        "lat": 6.334459049900881
+      },
+      {
+        "lng": 1.22362718271714,
+        "lat": 6.334693280911745
+      },
+      {
+        "lng": 1.223188610206452,
+        "lat": 6.335254487680374
+      },
+      {
+        "lng": 1.223186483910632,
+        "lat": 6.335340605868039
+      },
+      {
+        "lng": 1.223214462464706,
+        "lat": 6.335410881240178
+      },
+      {
+        "lng": 1.223321039064571,
+        "lat": 6.335505548427329
+      },
+      {
+        "lng": 1.223286477614809,
+        "lat": 6.335610427109263
+      },
+      {
+        "lng": 1.223183161253283,
+        "lat": 6.335755550815015
+      },
+      {
+        "lng": 1.222653218314791,
+        "lat": 6.335373098017871
+      },
+      {
+        "lng": 1.22285057545592,
+        "lat": 6.335068416626604
+      },
+      {
+        "lng": 1.223147280045818,
+        "lat": 6.334717325888672
+      },
+      {
+        "lng": 1.223394428384872,
+        "lat": 6.334459049900881
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_16",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "5,400",
+    "photos": {
+      "CAoSLEFGMVFpcE85T0ZNYU5qWDZOVEhFTjRqd3VmdVFFOXBlZ0hWeHFYMkwyV0t4": {
+        "lat": 6.3350708156157785,
+        "lng": 1.2228157277686442,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipO9OFMaNjX6NTHEN4jwufuQE9pegHVxqX2L2WKx=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE85T0ZNYU5qWDZOVEhFTjRqd3VmdVFFOXBlZ0hWeHFYMkwyV0t4"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/e16f417e-78f1-4d41-8539-7c8eb6ad6891.JPG?v=1746793139275"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-16",
+      "companyName": "",
+      "details": "F-16",
+      "activity": "",
+      "areaInSqm": "5,400",
+      "areaInHa": "0.54",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "8732857342": {
+    "id": "0584E007E33759D9462C",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.222532040293414,
+        "lat": 6.333525697036603
+      },
+      {
+        "lng": 1.22255879438,
+        "lat": 6.333541833646839
+      },
+      {
+        "lng": 1.222523690667623,
+        "lat": 6.333608188982417
+      },
+      {
+        "lng": 1.222457073643086,
+        "lat": 6.333565590355457
+      },
+      {
+        "lng": 1.222767962926743,
+        "lat": 6.333115106180518
+      },
+      {
+        "lng": 1.222775395694864,
+        "lat": 6.333035221058283
+      },
+      {
+        "lng": 1.222759467579817,
+        "lat": 6.332956508698475
+      },
+      {
+        "lng": 1.222918441182459,
+        "lat": 6.332747880337743
+      },
+      {
+        "lng": 1.223039917493589,
+        "lat": 6.332801406261708
+      },
+      {
+        "lng": 1.222532040293414,
+        "lat": 6.333525697036603
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": null,
+      "areaInSqm": "0",
+      "category": "",
+      "subCategory": ""
+    }
+  },
+  "8787020937": {
+    "id": "0A9E1B2DED376D4543FC",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.225135619633815,
+        "lat": 6.340028223825211
+      },
+      {
+        "lng": 1.226160813628372,
+        "lat": 6.340858633740165
+      },
+      {
+        "lng": 1.225136872904082,
+        "lat": 6.342312123137438
+      },
+      {
+        "lng": 1.225052371621731,
+        "lat": 6.342360222713564
+      },
+      {
+        "lng": 1.224966876195792,
+        "lat": 6.342364746362803
+      },
+      {
+        "lng": 1.224869027591513,
+        "lat": 6.34232806946556
+      },
+      {
+        "lng": 1.223895712653367,
+        "lat": 6.341522303122511
+      },
+      {
+        "lng": 1.225135619633815,
+        "lat": 6.340028223825211
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_129A0D09D41377246D1D4",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0bdbdbd"
+      }
+    }
+  },
+  "8849441119": {
+    "id": "0D5869C052376D5B2948",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.223430449762533,
+        "lat": 6.342092391410804
+      },
+      {
+        "lng": 1.223899432678694,
+        "lat": 6.341524979748762
+      },
+      {
+        "lng": 1.224869097043098,
+        "lat": 6.342328097465845
+      },
+      {
+        "lng": 1.224967125561041,
+        "lat": 6.342364628317707
+      },
+      {
+        "lng": 1.225052547535534,
+        "lat": 6.342360177733498
+      },
+      {
+        "lng": 1.225137256932891,
+        "lat": 6.342312121161569
+      },
+      {
+        "lng": 1.226161020182945,
+        "lat": 6.340857798770975
+      },
+      {
+        "lng": 1.22631154174504,
+        "lat": 6.340965250517676
+      },
+      {
+        "lng": 1.226119288899377,
+        "lat": 6.341377780821283
+      },
+      {
+        "lng": 1.225911063322296,
+        "lat": 6.341688583065801
+      },
+      {
+        "lng": 1.225766065886738,
+        "lat": 6.341901541538652
+      },
+      {
+        "lng": 1.225617705715369,
+        "lat": 6.34211573386925
+      },
+      {
+        "lng": 1.225490428416749,
+        "lat": 6.342274400817988
+      },
+      {
+        "lng": 1.225399215005984,
+        "lat": 6.342417475692297
+      },
+      {
+        "lng": 1.225352063605121,
+        "lat": 6.342513038410309
+      },
+      {
+        "lng": 1.22535094113926,
+        "lat": 6.342623918905159
+      },
+      {
+        "lng": 1.225388160751473,
+        "lat": 6.342717914817689
+      },
+      {
+        "lng": 1.225490323843479,
+        "lat": 6.342820505410491
+      },
+      {
+        "lng": 1.225853786090538,
+        "lat": 6.34313779763089
+      },
+      {
+        "lng": 1.227297410681587,
+        "lat": 6.344118388060887
+      },
+      {
+        "lng": 1.228760163573999,
+        "lat": 6.345078733136656
+      },
+      {
+        "lng": 1.227311046150241,
+        "lat": 6.344691018476659
+      },
+      {
+        "lng": 1.22676973594632,
+        "lat": 6.344601763995784
+      },
+      {
+        "lng": 1.226802524880468,
+        "lat": 6.344463767151542
+      },
+      {
+        "lng": 1.226377905340299,
+        "lat": 6.344341875314067
+      },
+      {
+        "lng": 1.225703177459532,
+        "lat": 6.344170492700004
+      },
+      {
+        "lng": 1.22548577852128,
+        "lat": 6.344093153287329
+      },
+      {
+        "lng": 1.224736662277464,
+        "lat": 6.343646292632365
+      },
+      {
+        "lng": 1.224654148873194,
+        "lat": 6.343739627644759
+      },
+      {
+        "lng": 1.224384953523603,
+        "lat": 6.343617434610166
+      },
+      {
+        "lng": 1.224197664949254,
+        "lat": 6.343114102249141
+      },
+      {
+        "lng": 1.223828573332524,
+        "lat": 6.342684336062242
+      },
+      {
+        "lng": 1.223926091369789,
+        "lat": 6.342587542576391
+      },
+      {
+        "lng": 1.223430449762533,
+        "lat": 6.342092391410804
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_129A0D09D41377246D1D4",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0bdbdbd"
+      }
+    }
+  },
+  "8889284180": {
+    "id": "04A0403B8F3759DC698E",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.222707253372199,
+        "lat": 6.333630241439881
+      },
+      {
+        "lng": 1.222532316758704,
+        "lat": 6.333526231199603
+      },
+      {
+        "lng": 1.223040287846557,
+        "lat": 6.332800910601883
+      },
+      {
+        "lng": 1.223230535055264,
+        "lat": 6.332898385721035
+      },
+      {
+        "lng": 1.222707253372199,
+        "lat": 6.333630241439881
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_979398504B377246D1D4",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c08d6e63"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": null,
+      "areaInSqm": "0",
+      "category": "",
+      "subCategory": ""
+    }
+  },
+  "8923436284": {
+    "id": "02089C6D2D3759F6A32C",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.219588113650871,
+        "lat": 6.332844816235527
+      },
+      {
+        "lng": 1.22018632704725,
+        "lat": 6.332986560583558
+      },
+      {
+        "lng": 1.220175138397284,
+        "lat": 6.333031028553683
+      },
+      {
+        "lng": 1.219681145667961,
+        "lat": 6.332918501096922
+      },
+      {
+        "lng": 1.21959463493998,
+        "lat": 6.332918884546221
+      },
+      {
+        "lng": 1.219525491301645,
+        "lat": 6.332959726582235
+      },
+      {
+        "lng": 1.219469341256392,
+        "lat": 6.333024617574587
+      },
+      {
+        "lng": 1.219435975970777,
+        "lat": 6.333102052947403
+      },
+      {
+        "lng": 1.219349283955431,
+        "lat": 6.333445938553221
+      },
+      {
+        "lng": 1.218725138618577,
+        "lat": 6.333292659603811
+      },
+      {
+        "lng": 1.219588113650871,
+        "lat": 6.332844816235527
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    }
+  },
+  "8988857212": {
+    "id": "09446FE1BB340D7A7017",
+    "name": "C-5",
+    "coordinates": [
+      {
+        "lng": 1.21758279749892,
+        "lat": 6.335606538710405
+      },
+      {
+        "lng": 1.217686929737432,
+        "lat": 6.335300084696823
+      },
+      {
+        "lng": 1.218370562456166,
+        "lat": 6.335511709033475
+      },
+      {
+        "lng": 1.218253039026238,
+        "lat": 6.335856786655452
+      },
+      {
+        "lng": 1.21758279749892,
+        "lat": 6.335606538710405
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_54",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "1700",
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/53cf4459-7767-4399-a38e-3cb49150e70b.JPG?v=1746794944954"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "C-5",
+      "companyName": "Commercial area",
+      "details": "C6",
+      "activity": "Commercial area",
+      "areaInSqm": "10,400",
+      "areaInHa": "1.04",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "category": "Commercial Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "9031959751": {
+    "id": "0D9B34870B376D50A92E",
+    "name": "Inland Container yard & Container Freight Station 20.27 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.22967444707059,
+        "lat": 6.343264121243242
+      },
+      {
+        "lng": 1.229484954363085,
+        "lat": 6.344126109042662
+      },
+      {
+        "lng": 1.228759838054128,
+        "lat": 6.345078502625213
+      },
+      {
+        "lng": 1.227606903534753,
+        "lat": 6.344326888648403
+      },
+      {
+        "lng": 1.225853522877547,
+        "lat": 6.343137298021142
+      },
+      {
+        "lng": 1.225490457111695,
+        "lat": 6.342820588439284
+      },
+      {
+        "lng": 1.22538816519338,
+        "lat": 6.342717855562727
+      },
+      {
+        "lng": 1.225350981097837,
+        "lat": 6.342624056555684
+      },
+      {
+        "lng": 1.225352148480987,
+        "lat": 6.342512708873285
+      },
+      {
+        "lng": 1.225399216332164,
+        "lat": 6.342417501198984
+      },
+      {
+        "lng": 1.225490156873901,
+        "lat": 6.342274432933804
+      },
+      {
+        "lng": 1.225617452855996,
+        "lat": 6.342114823616546
+      },
+      {
+        "lng": 1.225759952836352,
+        "lat": 6.34191010918218
+      },
+      {
+        "lng": 1.225916224255437,
+        "lat": 6.341680426290848
+      },
+      {
+        "lng": 1.22600407656938,
+        "lat": 6.341551643014279
+      },
+      {
+        "lng": 1.226119226542037,
+        "lat": 6.341377940391326
+      },
+      {
+        "lng": 1.226311475297133,
+        "lat": 6.340964509566122
+      },
+      {
+        "lng": 1.22967444707059,
+        "lat": 6.343264121243242
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_129A0D09D41377246D1D4",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0bdbdbd"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "Inland Container Yard & Container Freight Station",
+      "areaInSqm": "202700",
+      "areaInHa": "20.27",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied"
+    }
+  },
+  "9119601521": {
+    "id": "0A26C62814375952968C",
+    "name": "Residential Amenities",
+    "coordinates": [
+      {
+        "lng": 1.219313003966338,
+        "lat": 6.335954655195207
+      },
+      {
+        "lng": 1.219834501566501,
+        "lat": 6.336108937922504
+      },
+      {
+        "lng": 1.219369758835023,
+        "lat": 6.336422383742886
+      },
+      {
+        "lng": 1.219180645448712,
+        "lat": 6.336366937468346
+      },
+      {
+        "lng": 1.219313003966338,
+        "lat": 6.335954655195207
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3B5745BDC8377246D1D1",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0ffee58"
+      }
+    }
+  },
+  "9216832878": {
+    "id": "05C09780933759D67E78",
+    "name": "WH 2 AVC 2",
+    "coordinates": [
+      {
+        "lng": 1.221104407151989,
+        "lat": 6.33251265783643
+      },
+      {
+        "lng": 1.222617724199084,
+        "lat": 6.33267494305815
+      },
+      {
+        "lng": 1.22256266094299,
+        "lat": 6.333144622340755
+      },
+      {
+        "lng": 1.22105685140445,
+        "lat": 6.332958203945901
+      },
+      {
+        "lng": 1.221104407151989,
+        "lat": 6.33251265783643
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/494daf5a-551d-48ce-9f11-e90f1784ea78.JPG?v=1746719149187"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "Nutrisource/Ellipse/WHA",
+      "details": "Storage",
+      "activity": "Storage",
+      "areaInSqm": "15,752",
+      "areaInHa": "1.57",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "shedSizeInSqm": "8,000"
+    }
+  },
+  "9326604737": {
+    "id": "094D10BFF5340D923D5F",
+    "name": "Residential Zone",
+    "coordinates": [
+      {
+        "lng": 1.218125947073816,
+        "lat": 6.33626396890152
+      },
+      {
+        "lng": 1.218499730661158,
+        "lat": 6.33512888818176
+      },
+      {
+        "lng": 1.219182143866322,
+        "lat": 6.335304632230613
+      },
+      {
+        "lng": 1.219067450407512,
+        "lat": 6.335730946487979
+      },
+      {
+        "lng": 1.218934488358021,
+        "lat": 6.336171540489103
+      },
+      {
+        "lng": 1.218746083102384,
+        "lat": 6.336124594326195
+      },
+      {
+        "lng": 1.218591858186446,
+        "lat": 6.336673196256375
+      },
+      {
+        "lng": 1.218125947073816,
+        "lat": 6.33626396890152
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_59",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "fff9e300"
+      }
+    },
+    "area": null,
+    "photos": {
+      "CAoSLEFGMVFpcFAtVHd3MDYzU3c2OFItTU9sbkgzZDVXMDJGUkh3bkNEZ3VhaFNU": {
+        "lat": 6.335095903151174,
+        "lng": 1.2188267312882326,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipP-Tww063Sw68R-MOlnH3d5W02FRHwnCDguahST=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcFAtVHd3MDYzU3c2OFItTU9sbkgzZDVXMDJGUkh3bkNEZ3VhaFNU"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/6a6e4a7a-6928-40e3-927d-9602b807e3e9.JPG?v=1747326309992"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Residential Zone",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "8300",
+      "areaInHa": "0.83",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Residential Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "9333948736": {
+    "id": "0A79455C46340C86691C",
+    "name": "F-4",
+    "coordinates": [
+      {
+        "lng": 1.222653563148293,
+        "lat": 6.335378313138837
+      },
+      {
+        "lng": 1.223183715443896,
+        "lat": 6.335754564360474
+      },
+      {
+        "lng": 1.22277601645199,
+        "lat": 6.336365324778631
+      },
+      {
+        "lng": 1.222558050947624,
+        "lat": 6.336220948723138
+      },
+      {
+        "lng": 1.222444868017256,
+        "lat": 6.33612343681242
+      },
+      {
+        "lng": 1.222374996519768,
+        "lat": 6.335994843422183
+      },
+      {
+        "lng": 1.222382152992123,
+        "lat": 6.335819724294818
+      },
+      {
+        "lng": 1.222466588341855,
+        "lat": 6.335646876825339
+      },
+      {
+        "lng": 1.222653563148293,
+        "lat": 6.335378313138837
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_17",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ffff3200"
+      }
+    },
+    "area": "3,800",
+    "photos": {
+      "CAoSLEFGMVFpcE9LTklab3g0cm1WMnhLZDhxQ0U5Ukp3dmhrYnNwUDNEaC1teHJW": {
+        "lat": 6.335912804137825,
+        "lng": 1.2224565032826868,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipOKNIZox4rmV2xKd8qCE9RJwvhkbspP3Dh-mxrV=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE9LTklab3g0cm1WMnhLZDhxQ0U5Ukp3dmhrYnNwUDNEaC1teHJW"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/fe7c8e95-48f4-4056-a9e3-dc843fdbe7af.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "F-4",
+      "companyName": "Fire Station/Police Station",
+      "details": "Fire Station/Police Station",
+      "activity": "Emergency and Safety",
+      "areaInSqm": "3,800",
+      "areaInHa": "0.38",
+      "plotStatus": "Operational",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied",
+      "shedSizeInSqm": ""
+    }
+  },
+  "9412559102": {
+    "id": "06664DD1B7340D74E414",
+    "name": "Res Zone 1",
+    "coordinates": [
+      {
+        "lng": 1.219058253850556,
+        "lat": 6.335759600012326
+      },
+      {
+        "lng": 1.219185326195442,
+        "lat": 6.33529981666821
+      },
+      {
+        "lng": 1.219933409809597,
+        "lat": 6.335487621838334
+      },
+      {
+        "lng": 1.219803583908647,
+        "lat": 6.335923662655036
+      },
+      {
+        "lng": 1.219614143841075,
+        "lat": 6.335884731365357
+      },
+      {
+        "lng": 1.219429788396824,
+        "lat": 6.33584379150914
+      },
+      {
+        "lng": 1.219058253850556,
+        "lat": 6.335759600012326
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_51",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "fff9e300"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/79d0b392-5bd1-4ad5-9b01-704064f61569.JPG?v=1747326457497"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Res Zone 1",
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "0",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "category": "Residential Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "9434562221": {
+    "id": "0D3B0949643759C6CE66",
+    "name": "P1S5 Farm Commodities 0.35 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.221202274307309,
+        "lat": 6.334848761901386
+      },
+      {
+        "lng": 1.221860903257168,
+        "lat": 6.33503137998115
+      },
+      {
+        "lng": 1.221505903233331,
+        "lat": 6.335509851081252
+      },
+      {
+        "lng": 1.22108315473844,
+        "lat": 6.335335672662034
+      },
+      {
+        "lng": 1.221202274307309,
+        "lat": 6.334848761901386
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_9EB9283D10377246D1D1",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0ab47bc"
+      }
+    }
+  },
+  "9478978930": {
+    "id": "0DD69D0E23340DB19429",
+    "name": "G-6",
+    "coordinates": [
+      {
+        "lng": 1.22621378802638,
+        "lat": 6.340828961874952
+      },
+      {
+        "lng": 1.226175846403956,
+        "lat": 6.340880185065349
+      },
+      {
+        "lng": 1.225246104923592,
+        "lat": 6.340120162054382
+      },
+      {
+        "lng": 1.225288138744416,
+        "lat": 6.340070920554105
+      },
+      {
+        "lng": 1.22621378802638,
+        "lat": 6.340828961874952
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_63",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff6b7900"
+      }
+    },
+    "area": null,
+    "details": {
+      "companyName": "",
+      "activity": "",
+      "areaInSqm": "",
+      "areaInHa": "",
+      "plotStatus": "",
+      "operationalStatus": "",
+      "shedSizeInSqm": ""
+    },
+    "investor": null,
+    "photos": null
+  },
+  "9495063335": {
+    "id": "09F3EB5081340D7375F1",
+    "name": "Res Zone 3",
+    "coordinates": [
+      {
+        "lng": 1.218933344623454,
+        "lat": 6.336168320858661
+      },
+      {
+        "lng": 1.219057696810961,
+        "lat": 6.335759384948748
+      },
+      {
+        "lng": 1.2195322446817,
+        "lat": 6.335867349723391
+      },
+      {
+        "lng": 1.21941397379024,
+        "lat": 6.336282018628639
+      },
+      {
+        "lng": 1.218933344623454,
+        "lat": 6.336168320858661
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_49",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "fff9e300"
+      }
+    },
+    "area": null,
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/9505b39d-d5af-4bd9-ad85-24cc3960e401.JPG?v=1746793957356"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "Res Zone 3",
+      "companyName": "Residential area",
+      "details": "Residential area",
+      "activity": "",
+      "areaInSqm": "0",
+      "areaInHa": "",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "",
+      "category": "Residential Zone",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "9567240330": {
+    "id": "01877B74C63759EB1C7C",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.218635891195985,
+        "lat": 6.333338191915379
+      },
+      {
+        "lng": 1.219670362329819,
+        "lat": 6.332800182501491
+      },
+      {
+        "lng": 1.220206173596794,
+        "lat": 6.332944396645802
+      },
+      {
+        "lng": 1.219716586721293,
+        "lat": 6.334938037540316
+      },
+      {
+        "lng": 1.218309353135814,
+        "lat": 6.334596115723513
+      },
+      {
+        "lng": 1.218635891195985,
+        "lat": 6.333338191915379
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_3094BBEBBA377246D1DC",
+      "lineStyle": {
+        "color": "fffbc02d",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "80fccccc"
+      }
+    }
+  },
+  "9789949802": {
+    "id": "022CB03E4C340C54E007",
+    "name": "WH-3",
+    "coordinates": [
+      {
+        "lng": 1.221691349835545,
+        "lat": 6.333585626379279
+      },
+      {
+        "lng": 1.222193103351281,
+        "lat": 6.333725329394081
+      },
+      {
+        "lng": 1.221898641290986,
+        "lat": 6.334857513099349
+      },
+      {
+        "lng": 1.221413817647934,
+        "lat": 6.334727795504948
+      },
+      {
+        "lng": 1.221691349835545,
+        "lat": 6.333585626379279
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_9",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff58eeff"
+      }
+    },
+    "area": "6000",
+    "photos": {
+      "CAoSLEFGMVFpcE45UkxQS2hmQ0NzaTZKcmFlMDZMVHg1ZXNmeEF3QnV5WU9lWTdF": {
+        "lat": 6.33429208325863,
+        "lng": 1.222196495226408,
+        "thumbnail": "https://lh3.googleusercontent.com/p/AF1QipN9RLPKhfCCsi6Jrae06LTx5esfxAwBuyYOeY7E=w512-h256-k-no",
+        "photoId": "CAoSLEFGMVFpcE45UkxQS2hmQ0NzaTZKcmFlMDZMVHg1ZXNmeEF3QnV5WU9lWTdF"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/05dbf125-197b-4c05-a406-99362a4e61ba.jpg"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "companyName": "Rlogistic & SSECQU",
+      "details": "WH3",
+      "activity": "",
+      "areaInSqm": "15 297",
+      "areaInHa": "1.52",
+      "plotStatus": "Occupied",
+      "operationalStatus": "Operational",
+      "shedSizeInSqm": "6,000"
+    }
+  },
+  "9833979219": {
+    "id": "03C52AFE8C3759F49CA8",
+    "name": "Untitled polygon",
+    "coordinates": [
+      {
+        "lng": 1.220086779539014,
+        "lat": 6.332584283691551
+      },
+      {
+        "lng": 1.22017550062707,
+        "lat": 6.332577980646132
+      },
+      {
+        "lng": 1.220074249913277,
+        "lat": 6.332961125268853
+      },
+      {
+        "lng": 1.219586592736537,
+        "lat": 6.332844005368387
+      },
+      {
+        "lng": 1.220086779539014,
+        "lat": 6.332584283691551
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [],
+      "logo": ""
+    },
+    "details": {
+      "name": "Spectic tank",
+      "activity": "Spectic tank",
+      "areaInSqm": "0",
+      "operationalStatus": "Operational",
+      "category": "Facility/Utility",
+      "subCategory": "Occupied"
+    }
+  },
+  "9891105999": {
+    "id": "09216C3E4C340C52A70F",
+    "name": "P1S-5",
+    "coordinates": [
+      {
+        "lng": 1.221003361138693,
+        "lat": 6.335355673311231
+      },
+      {
+        "lng": 1.221153881148069,
+        "lat": 6.334855028641592
+      },
+      {
+        "lng": 1.22184224172269,
+        "lat": 6.335077122477874
+      },
+      {
+        "lng": 1.221489279421624,
+        "lat": 6.335540184123625
+      },
+      {
+        "lng": 1.221003361138693,
+        "lat": 6.335355673311231
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_8",
+      "lineStyle": {
+        "color": "ff424242",
+        "width": "4"
+      },
+      "polyStyle": {
+        "color": "ff007cf5"
+      }
+    },
+    "area": "3,500",
+    "photos": null,
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/14ad6760-0c6f-4ffc-8144-2f1669038ff6.JPG?v=1746793460142"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "name": "P1S-5",
+      "companyName": "n/a",
+      "details": "Available Plot",
+      "activity": "n/a",
+      "areaInSqm": "3,500",
+      "areaInHa": "0.35",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "Available",
+      "category": "Industrial Plot",
+      "subCategory": "Available",
+      "shedSizeInSqm": ""
+    }
+  },
+  "9954955671": {
+    "id": "038376EF1F3759D35206",
+    "name": "WH 5 Zone 3.68 Ha.",
+    "coordinates": [
+      {
+        "lng": 1.220074039769075,
+        "lat": 6.33295998370292
+      },
+      {
+        "lng": 1.220176985775134,
+        "lat": 6.332575254312218
+      },
+      {
+        "lng": 1.221105092829164,
+        "lat": 6.332513604846501
+      },
+      {
+        "lng": 1.221032529716226,
+        "lat": 6.333183556137648
+      },
+      {
+        "lng": 1.220074039769075,
+        "lat": 6.33295998370292
+      }
+    ],
+    "styles": {
+      "id": "__managed_style_ABBCA71C8F377246D1D3",
+      "lineStyle": {
+        "color": "ff000000",
+        "width": "0.8"
+      },
+      "polyStyle": {
+        "color": "c0fccccc"
+      }
+    },
+    "investor": {
+      "images": [
+        "https://d15bc3nbj2mgda.cloudfront.net/togo/3b734203-7542-4ff8-9d4d-0b34e488ed44.JPG?v=1746793662295"
+      ],
+      "logo": ""
+    },
+    "details": {
+      "details": "WH 5 Zone",
+      "areaInSqm": "36800",
+      "areaInHa": "3.68",
+      "plotStatus": "Available Plots",
+      "operationalStatus": "Available"
+    }
+  }
+}

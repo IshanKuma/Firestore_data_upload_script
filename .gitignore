@@ -1,0 +1,10 @@
+# Dependencies
+/node_modules
+
+# Firebase credentials
+serviceAccountKey.json
+*firebase-adminsdk*.json
+serviceAccountKey_arise-ipp.json
+
+# Compressed files
+*.zip

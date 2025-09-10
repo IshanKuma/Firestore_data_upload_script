@@ -1,0 +1,726 @@
+{
+  "benin": {
+    "image": "/gdiz-logo-colored.png",
+    "updatedBy": "herbert.moutangou@arisenet.com",
+    "description": "Benin Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "1,620.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "156"
+      },
+      {
+        "label": "Available plots",
+        "value": "49"
+      },
+      {
+        "label": "Developed Area",
+        "value": "322.14 Ha"
+      },
+      {
+        "label": "Under Construction",
+        "value": "20.56 Ha"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "58.44 Ha"
+      },
+      {
+        "label": "Available Area",
+        "value": "79.00 Ha"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "115.89 Ha"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "42.50 Ha"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1750657118,
+      "_nanoseconds": 997000000
+    }
+  },
+  "cameroon": {
+    "image": "",
+    "description": "Cameroon Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "466.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1753103349,
+      "_nanoseconds": 778000000
+    },
+    "updatedBy": "super_admin@gmail.com"
+  },
+  "chad": {
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "980.45 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "description": "Chad Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "image": "/Zilog-Chad.png",
+    "updatedAt": {
+      "_seconds": 1745043198,
+      "_nanoseconds": 327000000
+    },
+    "updatedBy": "super_admin@gmail.com"
+  },
+  "drc": {
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "530.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "300.00 Ha"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1746173576,
+      "_nanoseconds": 440000000
+    },
+    "description": "DRC Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "updatedBy": "super_admin@gmail.com",
+    "image": "/CIP-Congo.png"
+  },
+  "gabon": {
+    "description": "Gabon Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "1,126.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": 338
+      },
+      {
+        "label": "Available plots",
+        "value": 170
+      },
+      {
+        "label": "Developed Area",
+        "value": "620.00 Ha"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "16.36 Ha"
+      },
+      {
+        "label": "Available Area",
+        "value": "377.20 Ha"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "369.78 Ha"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedBy": "super_admin@gmail.com",
+    "image": "/GSEZ-Gabon.png",
+    "updatedAt": {
+      "_seconds": 1744969445,
+      "_nanoseconds": 405000000
+    }
+  },
+  "ivorycoast": {
+    "image": "/PEIA-Ivory Coast.png",
+    "description": "Ivory Coast Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "597.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1753104323,
+      "_nanoseconds": 883000000
+    },
+    "updatedBy": "super_admin@gmail.com"
+  },
+  "kenya": {
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "823.90 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "description": "The Vipingo Industrial Park in Kilifi County, Kenya, is a Sh388.2 billion ($3 billion) project developed by Centum Investment Company and ARISE, spanning 2,000 acres within a broader 10,254-acre master plan. It aims to host over 200 industries and create 500,000 jobs, transforming the region into a major manufacturing and logistics hub by mid-2025.",
+    "updatedAt": {
+      "_seconds": 1745060447,
+      "_nanoseconds": 182000000
+    },
+    "updatedBy": "super_admin@gmail.com",
+    "image": ""
+  },
+  "malawi": {
+    "description": "Malwai Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "416.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedBy": "super_admin@gmail.com",
+    "image": "",
+    "updatedAt": {
+      "_seconds": 1745041137,
+      "_nanoseconds": 214000000
+    }
+  },
+  "nigeria": {
+    "image": "/IPRFZ_Nigeria.png",
+    "description": "Nigeria offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "423.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "115"
+      },
+      {
+        "label": "Available plots",
+        "value": "71"
+      },
+      {
+        "label": "Developed Area",
+        "value": "139.00 Ha"
+      },
+      {
+        "label": "Under Construction",
+        "value": "284.00 Ha"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "370.00 Ha"
+      },
+      {
+        "label": "Available Area",
+        "value": "370.00 Ha"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "115.00 Ha"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "53.00 Ha"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1745036704,
+      "_nanoseconds": 680000000
+    },
+    "updatedBy": "super_admin@gmail.com"
+  },
+  "overlay-areas": {
+    "category": {
+      "Other Area": "#4e6ed9",
+      "Commercial Zone": "#7f0ee2",
+      "Industrial Plot": "#9013fe",
+      "Other Logistics": "#d97d7d",
+      "Greens/Water Body": "#538919",
+      "Facility/Utility": "#65c139",
+      "Residential Zone": "#75adf1",
+      "Industrial Shed": "#8719e7",
+      "Warehouse": "#716e6b"
+    },
+    "subCategory": {
+      "Reserved": "#f3bfc5",
+      "Planned for Development": "#de70f4",
+      "Available": "#96eeda",
+      "Occupied": "#eb1212",
+      "Under Development": "#f6e94f"
+    }
+  },
+  "peia,-ivory-coast": {
+    "image": "/PEIA-Ivory Coast.png",
+    "updatedBy": "super_admin@gmail.com",
+    "statistics": [
+      {
+        "value": "597 Hectares",
+        "label": "Total area"
+      },
+      {
+        "label": "Total plots",
+        "value": 1350
+      },
+      {
+        "label": "Available plots",
+        "value": 111
+      }
+    ],
+    "description": "Ivory Coast Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "updatedAt": {
+      "_seconds": 1744785469,
+      "_nanoseconds": 950000000
+    }
+  },
+  "pia,-togo": {
+    "updatedBy": "super_admin@gmail.com",
+    "image": "/PIA-Togo.png",
+    "updatedAt": {
+      "_seconds": 1744785348,
+      "_nanoseconds": 860000000
+    },
+    "description": "Togo Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total area",
+        "value": "80.5547 Hectares"
+      },
+      {
+        "label": "Total plots",
+        "value": 77
+      },
+      {
+        "label": "Available plots",
+        "value": 5
+      }
+    ]
+  },
+  "roc": {
+    "image": "/PIC-Congo.png",
+    "updatedAt": {
+      "_seconds": 1746173440,
+      "_nanoseconds": 61000000
+    },
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "622.59 Ha"
+      },
+      {
+        "label": "Total Plots",
+        "value": "66"
+      },
+      {
+        "label": "Available Plots",
+        "value": "55"
+      },
+      {
+        "label": "Developed Area",
+        "value": "17.13 Ha"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "605.46 Ha"
+      },
+      {
+        "label": "Available Area",
+        "value": "384.09 Ha"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "157.27 Ha"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedBy": "super_admin@gmail.com",
+    "description": "ROC Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors."
+  },
+  "rwanda": {
+    "image": "/BSEZ-Rwanda.png",
+    "description": "Rwanda Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "332.78 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": 104
+      },
+      {
+        "label": "Available plots",
+        "value": 73
+      },
+      {
+        "label": "Developed Area",
+        "value": "83.01 Ha"
+      },
+      {
+        "label": "Under Construction",
+        "value": "1.34 Ha"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "249.77 Ha"
+      },
+      {
+        "label": "Available Area",
+        "value": "197.27 Ha"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "44.08 Ha"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1744902056,
+      "_nanoseconds": 586000000
+    },
+    "updatedBy": "super_admin@gmail.com"
+  },
+  "sierra": {
+    "updatedAt": {
+      "_seconds": 1745041016,
+      "_nanoseconds": 470000000
+    },
+    "description": "Sierra Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "1,600.00 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "image": "",
+    "updatedBy": "super_admin@gmail.com"
+  },
+  "tanzania": {
+    "updatedBy": "super_admin@gmail.com",
+    "description": "The Sino-Tan Industrial Park in Kibaha, Tanzania, is a $3 billion project spanning 2,500 acres, aimed at becoming Africa's largest industrial hub. It is expected to host over 200 industries and create more than 100,000 jobs by its completion in 2026.",
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "519.59 Ha"
+      },
+      {
+        "label": "Total plots",
+        "value": "NA"
+      },
+      {
+        "label": "Available plots",
+        "value": "NA"
+      },
+      {
+        "label": "Developed Area",
+        "value": "NA"
+      },
+      {
+        "label": "Under Construction",
+        "value": "NA"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Available Area",
+        "value": "NA"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "NA"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "NA"
+      }
+    ],
+    "updatedAt": {
+      "_seconds": 1745039834,
+      "_nanoseconds": 881000000
+    },
+    "image": ""
+  },
+  "togo": {
+    "statistics": [
+      {
+        "label": "Total Area",
+        "value": "410.00 Ha"
+      },
+      {
+        "label": "Developed Area",
+        "value": "291.00 Ha"
+      },
+      {
+        "label": "Total Plots",
+        "value": "129"
+      },
+      {
+        "label": "Available Plots",
+        "value": "85"
+      },
+      {
+        "label": "Under Construction",
+        "value": "0"
+      },
+      {
+        "label": "Planned for Development",
+        "value": "119.00 Ha"
+      },
+      {
+        "label": "Available Area",
+        "value": "143.22 Ha"
+      },
+      {
+        "label": "Total Land Sold",
+        "value": "101.87 Ha"
+      },
+      {
+        "label": "Reserved Area",
+        "value": "14.76 Ha"
+      }
+    ],
+    "description": "Togo Special Economic Zone offers strategic location with excellent infrastructure and business-friendly regulations for investors.",
+    "updatedBy": "super_admin@gmail.com",
+    "updatedAt": {
+      "_seconds": 1748886851,
+      "_nanoseconds": 117000000
+    },
+    "image": "/PIA-Togo.png"
+  }
+}

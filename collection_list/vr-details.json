@@ -1,0 +1,55 @@
+{
+  "benin": {
+    "vr-zones": {
+      "3172870022": "https://benin-et-vr.netlify.app/",
+      "9606985306": "https://btex-vr.netlify.app/"
+    }
+  },
+  "drc": {
+    "vr-zones": {
+      "1146191298": "https://drc-jetty.netlify.app/",
+      "6963909005": "https://drc-model.netlify.app/",
+      "5635059161": "https://drc-et.netlify.app/"
+    }
+  },
+  "gabon": {
+    "vr-zones": {
+      "5048947206": "https://akiba-vr.netlify.app/",
+      "8328309719": "https://gabon-et-vr.netlify.app/",
+      "6265279268": "https://gabon-jetty-vr.netlify.app/"
+    }
+  },
+  "nigeria": {
+    "vr-zones": {
+      "1602493051": "https://ipc-model-room.netlify.app/",
+      "9633459047": "https://ipr-et.netlify.app/"
+    }
+  },
+  "roc": {
+    "vr-zones": {
+      "2289917243": "https://congo-vr-et.netlify.app/",
+      "9052861709": "https://congo-si-vr.netlify.app/"
+    }
+  },
+  "rwanda": {
+    "vr-zones": {
+      "1441357515": "https://bsez-vr-et.netlify.app/",
+      "5328223243": "https://rwanda-office-vr.netlify.app/",
+      "7277957850": "https://rwanda-stp-vr.netlify.app/"
+    }
+  },
+  "tanzania": {
+    "vr-zones": {
+      "2007386415": "https://tan-fridge-factory.netlify.app/",
+      "2216743274": "https://tan-cloth.netlify.app/",
+      "3882645332": "https://tan-office.netlify.app/",
+      "8550332429": "https://tan-et.netlify.app/"
+    }
+  },
+  "togo": {
+    "vr-zones": {
+      "5214630784": "https://togo-office.netlify.app/",
+      "5717532935": "https://togo-et.netlify.app/"
+    }
+  }
+}
